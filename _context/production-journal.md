@@ -398,3 +398,6 @@ Creator feedback: the creator asked to collect background music in one place (`"
 Production choice: tracks live in `assets/music/`. `pnpm evo music <id>` renders narration-mixed previews, and `--pick` records the choice. Loops are encoded as FLAC because AAC padding produced an 82 ms dropout at each seam. The remakes `evening-keys-2` and `quiet-pulse-2` follow the measured chords and kick/offbeat balance of the originals. The originals stay in SE-0001 to SE-0006. SE-0007 uses `lunar-concurrency`. [Chronicle](../.wiki/sources/2026-11-29-se-0007-and-music-library.md)
 
 Untested: the AAC originals may have the same seam dropout in earlier episodes. Their timbre match to the remakes awaits creator listening.
+
+Revision the same day: the creator found `lunar-concurrency` a poor fit and asked for an addictive repeating kick that does not disturb narration. Production choice: three kick-forward house loops (`deep-commit`, `low-tide-loop`, `warm-compile`) with a 55 Hz four-on-the-floor kick, no snare, a faint offbeat hat, pumped offbeat sub bass and a short low motif. They measure 12–17 dB of on-beat kick emphasis and −50 dB or lower at 1–4 kHz. The creator chose `warm-compile` for SE-0007 after listening.
+

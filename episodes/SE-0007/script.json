@@ -397,7 +397,7 @@
             "references": [
               {
                 "phrase": "i는 0에",
-                "offsetSec": 0.0,
+                "offsetSec": 0,
                 "lines": [
                   1
                 ],
@@ -932,7 +932,7 @@
     }
   ],
   "backgroundMusic": {
-    "file": "lunar-concurrency.flac",
+    "file": "warm-compile.flac",
     "duckUnderNarration": true
   }
 }

@@ -107,6 +107,45 @@
       "character": "Remake of quiet-pulse (SE-0005): Dm-Am-F-C, four-on-the-floor kick, offbeat bass and hat, mid-register synth motif.",
       "remakeOf": "quiet-pulse.m4a",
       "sourceDir": "assets/music/src/quiet-pulse-2"
+    },
+    {
+      "id": "deep-commit",
+      "file": "deep-commit.flac",
+      "mood": "kick-house",
+      "bpm": 100,
+      "key": "F minor",
+      "bars": 16,
+      "loopLengthSeconds": 38.4,
+      "loopSamplesAt44k1": 1693440,
+      "energy": "medium-low",
+      "character": "Fm7-Dbmaj7 deep house bed: short 55 Hz four-on-the-floor kick, pumped offbeat sub bass, three-note motif every 4 bars.",
+      "sourceDir": "assets/music/src/deep-commit"
+    },
+    {
+      "id": "low-tide-loop",
+      "file": "low-tide-loop.flac",
+      "mood": "kick-house",
+      "bpm": 98,
+      "key": "A minor",
+      "bars": 16,
+      "loopLengthSeconds": 39.184,
+      "loopSamplesAt44k1": 1728000,
+      "energy": "medium-low",
+      "character": "Lo-fi house bed: Am7-Fmaj7-G-Am, soft pumped pads, motif only in the third bar of each phrase.",
+      "sourceDir": "assets/music/src/low-tide-loop"
+    },
+    {
+      "id": "warm-compile",
+      "file": "warm-compile.flac",
+      "mood": "kick-house",
+      "bpm": 104,
+      "key": "D minor",
+      "bars": 16,
+      "loopLengthSeconds": 36.923,
+      "loopSamplesAt44k1": 1628308,
+      "energy": "medium-low",
+      "character": "Brighter minimal house: Dm-Bb-Gm-A, firm kick with deeper pump and a four-note low motif.",
+      "sourceDir": "assets/music/src/warm-compile"
     }
   ]
 }

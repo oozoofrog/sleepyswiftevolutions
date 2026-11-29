@@ -279,16 +279,16 @@
       "proposalState": "implemented",
       "swiftVersion": "3.0",
       "stage": "rendered",
-      "updatedAt": "2026-11-29T04:42:37.208Z",
+      "updatedAt": "2026-11-29T13:04:05.540Z",
       "formats": {
         "long": {
           "voicedAt": "2026-11-29T04:39:58.538Z",
-          "renderedAt": "2026-11-29T04:42:23.389Z",
+          "renderedAt": "2026-11-29T13:03:51.531Z",
           "durationSec": 162.725
         },
         "short": {
           "voicedAt": "2026-11-29T04:40:16.329Z",
-          "renderedAt": "2026-11-29T04:42:37.208Z",
+          "renderedAt": "2026-11-29T13:04:05.540Z",
           "durationSec": 32.117
         }
       }

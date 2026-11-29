@@ -23,6 +23,9 @@ TRACKS=(
   neon-proposal
   evening-keys-2
   quiet-pulse-2
+  deep-commit
+  low-tide-loop
+  warm-compile
 )
 
 for t in "${TRACKS[@]}"; do

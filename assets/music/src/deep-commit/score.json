@@ -1,0 +1,1484 @@
+{
+ "bpm": 100,
+ "bars": 16,
+ "beats_per_bar": 4,
+ "key": "F minor",
+ "events": [
+  {
+   "role": "pad",
+   "beat": 0.0,
+   "dur": 15.7,
+   "notes": [
+    53,
+    60,
+    63,
+    67
+   ],
+   "vel": 0.55
+  },
+  {
+   "role": "drum",
+   "kind": "kick",
+   "beat": 0.0,
+   "dur": 0.2,
+   "vel": 0.86
+  },
+  {
+   "role": "drum",
+   "kind": "hat",
+   "beat": 0.5,
+   "dur": 0.06,
+   "vel": 0.3
+  },
+  {
+   "role": "drum",
+   "kind": "kick",
+   "beat": 1.0,
+   "dur": 0.2,
+   "vel": 0.86
+  },
+  {
+   "role": "drum",
+   "kind": "hat",
+   "beat": 1.5,
+   "dur": 0.06,
+   "vel": 0.3
+  },
+  {
+   "role": "drum",
+   "kind": "kick",
+   "beat": 2.0,
+   "dur": 0.2,
+   "vel": 0.86
+  },
+  {
+   "role": "drum",
+   "kind": "hat",
+   "beat": 2.5,
+   "dur": 0.06,
+   "vel": 0.3
+  },
+  {
+   "role": "drum",
+   "kind": "kick",
+   "beat": 3.0,
+   "dur": 0.2,
+   "vel": 0.86
+  },
+  {
+   "role": "drum",
+   "kind": "hat",
+   "beat": 3.5,
+   "dur": 0.06,
+   "vel": 0.3
+  },
+  {
+   "role": "bass",
+   "beat": 0.5,
+   "dur": 0.38,
+   "note": 29,
+   "vel": 0.7
+  },
+  {
+   "role": "bass",
+   "beat": 1.5,
+   "dur": 0.38,
+   "note": 29,
+   "vel": 0.7
+  },
+  {
+   "role": "bass",
+   "beat": 2.5,
+   "dur": 0.38,
+   "note": 29,
+   "vel": 0.7
+  },
+  {
+   "role": "bass",
+   "beat": 3.5,
+   "dur": 0.38,
+   "note": 29,
+   "vel": 0.7
+  },
+  {
+   "role": "drum",
+   "kind": "kick",
+   "beat": 4.0,
+   "dur": 0.2,
+   "vel": 0.86
+  },
+  {
+   "role": "drum",
+   "kind": "hat",
+   "beat": 4.5,
+   "dur": 0.06,
+   "vel": 0.3
+  },
+  {
+   "role": "drum",
+   "kind": "kick",
+   "beat": 5.0,
+   "dur": 0.2,
+   "vel": 0.86
+  },
+  {
+   "role": "drum",
+   "kind": "hat",
+   "beat": 5.5,
+   "dur": 0.06,
+   "vel": 0.3
+  },
+  {
+   "role": "drum",
+   "kind": "kick",
+   "beat": 6.0,
+   "dur": 0.2,
+   "vel": 0.86
+  },
+  {
+   "role": "drum",
+   "kind": "hat",
+   "beat": 6.5,
+   "dur": 0.06,
+   "vel": 0.3
+  },
+  {
+   "role": "drum",
+   "kind": "kick",
+   "beat": 7.0,
+   "dur": 0.2,
+   "vel": 0.86
+  },
+  {
+   "role": "drum",
+   "kind": "hat",
+   "beat": 7.5,
+   "dur": 0.06,
+   "vel": 0.3
+  },
+  {
+   "role": "bass",
+   "beat": 4.5,
+   "dur": 0.38,
+   "note": 29,
+   "vel": 0.7
+  },
+  {
+   "role": "bass",
+   "beat": 5.5,
+   "dur": 0.38,
+   "note": 29,
+   "vel": 0.7
+  },
+  {
+   "role": "bass",
+   "beat": 6.5,
+   "dur": 0.38,
+   "note": 29,
+   "vel": 0.7
+  },
+  {
+   "role": "bass",
+   "beat": 7.5,
+   "dur": 0.38,
+   "note": 41,
+   "vel": 0.7
+  },
+  {
+   "role": "drum",
+   "kind": "kick",
+   "beat": 8.0,
+   "dur": 0.2,
+   "vel": 0.86
+  },
+  {
+   "role": "drum",
+   "kind": "hat",
+   "beat": 8.5,
+   "dur": 0.06,
+   "vel": 0.3
+  },
+  {
+   "role": "drum",
+   "kind": "kick",
+   "beat": 9.0,
+   "dur": 0.2,
+   "vel": 0.86
+  },
+  {
+   "role": "drum",
+   "kind": "hat",
+   "beat": 9.5,
+   "dur": 0.06,
+   "vel": 0.3
+  },
+  {
+   "role": "drum",
+   "kind": "kick",
+   "beat": 10.0,
+   "dur": 0.2,
+   "vel": 0.86
+  },
+  {
+   "role": "drum",
+   "kind": "hat",
+   "beat": 10.5,
+   "dur": 0.06,
+   "vel": 0.3
+  },
+  {
+   "role": "drum",
+   "kind": "kick",
+   "beat": 11.0,
+   "dur": 0.2,
+   "vel": 0.86
+  },
+  {
+   "role": "drum",
+   "kind": "hat",
+   "beat": 11.5,
+   "dur": 0.06,
+   "vel": 0.3
+  },
+  {
+   "role": "bass",
+   "beat": 8.5,
+   "dur": 0.38,
+   "note": 29,
+   "vel": 0.7
+  },
+  {
+   "role": "bass",
+   "beat": 9.5,
+   "dur": 0.38,
+   "note": 29,
+   "vel": 0.7
+  },
+  {
+   "role": "bass",
+   "beat": 10.5,
+   "dur": 0.38,
+   "note": 29,
+   "vel": 0.7
+  },
+  {
+   "role": "bass",
+   "beat": 11.5,
+   "dur": 0.38,
+   "note": 29,
+   "vel": 0.7
+  },
+  {
+   "role": "drum",
+   "kind": "kick",
+   "beat": 12.0,
+   "dur": 0.2,
+   "vel": 0.86
+  },
+  {
+   "role": "drum",
+   "kind": "hat",
+   "beat": 12.5,
+   "dur": 0.06,
+   "vel": 0.3
+  },
+  {
+   "role": "drum",
+   "kind": "kick",
+   "beat": 13.0,
+   "dur": 0.2,
+   "vel": 0.86
+  },
+  {
+   "role": "drum",
+   "kind": "hat",
+   "beat": 13.5,
+   "dur": 0.06,
+   "vel": 0.3
+  },
+  {
+   "role": "drum",
+   "kind": "kick",
+   "beat": 14.0,
+   "dur": 0.2,
+   "vel": 0.86
+  },
+  {
+   "role": "drum",
+   "kind": "hat",
+   "beat": 14.5,
+   "dur": 0.06,
+   "vel": 0.3
+  },
+  {
+   "role": "drum",
+   "kind": "kick",
+   "beat": 15.0,
+   "dur": 0.2,
+   "vel": 0.86
+  },
+  {
+   "role": "drum",
+   "kind": "hat",
+   "beat": 15.5,
+   "dur": 0.06,
+   "vel": 0.3
+  },
+  {
+   "role": "bass",
+   "beat": 12.5,
+   "dur": 0.38,
+   "note": 29,
+   "vel": 0.7
+  },
+  {
+   "role": "bass",
+   "beat": 13.5,
+   "dur": 0.38,
+   "note": 29,
+   "vel": 0.7
+  },
+  {
+   "role": "bass",
+   "beat": 14.5,
+   "dur": 0.38,
+   "note": 29,
+   "vel": 0.7
+  },
+  {
+   "role": "bass",
+   "beat": 15.5,
+   "dur": 0.38,
+   "note": 41,
+   "vel": 0.7
+  },
+  {
+   "role": "pad",
+   "beat": 16.0,
+   "dur": 15.7,
+   "notes": [
+    49,
+    56,
+    60,
+    63
+   ],
+   "vel": 0.55
+  },
+  {
+   "role": "drum",
+   "kind": "kick",
+   "beat": 16.0,
+   "dur": 0.2,
+   "vel": 0.86
+  },
+  {
+   "role": "drum",
+   "kind": "hat",
+   "beat": 16.5,
+   "dur": 0.06,
+   "vel": 0.3
+  },
+  {
+   "role": "drum",
+   "kind": "kick",
+   "beat": 17.0,
+   "dur": 0.2,
+   "vel": 0.86
+  },
+  {
+   "role": "drum",
+   "kind": "hat",
+   "beat": 17.5,
+   "dur": 0.06,
+   "vel": 0.3
+  },
+  {
+   "role": "drum",
+   "kind": "kick",
+   "beat": 18.0,
+   "dur": 0.2,
+   "vel": 0.86
+  },
+  {
+   "role": "drum",
+   "kind": "hat",
+   "beat": 18.5,
+   "dur": 0.06,
+   "vel": 0.3
+  },
+  {
+   "role": "drum",
+   "kind": "kick",
+   "beat": 19.0,
+   "dur": 0.2,
+   "vel": 0.86
+  },
+  {
+   "role": "drum",
+   "kind": "hat",
+   "beat": 19.5,
+   "dur": 0.06,
+   "vel": 0.3
+  },
+  {
+   "role": "bass",
+   "beat": 16.5,
+   "dur": 0.38,
+   "note": 25,
+   "vel": 0.7
+  },
+  {
+   "role": "bass",
+   "beat": 17.5,
+   "dur": 0.38,
+   "note": 25,
+   "vel": 0.7
+  },
+  {
+   "role": "bass",
+   "beat": 18.5,
+   "dur": 0.38,
+   "note": 25,
+   "vel": 0.7
+  },
+  {
+   "role": "bass",
+   "beat": 19.5,
+   "dur": 0.38,
+   "note": 25,
+   "vel": 0.7
+  },
+  {
+   "role": "drum",
+   "kind": "kick",
+   "beat": 20.0,
+   "dur": 0.2,
+   "vel": 0.86
+  },
+  {
+   "role": "drum",
+   "kind": "hat",
+   "beat": 20.5,
+   "dur": 0.06,
+   "vel": 0.3
+  },
+  {
+   "role": "drum",
+   "kind": "kick",
+   "beat": 21.0,
+   "dur": 0.2,
+   "vel": 0.86
+  },
+  {
+   "role": "drum",
+   "kind": "hat",
+   "beat": 21.5,
+   "dur": 0.06,
+   "vel": 0.3
+  },
+  {
+   "role": "drum",
+   "kind": "kick",
+   "beat": 22.0,
+   "dur": 0.2,
+   "vel": 0.86
+  },
+  {
+   "role": "drum",
+   "kind": "hat",
+   "beat": 22.5,
+   "dur": 0.06,
+   "vel": 0.3
+  },
+  {
+   "role": "drum",
+   "kind": "kick",
+   "beat": 23.0,
+   "dur": 0.2,
+   "vel": 0.86
+  },
+  {
+   "role": "drum",
+   "kind": "hat",
+   "beat": 23.5,
+   "dur": 0.06,
+   "vel": 0.3
+  },
+  {
+   "role": "bass",
+   "beat": 20.5,
+   "dur": 0.38,
+   "note": 25,
+   "vel": 0.7
+  },
+  {
+   "role": "bass",
+   "beat": 21.5,
+   "dur": 0.38,
+   "note": 25,
+   "vel": 0.7
+  },
+  {
+   "role": "bass",
+   "beat": 22.5,
+   "dur": 0.38,
+   "note": 25,
+   "vel": 0.7
+  },
+  {
+   "role": "bass",
+   "beat": 23.5,
+   "dur": 0.38,
+   "note": 37,
+   "vel": 0.7
+  },
+  {
+   "role": "drum",
+   "kind": "kick",
+   "beat": 24.0,
+   "dur": 0.2,
+   "vel": 0.86
+  },
+  {
+   "role": "drum",
+   "kind": "hat",
+   "beat": 24.5,
+   "dur": 0.06,
+   "vel": 0.3
+  },
+  {
+   "role": "drum",
+   "kind": "kick",
+   "beat": 25.0,
+   "dur": 0.2,
+   "vel": 0.86
+  },
+  {
+   "role": "drum",
+   "kind": "hat",
+   "beat": 25.5,
+   "dur": 0.06,
+   "vel": 0.3
+  },
+  {
+   "role": "drum",
+   "kind": "kick",
+   "beat": 26.0,
+   "dur": 0.2,
+   "vel": 0.86
+  },
+  {
+   "role": "drum",
+   "kind": "hat",
+   "beat": 26.5,
+   "dur": 0.06,
+   "vel": 0.3
+  },
+  {
+   "role": "drum",
+   "kind": "kick",
+   "beat": 27.0,
+   "dur": 0.2,
+   "vel": 0.86
+  },
+  {
+   "role": "drum",
+   "kind": "hat",
+   "beat": 27.5,
+   "dur": 0.06,
+   "vel": 0.3
+  },
+  {
+   "role": "bass",
+   "beat": 24.5,
+   "dur": 0.38,
+   "note": 25,
+   "vel": 0.7
+  },
+  {
+   "role": "bass",
+   "beat": 25.5,
+   "dur": 0.38,
+   "note": 25,
+   "vel": 0.7
+  },
+  {
+   "role": "bass",
+   "beat": 26.5,
+   "dur": 0.38,
+   "note": 25,
+   "vel": 0.7
+  },
+  {
+   "role": "bass",
+   "beat": 27.5,
+   "dur": 0.38,
+   "note": 25,
+   "vel": 0.7
+  },
+  {
+   "role": "drum",
+   "kind": "kick",
+   "beat": 28.0,
+   "dur": 0.2,
+   "vel": 0.86
+  },
+  {
+   "role": "drum",
+   "kind": "hat",
+   "beat": 28.5,
+   "dur": 0.06,
+   "vel": 0.3
+  },
+  {
+   "role": "drum",
+   "kind": "kick",
+   "beat": 29.0,
+   "dur": 0.2,
+   "vel": 0.86
+  },
+  {
+   "role": "drum",
+   "kind": "hat",
+   "beat": 29.5,
+   "dur": 0.06,
+   "vel": 0.3
+  },
+  {
+   "role": "drum",
+   "kind": "kick",
+   "beat": 30.0,
+   "dur": 0.2,
+   "vel": 0.86
+  },
+  {
+   "role": "drum",
+   "kind": "hat",
+   "beat": 30.5,
+   "dur": 0.06,
+   "vel": 0.3
+  },
+  {
+   "role": "drum",
+   "kind": "kick",
+   "beat": 31.0,
+   "dur": 0.2,
+   "vel": 0.86
+  },
+  {
+   "role": "drum",
+   "kind": "hat",
+   "beat": 31.5,
+   "dur": 0.06,
+   "vel": 0.3
+  },
+  {
+   "role": "bass",
+   "beat": 28.5,
+   "dur": 0.38,
+   "note": 25,
+   "vel": 0.7
+  },
+  {
+   "role": "bass",
+   "beat": 29.5,
+   "dur": 0.38,
+   "note": 25,
+   "vel": 0.7
+  },
+  {
+   "role": "bass",
+   "beat": 30.5,
+   "dur": 0.38,
+   "note": 25,
+   "vel": 0.7
+  },
+  {
+   "role": "bass",
+   "beat": 31.5,
+   "dur": 0.38,
+   "note": 37,
+   "vel": 0.7
+  },
+  {
+   "role": "pad",
+   "beat": 32.0,
+   "dur": 15.7,
+   "notes": [
+    53,
+    60,
+    63,
+    67
+   ],
+   "vel": 0.55
+  },
+  {
+   "role": "drum",
+   "kind": "kick",
+   "beat": 32.0,
+   "dur": 0.2,
+   "vel": 0.86
+  },
+  {
+   "role": "drum",
+   "kind": "hat",
+   "beat": 32.5,
+   "dur": 0.06,
+   "vel": 0.3
+  },
+  {
+   "role": "drum",
+   "kind": "kick",
+   "beat": 33.0,
+   "dur": 0.2,
+   "vel": 0.86
+  },
+  {
+   "role": "drum",
+   "kind": "hat",
+   "beat": 33.5,
+   "dur": 0.06,
+   "vel": 0.3
+  },
+  {
+   "role": "drum",
+   "kind": "kick",
+   "beat": 34.0,
+   "dur": 0.2,
+   "vel": 0.86
+  },
+  {
+   "role": "drum",
+   "kind": "hat",
+   "beat": 34.5,
+   "dur": 0.06,
+   "vel": 0.3
+  },
+  {
+   "role": "drum",
+   "kind": "kick",
+   "beat": 35.0,
+   "dur": 0.2,
+   "vel": 0.86
+  },
+  {
+   "role": "drum",
+   "kind": "hat",
+   "beat": 35.5,
+   "dur": 0.06,
+   "vel": 0.3
+  },
+  {
+   "role": "bass",
+   "beat": 32.5,
+   "dur": 0.38,
+   "note": 29,
+   "vel": 0.7
+  },
+  {
+   "role": "bass",
+   "beat": 33.5,
+   "dur": 0.38,
+   "note": 29,
+   "vel": 0.7
+  },
+  {
+   "role": "bass",
+   "beat": 34.5,
+   "dur": 0.38,
+   "note": 29,
+   "vel": 0.7
+  },
+  {
+   "role": "bass",
+   "beat": 35.5,
+   "dur": 0.38,
+   "note": 29,
+   "vel": 0.7
+  },
+  {
+   "role": "drum",
+   "kind": "kick",
+   "beat": 36.0,
+   "dur": 0.2,
+   "vel": 0.86
+  },
+  {
+   "role": "drum",
+   "kind": "hat",
+   "beat": 36.5,
+   "dur": 0.06,
+   "vel": 0.3
+  },
+  {
+   "role": "drum",
+   "kind": "kick",
+   "beat": 37.0,
+   "dur": 0.2,
+   "vel": 0.86
+  },
+  {
+   "role": "drum",
+   "kind": "hat",
+   "beat": 37.5,
+   "dur": 0.06,
+   "vel": 0.3
+  },
+  {
+   "role": "drum",
+   "kind": "kick",
+   "beat": 38.0,
+   "dur": 0.2,
+   "vel": 0.86
+  },
+  {
+   "role": "drum",
+   "kind": "hat",
+   "beat": 38.5,
+   "dur": 0.06,
+   "vel": 0.3
+  },
+  {
+   "role": "drum",
+   "kind": "kick",
+   "beat": 39.0,
+   "dur": 0.2,
+   "vel": 0.86
+  },
+  {
+   "role": "drum",
+   "kind": "hat",
+   "beat": 39.5,
+   "dur": 0.06,
+   "vel": 0.3
+  },
+  {
+   "role": "bass",
+   "beat": 36.5,
+   "dur": 0.38,
+   "note": 29,
+   "vel": 0.7
+  },
+  {
+   "role": "bass",
+   "beat": 37.5,
+   "dur": 0.38,
+   "note": 29,
+   "vel": 0.7
+  },
+  {
+   "role": "bass",
+   "beat": 38.5,
+   "dur": 0.38,
+   "note": 29,
+   "vel": 0.7
+  },
+  {
+   "role": "bass",
+   "beat": 39.5,
+   "dur": 0.38,
+   "note": 41,
+   "vel": 0.7
+  },
+  {
+   "role": "drum",
+   "kind": "kick",
+   "beat": 40.0,
+   "dur": 0.2,
+   "vel": 0.86
+  },
+  {
+   "role": "drum",
+   "kind": "hat",
+   "beat": 40.5,
+   "dur": 0.06,
+   "vel": 0.3
+  },
+  {
+   "role": "drum",
+   "kind": "kick",
+   "beat": 41.0,
+   "dur": 0.2,
+   "vel": 0.86
+  },
+  {
+   "role": "drum",
+   "kind": "hat",
+   "beat": 41.5,
+   "dur": 0.06,
+   "vel": 0.3
+  },
+  {
+   "role": "drum",
+   "kind": "kick",
+   "beat": 42.0,
+   "dur": 0.2,
+   "vel": 0.86
+  },
+  {
+   "role": "drum",
+   "kind": "hat",
+   "beat": 42.5,
+   "dur": 0.06,
+   "vel": 0.3
+  },
+  {
+   "role": "drum",
+   "kind": "kick",
+   "beat": 43.0,
+   "dur": 0.2,
+   "vel": 0.86
+  },
+  {
+   "role": "drum",
+   "kind": "hat",
+   "beat": 43.5,
+   "dur": 0.06,
+   "vel": 0.3
+  },
+  {
+   "role": "bass",
+   "beat": 40.5,
+   "dur": 0.38,
+   "note": 29,
+   "vel": 0.7
+  },
+  {
+   "role": "bass",
+   "beat": 41.5,
+   "dur": 0.38,
+   "note": 29,
+   "vel": 0.7
+  },
+  {
+   "role": "bass",
+   "beat": 42.5,
+   "dur": 0.38,
+   "note": 29,
+   "vel": 0.7
+  },
+  {
+   "role": "bass",
+   "beat": 43.5,
+   "dur": 0.38,
+   "note": 29,
+   "vel": 0.7
+  },
+  {
+   "role": "drum",
+   "kind": "kick",
+   "beat": 44.0,
+   "dur": 0.2,
+   "vel": 0.86
+  },
+  {
+   "role": "drum",
+   "kind": "hat",
+   "beat": 44.5,
+   "dur": 0.06,
+   "vel": 0.3
+  },
+  {
+   "role": "drum",
+   "kind": "kick",
+   "beat": 45.0,
+   "dur": 0.2,
+   "vel": 0.86
+  },
+  {
+   "role": "drum",
+   "kind": "hat",
+   "beat": 45.5,
+   "dur": 0.06,
+   "vel": 0.3
+  },
+  {
+   "role": "drum",
+   "kind": "kick",
+   "beat": 46.0,
+   "dur": 0.2,
+   "vel": 0.86
+  },
+  {
+   "role": "drum",
+   "kind": "hat",
+   "beat": 46.5,
+   "dur": 0.06,
+   "vel": 0.3
+  },
+  {
+   "role": "drum",
+   "kind": "kick",
+   "beat": 47.0,
+   "dur": 0.2,
+   "vel": 0.86
+  },
+  {
+   "role": "drum",
+   "kind": "hat",
+   "beat": 47.5,
+   "dur": 0.06,
+   "vel": 0.3
+  },
+  {
+   "role": "bass",
+   "beat": 44.5,
+   "dur": 0.38,
+   "note": 29,
+   "vel": 0.7
+  },
+  {
+   "role": "bass",
+   "beat": 45.5,
+   "dur": 0.38,
+   "note": 29,
+   "vel": 0.7
+  },
+  {
+   "role": "bass",
+   "beat": 46.5,
+   "dur": 0.38,
+   "note": 29,
+   "vel": 0.7
+  },
+  {
+   "role": "bass",
+   "beat": 47.5,
+   "dur": 0.38,
+   "note": 41,
+   "vel": 0.7
+  },
+  {
+   "role": "pad",
+   "beat": 48.0,
+   "dur": 15.7,
+   "notes": [
+    49,
+    56,
+    60,
+    63
+   ],
+   "vel": 0.55
+  },
+  {
+   "role": "drum",
+   "kind": "kick",
+   "beat": 48.0,
+   "dur": 0.2,
+   "vel": 0.86
+  },
+  {
+   "role": "drum",
+   "kind": "hat",
+   "beat": 48.5,
+   "dur": 0.06,
+   "vel": 0.3
+  },
+  {
+   "role": "drum",
+   "kind": "kick",
+   "beat": 49.0,
+   "dur": 0.2,
+   "vel": 0.86
+  },
+  {
+   "role": "drum",
+   "kind": "hat",
+   "beat": 49.5,
+   "dur": 0.06,
+   "vel": 0.3
+  },
+  {
+   "role": "drum",
+   "kind": "kick",
+   "beat": 50.0,
+   "dur": 0.2,
+   "vel": 0.86
+  },
+  {
+   "role": "drum",
+   "kind": "hat",
+   "beat": 50.5,
+   "dur": 0.06,
+   "vel": 0.3
+  },
+  {
+   "role": "drum",
+   "kind": "kick",
+   "beat": 51.0,
+   "dur": 0.2,
+   "vel": 0.86
+  },
+  {
+   "role": "drum",
+   "kind": "hat",
+   "beat": 51.5,
+   "dur": 0.06,
+   "vel": 0.3
+  },
+  {
+   "role": "bass",
+   "beat": 48.5,
+   "dur": 0.38,
+   "note": 25,
+   "vel": 0.7
+  },
+  {
+   "role": "bass",
+   "beat": 49.5,
+   "dur": 0.38,
+   "note": 25,
+   "vel": 0.7
+  },
+  {
+   "role": "bass",
+   "beat": 50.5,
+   "dur": 0.38,
+   "note": 25,
+   "vel": 0.7
+  },
+  {
+   "role": "bass",
+   "beat": 51.5,
+   "dur": 0.38,
+   "note": 25,
+   "vel": 0.7
+  },
+  {
+   "role": "drum",
+   "kind": "kick",
+   "beat": 52.0,
+   "dur": 0.2,
+   "vel": 0.86
+  },
+  {
+   "role": "drum",
+   "kind": "hat",
+   "beat": 52.5,
+   "dur": 0.06,
+   "vel": 0.3
+  },
+  {
+   "role": "drum",
+   "kind": "kick",
+   "beat": 53.0,
+   "dur": 0.2,
+   "vel": 0.86
+  },
+  {
+   "role": "drum",
+   "kind": "hat",
+   "beat": 53.5,
+   "dur": 0.06,
+   "vel": 0.3
+  },
+  {
+   "role": "drum",
+   "kind": "kick",
+   "beat": 54.0,
+   "dur": 0.2,
+   "vel": 0.86
+  },
+  {
+   "role": "drum",
+   "kind": "hat",
+   "beat": 54.5,
+   "dur": 0.06,
+   "vel": 0.3
+  },
+  {
+   "role": "drum",
+   "kind": "kick",
+   "beat": 55.0,
+   "dur": 0.2,
+   "vel": 0.86
+  },
+  {
+   "role": "drum",
+   "kind": "hat",
+   "beat": 55.5,
+   "dur": 0.06,
+   "vel": 0.3
+  },
+  {
+   "role": "bass",
+   "beat": 52.5,
+   "dur": 0.38,
+   "note": 25,
+   "vel": 0.7
+  },
+  {
+   "role": "bass",
+   "beat": 53.5,
+   "dur": 0.38,
+   "note": 25,
+   "vel": 0.7
+  },
+  {
+   "role": "bass",
+   "beat": 54.5,
+   "dur": 0.38,
+   "note": 25,
+   "vel": 0.7
+  },
+  {
+   "role": "bass",
+   "beat": 55.5,
+   "dur": 0.38,
+   "note": 37,
+   "vel": 0.7
+  },
+  {
+   "role": "drum",
+   "kind": "kick",
+   "beat": 56.0,
+   "dur": 0.2,
+   "vel": 0.86
+  },
+  {
+   "role": "drum",
+   "kind": "hat",
+   "beat": 56.5,
+   "dur": 0.06,
+   "vel": 0.3
+  },
+  {
+   "role": "drum",
+   "kind": "kick",
+   "beat": 57.0,
+   "dur": 0.2,
+   "vel": 0.86
+  },
+  {
+   "role": "drum",
+   "kind": "hat",
+   "beat": 57.5,
+   "dur": 0.06,
+   "vel": 0.3
+  },
+  {
+   "role": "drum",
+   "kind": "kick",
+   "beat": 58.0,
+   "dur": 0.2,
+   "vel": 0.86
+  },
+  {
+   "role": "drum",
+   "kind": "hat",
+   "beat": 58.5,
+   "dur": 0.06,
+   "vel": 0.3
+  },
+  {
+   "role": "drum",
+   "kind": "kick",
+   "beat": 59.0,
+   "dur": 0.2,
+   "vel": 0.86
+  },
+  {
+   "role": "drum",
+   "kind": "hat",
+   "beat": 59.5,
+   "dur": 0.06,
+   "vel": 0.3
+  },
+  {
+   "role": "bass",
+   "beat": 56.5,
+   "dur": 0.38,
+   "note": 25,
+   "vel": 0.7
+  },
+  {
+   "role": "bass",
+   "beat": 57.5,
+   "dur": 0.38,
+   "note": 25,
+   "vel": 0.7
+  },
+  {
+   "role": "bass",
+   "beat": 58.5,
+   "dur": 0.38,
+   "note": 25,
+   "vel": 0.7
+  },
+  {
+   "role": "bass",
+   "beat": 59.5,
+   "dur": 0.38,
+   "note": 25,
+   "vel": 0.7
+  },
+  {
+   "role": "drum",
+   "kind": "kick",
+   "beat": 60.0,
+   "dur": 0.2,
+   "vel": 0.86
+  },
+  {
+   "role": "drum",
+   "kind": "hat",
+   "beat": 60.5,
+   "dur": 0.06,
+   "vel": 0.3
+  },
+  {
+   "role": "drum",
+   "kind": "kick",
+   "beat": 61.0,
+   "dur": 0.2,
+   "vel": 0.86
+  },
+  {
+   "role": "drum",
+   "kind": "hat",
+   "beat": 61.5,
+   "dur": 0.06,
+   "vel": 0.3
+  },
+  {
+   "role": "drum",
+   "kind": "kick",
+   "beat": 62.0,
+   "dur": 0.2,
+   "vel": 0.86
+  },
+  {
+   "role": "drum",
+   "kind": "hat",
+   "beat": 62.5,
+   "dur": 0.06,
+   "vel": 0.3
+  },
+  {
+   "role": "drum",
+   "kind": "kick",
+   "beat": 63.0,
+   "dur": 0.2,
+   "vel": 0.86
+  },
+  {
+   "role": "drum",
+   "kind": "hat",
+   "beat": 63.5,
+   "dur": 0.06,
+   "vel": 0.3
+  },
+  {
+   "role": "bass",
+   "beat": 60.5,
+   "dur": 0.38,
+   "note": 25,
+   "vel": 0.7
+  },
+  {
+   "role": "bass",
+   "beat": 61.5,
+   "dur": 0.38,
+   "note": 25,
+   "vel": 0.7
+  },
+  {
+   "role": "bass",
+   "beat": 62.5,
+   "dur": 0.38,
+   "note": 25,
+   "vel": 0.7
+  },
+  {
+   "role": "bass",
+   "beat": 63.5,
+   "dur": 0.38,
+   "note": 37,
+   "vel": 0.7
+  },
+  {
+   "role": "hook",
+   "beat": 0.0,
+   "dur": 0.5,
+   "note": 68,
+   "vel": 0.6
+  },
+  {
+   "role": "hook",
+   "beat": 0.75,
+   "dur": 0.5,
+   "note": 72,
+   "vel": 0.6
+  },
+  {
+   "role": "hook",
+   "beat": 1.5,
+   "dur": 1.0,
+   "note": 70,
+   "vel": 0.6
+  },
+  {
+   "role": "hook",
+   "beat": 16.0,
+   "dur": 0.5,
+   "note": 68,
+   "vel": 0.6
+  },
+  {
+   "role": "hook",
+   "beat": 16.75,
+   "dur": 0.5,
+   "note": 72,
+   "vel": 0.6
+  },
+  {
+   "role": "hook",
+   "beat": 17.5,
+   "dur": 1.0,
+   "note": 70,
+   "vel": 0.6
+  },
+  {
+   "role": "hook",
+   "beat": 32.0,
+   "dur": 0.5,
+   "note": 68,
+   "vel": 0.6
+  },
+  {
+   "role": "hook",
+   "beat": 32.75,
+   "dur": 0.5,
+   "note": 72,
+   "vel": 0.6
+  },
+  {
+   "role": "hook",
+   "beat": 33.5,
+   "dur": 1.0,
+   "note": 70,
+   "vel": 0.6
+  },
+  {
+   "role": "hook",
+   "beat": 48.0,
+   "dur": 0.5,
+   "note": 68,
+   "vel": 0.6
+  },
+  {
+   "role": "hook",
+   "beat": 48.75,
+   "dur": 0.5,
+   "note": 72,
+   "vel": 0.6
+  },
+  {
+   "role": "hook",
+   "beat": 49.5,
+   "dur": 1.0,
+   "note": 72,
+   "vel": 0.6
+  }
+ ]
+}

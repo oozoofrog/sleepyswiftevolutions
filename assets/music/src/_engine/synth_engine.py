@@ -222,6 +222,11 @@ def render_score(score, patch, sr=SR):
 
     buf = np.zeros((N, 2), dtype=np.float64)
     rng = np.random.default_rng(patch.get("seed", 42))
+    # Optional sidechain pump: drums go to their own bus and duck the rest on each kick.
+    # Tracks without "pump_db" keep the original single-bus path (byte-identical output).
+    pump_db = float(patch.get("pump_db", 0.0))
+    dbuf = np.zeros((N, 2), dtype=np.float64) if pump_db else buf
+    kick_starts = []
 
     for ev in score["events"]:
         role = ev["role"]
@@ -243,7 +248,19 @@ def render_score(score, patch, sr=SR):
             circular_add(buf, start_samp, sig)
         elif role == "drum":
             sig = synth_drum_hit(ev["kind"], vel, rng, patch, sr)
-            circular_add(buf, start_samp, sig)
+            circular_add(dbuf, start_samp, sig)
+            if ev["kind"] == "kick":
+                kick_starts.append(start_samp)
+
+    if pump_db:
+        release = float(patch.get("pump_release_s", 0.22))
+        L = int(release * sr)
+        curve = 1.0 - (1.0 - 10.0 ** (-pump_db / 20.0)) * (1.0 - np.linspace(0.0, 1.0, L)) ** 2
+        gain = np.ones(N)
+        for k in kick_starts:
+            idx = (k + np.arange(L)) % N
+            gain[idx] = np.minimum(gain[idx], curve)
+        buf = buf * gain[:, None] + dbuf
 
     stereo = circular_stereo_fx(buf, bpm, patch, sr)
     # Normalize peak safely to target RMS/LUFS
