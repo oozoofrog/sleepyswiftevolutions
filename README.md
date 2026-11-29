@@ -161,6 +161,8 @@ pnpm evo upload SE-0001 --format long --publish-at 2026-12-01T18:00:00+09:00
 | `pnpm evo init next` | 다음 미업로드 Proposal 폴더 초기화 |
 | `pnpm evo validate SE-0001` | `script.json` 스키마 및 길이 검증 |
 | `pnpm evo voice SE-0001 --tts macos-say` | macOS `say`로 로컬 오프라인 음성 테스트 |
+| `pnpm evo music SE-0001` | `assets/music/`의 곡마다 실제 내레이션을 섞은 미리듣기(앞 45초)를 `out/music-preview/`에 만듭니다 |
+| `pnpm evo music SE-0001 --pick quiet-pulse.m4a` | 들어 보고 고른 곡을 `script.json`에 기록합니다. 고른 곡이 없으면 `render`가 멈춥니다(`--no-music`으로 음악 없이 렌더링) |
 | `pnpm evo render SE-0001 --thumbs-only` | 썸네일 PNG만 빠르게 재생성 |
 | `pnpm evo upload SE-0001 --dry-run` | 업로드 전 메타데이터 시뮬레이션 |
 

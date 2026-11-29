@@ -1,0 +1,22 @@
+{
+  "seed": 1003,
+  "target_rms_dbfs": -14.1,
+  "pad_gain": 0.2,
+  "pad_cutoff_hz": 1020.0,
+  "pad_detune_cents": 9.0,
+  "pad_release": 1.1,
+  "hook_gain": 0.45,
+  "hook_fm_ratio": 2.0,
+  "hook_fm_index": 1.25,
+  "hook_shimmer_ratio": 4.0,
+  "hook_shimmer_gain": 0.27,
+  "bass_gain": 0.31,
+  "bass_cutoff_hz": 300.0,
+  "arp_gain": 0.13,
+  "arp_cutoff_hz": 840.0,
+  "delay_wet": 0.21,
+  "reverb_wet": 0.22,
+  "reverb_decay_s": 1.65,
+  "speech_carve_db": -6.4,
+  "air_shelf_db": 1.8
+}

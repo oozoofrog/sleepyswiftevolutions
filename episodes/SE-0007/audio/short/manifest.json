@@ -4,9 +4,9 @@
   "provider": "qwen3-clone",
   "voice": "voice-profile",
   "fps": 30,
-  "totalDurationSec": 30.118,
-  "totalFrames": 904,
-  "generatedAt": "2026-11-28T11:14:13.143Z",
+  "totalDurationSec": 32.117,
+  "totalFrames": 964,
+  "generatedAt": "2026-11-29T04:40:16.316Z",
   "scenes": [
     {
       "sceneId": "s01-loop",
@@ -43,46 +43,46 @@
     },
     {
       "sceneId": "s02-answer",
-      "endingDigest": "1f19ecd4ffd2fd61ee7d353d2301fc777eaf5844ee2cb1ae071e4fbc5720c153",
-      "audioFile": "short/s02-answer.mp3",
-      "durationSec": 7.036,
+      "endingDigest": "944676cf3ff8e7f41c133a6d7d932a4efe16a75d2e7727879c4d733d446f4c0e",
+      "audioFile": "short/revision-JVIty1/s02-answer.mp3",
+      "durationSec": 8.103,
       "leadInSec": 0.35,
       "tailPadSec": 0.75,
-      "totalDurationSec": 8.136,
+      "totalDurationSec": 9.203,
       "startSec": 12.75,
-      "endSec": 20.886,
+      "endSec": 21.953,
       "cues": [
         {
           "startSec": 13.142,
-          "endSec": 15.467,
+          "endSec": 15.717,
           "text": "답은 for i in 0..<3입니다."
         },
         {
-          "startSec": 15.983,
-          "endSec": 20.133,
+          "startSec": 16.233,
+          "endSec": 21.2,
           "text": "코어 팀은 C 스타일 반복문이 드물고, 대부분 for-in이 더 읽기 쉽다고 봤습니다."
         }
       ]
     },
     {
       "sceneId": "s03-outro",
-      "endingDigest": "ff858b12fe1f4911ffe54791c75f9b4790b47ee8644098a8d7699f4943e7d5a4",
-      "audioFile": "short/s03-outro.mp3",
-      "durationSec": 8.132,
+      "endingDigest": "146d09b6d68081f7a720631e639e648f72fdecfb94f3b0acecef512fa90c284c",
+      "audioFile": "short/revision-JVIty1/s03-outro.mp3",
+      "durationSec": 9.064,
       "leadInSec": 0.35,
       "tailPadSec": 0.75,
-      "totalDurationSec": 9.232,
-      "startSec": 20.886,
-      "endSec": 30.118,
+      "totalDurationSec": 10.164,
+      "startSec": 21.953,
+      "endSec": 32.117,
       "cues": [
         {
-          "startSec": 21.253,
-          "endSec": 23.519,
+          "startSec": 22.345,
+          "endSec": 24.911,
           "text": "출력은 여전히 0, 1, 2입니다."
         },
         {
-          "startSec": 24.036,
-          "endSec": 29.368,
+          "startSec": 25.428,
+          "endSec": 31.361,
           "text": "드물게 쓰이고 Swift답지 않은 C 스타일 반복문을 없애 언어를 단순하게 만들려는 제안이었습니다."
         }
       ]

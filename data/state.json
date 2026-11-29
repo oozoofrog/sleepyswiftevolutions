@@ -279,17 +279,17 @@
       "proposalState": "implemented",
       "swiftVersion": "3.0",
       "stage": "rendered",
-      "updatedAt": "2026-11-28T11:20:24.922Z",
+      "updatedAt": "2026-11-29T04:42:37.208Z",
       "formats": {
         "long": {
-          "voicedAt": "2026-11-28T11:13:46.117Z",
-          "renderedAt": "2026-11-28T11:17:44.234Z",
-          "durationSec": 160.155
+          "voicedAt": "2026-11-29T04:39:58.538Z",
+          "renderedAt": "2026-11-29T04:42:23.389Z",
+          "durationSec": 162.725
         },
         "short": {
-          "voicedAt": "2026-11-28T11:14:13.160Z",
-          "renderedAt": "2026-11-28T11:20:24.922Z",
-          "durationSec": 30.118
+          "voicedAt": "2026-11-29T04:40:16.329Z",
+          "renderedAt": "2026-11-29T04:42:37.208Z",
+          "durationSec": 32.117
         }
       }
     },

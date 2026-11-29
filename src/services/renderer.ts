@@ -12,7 +12,7 @@ import {
 } from "@remotion/renderer";
 import { getConfig } from "../config/env";
 import { getEpisodePaths, REMOTION_ENTRY, type VideoFormat } from "../lib/paths";
-import { linkBackgroundMusic } from "../lib/music";
+import { linkBackgroundMusic, listMusicLibrary } from "../lib/music";
 import { maxStage, updateEpisodeState, writeJsonAtomic } from "../lib/state";
 import { buildSceneTimeline } from "../lib/timeline";
 import {
@@ -128,6 +128,8 @@ export interface RenderEpisodeOptions {
   thumbsOnly?: boolean;
   includeThumbs?: boolean;
   concurrency?: number;
+  /** Render without background music when the script names none. */
+  allowNoMusic?: boolean;
   onProgress?: (label: string, progress01: number) => void;
 }
 
@@ -156,6 +158,12 @@ export async function renderEpisode(
   const includeThumbs = options.includeThumbs ?? true;
   const thumbsOnly = options.thumbsOnly ?? false;
   const concurrency = options.concurrency ?? config.remotion.concurrency;
+  if (!thumbsOnly && !script.backgroundMusic && !options.allowNoMusic) {
+    throw new Error(
+      `배경 음악을 아직 고르지 않았습니다. \`pnpm evo music ${script.proposalId}\`로 미리듣기를 만들어 들어 본 뒤 ` +
+      `\`pnpm evo music ${script.proposalId} --pick <곡>\`으로 고르세요. 음악 없이 렌더링하려면 --no-music을 붙이세요.`,
+    );
+  }
 
   await fs.mkdir(paths.audioDir, { recursive: true });
   await fs.mkdir(paths.outDir, { recursive: true });
@@ -285,4 +293,75 @@ export async function renderEpisode(
   }
 
   return results;
+}
+
+export interface MusicPreviewResult {
+  track: string;
+  file: string;
+}
+
+/**
+ * Renders audio-only previews of the episode's narration mixed with each shared track.
+ * The previews use the production BackgroundMusic component and ducking, so they match
+ * the final mix. Narration audio MUST exist first (`pnpm evo voice`).
+ */
+export async function renderMusicPreviews(
+  proposalId: string,
+  options: { format?: VideoFormat; seconds?: number; tracks?: string[] } = {},
+): Promise<MusicPreviewResult[]> {
+  const format = options.format ?? "long";
+  const seconds = options.seconds ?? 45;
+  const script = await loadAndValidateScript(proposalId);
+  const paths = getEpisodePaths(script.proposalId);
+  const manifest = await prepareNarration(script, format);
+  if (!manifest) throw new Error("음성이 없습니다. 먼저 `pnpm evo voice`를 실행해 주세요.");
+
+  const library = await listMusicLibrary();
+  const tracks = options.tracks?.length ? options.tracks : library;
+  const missing = tracks.filter(track => !library.includes(track));
+  if (missing.length) throw new Error(`공용 음악 폴더에 없는 곡: ${missing.join(", ")}`);
+  if (!tracks.length) throw new Error("assets/music/에 곡이 없습니다.");
+
+  const outDir = path.join(paths.outDir, "music-preview");
+  await fs.mkdir(outDir, { recursive: true });
+  const unlinks = [];
+  for (const track of tracks) unlinks.push(await linkBackgroundMusic({ backgroundMusic: track }, paths.audioDir));
+  let serveUrl: string;
+  try {
+    serveUrl = await bundle({ entryPoint: REMOTION_ENTRY, publicDir: paths.audioDir });
+  } finally {
+    for (const unlink of unlinks) await unlink();
+  }
+
+  const browserExecutable = await resolveBrowserExecutable();
+  const compId = format === "long" ? "SwiftEvolutionLong" : "SwiftEvolutionShort";
+  const results: MusicPreviewResult[] = [];
+  for (const track of tracks) {
+    const inputProps = {
+      script: { ...script, backgroundMusic: { file: track, duckUnderNarration: true as const } },
+      format,
+      manifest,
+    } as unknown as Record<string, unknown>;
+    const composition = await selectComposition({ serveUrl, id: compId, inputProps, browserExecutable });
+    const lastFrame = Math.min(composition.durationInFrames, Math.round(seconds * composition.fps)) - 1;
+    const file = path.join(outDir, `${format}-${track.replace(/\.[^.]+$/, "")}.m4a`);
+    await renderMedia({
+      composition, serveUrl, codec: "aac", outputLocation: file, inputProps,
+      frameRange: [0, lastFrame], browserExecutable, overwrite: true,
+    });
+    results.push({ track, file });
+  }
+  return results;
+}
+
+/** Writes the chosen shared track into the episode script. */
+export async function pickBackgroundMusic(proposalId: string, track: string): Promise<string> {
+  const library = await listMusicLibrary();
+  if (!library.includes(track)) throw new Error(`공용 음악 폴더에 없는 곡입니다: ${track}`);
+  const script = await loadAndValidateScript(proposalId);
+  const scriptPath = getEpisodePaths(script.proposalId).scriptJson;
+  const raw = JSON.parse(await fs.readFile(scriptPath, "utf8"));
+  raw.backgroundMusic = { file: track, duckUnderNarration: true };
+  await fs.writeFile(scriptPath, `${JSON.stringify(raw, null, 2)}\n`);
+  return scriptPath;
 }

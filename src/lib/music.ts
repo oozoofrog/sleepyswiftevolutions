@@ -34,3 +34,9 @@ export async function linkBackgroundMusic(
   await fs.link(source, target).catch(() => fs.copyFile(source, target));
   return async () => { await fs.rm(target, { force: true }); };
 }
+
+/** Lists the shared tracks, sorted by file name. */
+export async function listMusicLibrary(): Promise<string[]> {
+  const entries = await fs.readdir(MUSIC_DIR).catch(() => [] as string[]);
+  return entries.filter(name => /^[a-zA-Z0-9_-]+\.(m4a|mp3|wav|flac)$/.test(name)).sort();
+}

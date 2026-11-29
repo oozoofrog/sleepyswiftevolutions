@@ -139,3 +139,7 @@ When content continues into the next layout, keep it visible and move or resize 
 In Korean narration and chapter titles, name the object and say what changes. When explaining a character table, state the number or the row and column. Run `pnpm lint:ko` before recording. [Examples and rule](../.wiki/sources/2026-11-27-unicode-chronology-release.md)
 
 For Korean history chapters, name the actual event or work. Use the source to identify who did what. A concise title can name the actor and activity, as in “제록스의 중국어 글꼴 개발”. [Creator feedback](../.wiki/sources/2026-11-27-unicode-sanjo-and-chapter-titles.md)
+
+## Choose background music by ear
+
+Keep background tracks in `assets/music/`. After narration exists, run `pnpm evo music <id>` and let the creator listen to each track under the real narration. Record the choice with `--pick`. Encode loops losslessly (FLAC) so the loop seam has no dropout. [Creator request and checks](../.wiki/sources/2026-11-29-se-0007-and-music-library.md)

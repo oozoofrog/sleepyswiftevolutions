@@ -14,11 +14,11 @@ import {
   syncEvolutionFeed,
 } from "./lib/evolution";
 import { parseProposalNumber, PROJECT_ROOT, type VideoFormat } from "./lib/paths";
-import { linkBackgroundMusic } from "./lib/music";
+import { linkBackgroundMusic, listMusicLibrary } from "./lib/music";
 import { computeProgressSummary, formatStage, productionStage, loadWorkspaceState } from "./lib/state";
 import { formatChapterTimestamp } from "./lib/subtitle";
 import { buildSceneTimeline, getEffectiveShortsScenes } from "./lib/timeline";
-import { prepareStudioProps, renderEpisode } from "./services/renderer";
+import { pickBackgroundMusic, prepareStudioProps, renderEpisode, renderMusicPreviews } from "./services/renderer";
 import {
   generateScriptWithLlm,
   loadAndValidateScript,
@@ -380,6 +380,30 @@ program
   });
 
 program
+  .command("music")
+  .argument("<idOrNext>", "Proposal ID 또는 next")
+  .description("공용 배경 음악을 실제 내레이션에 섞은 미리듣기를 만들고, 들어 본 곡을 대본에 기록합니다")
+  .option("--format <fmt>", "long | short", "long")
+  .option("--seconds <n>", "미리듣기 길이(초)", "45")
+  .option("--tracks <files...>", "미리듣기할 곡 파일 이름 (기본값: assets/music 전체)")
+  .option("--pick <file>", "미리듣기 후 고른 곡을 script.json에 기록합니다")
+  .action(async (idOrNext: string, opts: { format: string; seconds: string; tracks?: string[]; pick?: string }) => {
+    const { proposal } = await findProposal(idOrNext, { includeAll: true });
+    if (opts.pick) {
+      const scriptPath = await pickBackgroundMusic(proposal.id, opts.pick);
+      console.log(chalk.green(`✔ 배경 음악을 ${opts.pick}(으)로 정했습니다: ${scriptPath}`));
+      return;
+    }
+    const format: VideoFormat = opts.format === "short" ? "short" : "long";
+    console.log(chalk.cyan(`${proposal.id} 배경 음악 미리듣기 (${format}, 앞 ${opts.seconds}초)...`));
+    const previews = await renderMusicPreviews(proposal.id, {
+      format, seconds: Number(opts.seconds), tracks: opts.tracks,
+    });
+    for (const { track, file } of previews) console.log(`  - ${track}: ${file}`);
+    console.log(chalk.gray(`들어 본 뒤 \`pnpm evo music ${proposal.id} --pick <곡>\`으로 고르세요. 곡 목록: ${(await listMusicLibrary()).join(", ")}`));
+  });
+
+program
   .command("check-video <id>")
   .description("렌더링된 영상과 음성, 자막, 용어 주석의 표시 시점을 확인합니다")
   .option("--format <fmt>", "long | short | both", "both")
@@ -397,10 +421,11 @@ program
   .option("--thumbs-only", "영상 대신 썸네일 PNG만 렌더링", false)
   .option("--no-thumbs", "썸네일 생성을 건너뜁니다")
   .option("--concurrency <n>", "Remotion 렌더 동시성 워커 수")
+  .option("--no-music", "배경 음악을 고르지 않은 대본도 음악 없이 렌더링합니다")
   .action(
     async (
       idOrNext: string,
-      opts: { format: string; thumbsOnly?: boolean; thumbs: boolean; concurrency?: string },
+      opts: { format: string; thumbsOnly?: boolean; thumbs: boolean; concurrency?: string; music: boolean },
     ) => {
       const { proposal } = await findProposal(idOrNext, { includeAll: true });
       const format = parseFormatOption(opts.format);
@@ -412,6 +437,7 @@ program
         thumbsOnly: Boolean(opts.thumbsOnly),
         includeThumbs: opts.thumbs,
         concurrency,
+        allowNoMusic: !opts.music,
         onProgress: (label, progress01) => {
           console.log(chalk.gray(`  [${label}] ${Math.round(progress01 * 100)}%`));
         },

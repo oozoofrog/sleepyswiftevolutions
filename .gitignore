@@ -13,3 +13,4 @@ episodes/*/audio/**/*.aiff
 episodes/*/render-props.json
 episodes/*/audio/*/gentle-endings/*.wav
 scripts/__pycache__/
+episodes/*/out/music-preview/

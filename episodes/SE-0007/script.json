@@ -45,7 +45,35 @@
             "stages": [
               "C 스타일 for 반복문"
             ],
-            "panel": "code"
+            "panel": "code",
+            "references": [
+              {
+                "phrase": "3보다",
+                "offsetSec": 2.72,
+                "lines": [
+                  1
+                ],
+                "targets": [
+                  {
+                    "line": 1,
+                    "text": "i < 3"
+                  }
+                ]
+              },
+              {
+                "phrase": "하나씩",
+                "offsetSec": 3.76,
+                "lines": [
+                  1
+                ],
+                "targets": [
+                  {
+                    "line": 1,
+                    "text": "i++"
+                  }
+                ]
+              }
+            ]
           }
         },
         {
@@ -111,7 +139,22 @@
             "stages": [
               "for-in과 범위"
             ],
-            "panel": "codeAfter"
+            "panel": "codeAfter",
+            "references": [
+              {
+                "phrase": "for i in 0..<3",
+                "offsetSec": 0.64,
+                "lines": [
+                  1
+                ],
+                "targets": [
+                  {
+                    "line": 1,
+                    "text": "0..<3"
+                  }
+                ]
+              }
+            ]
           }
         },
         {
@@ -133,7 +176,22 @@
             "stages": [
               "for-in과 범위"
             ],
-            "panel": "codeAfter"
+            "panel": "codeAfter",
+            "references": [
+              {
+                "phrase": "범위",
+                "offsetSec": 2.16,
+                "lines": [
+                  1
+                ],
+                "targets": [
+                  {
+                    "line": 1,
+                    "text": "0..<3"
+                  }
+                ]
+              }
+            ]
           }
         },
         {
@@ -174,7 +232,7 @@
       "speech": [
         {
           "language": "ko",
-          "text": "이 문법을 없애자는 논의는 2015년 12월 3일, 에리카 새던이 포럼에 올린 질문에서 시작했습니다.",
+          "text": "이 문법을 없애자는 논의는 이천십오 년 십이월 삼일, 에리카 새던이 포럼에 올린 질문에서 시작했습니다.",
           "caption": "이 문법을 없애자는 논의는 2015년 12월 3일, 에리카 새던이 포럼에 올린 질문에서 시작했습니다.",
           "direction": {
             "stages": [
@@ -184,7 +242,7 @@
         },
         {
           "language": "ko",
-          "text": "11일 뒤 제안이 채택됐습니다.",
+          "text": "열하루 뒤 제안이 채택됐습니다.",
           "caption": "11일 뒤 제안이 채택됐습니다.",
           "direction": {
             "stages": [
@@ -255,7 +313,7 @@
       "speech": [
         {
           "language": "ko",
-          "text": "리뷰가 열린 12월 7일, 드미트리 그리벤코는 continue가 들어 있는 반복문을 걱정했습니다.",
+          "text": "리뷰가 열린 십이월 칠일, 드미트리 그리벤코는 컨티뉴가 들어 있는 반복문을 걱정했습니다.",
           "caption": "리뷰가 열린 12월 7일, 드미트리 그리벤코는 continue가 들어 있는 반복문을 걱정했습니다.",
           "direction": {
             "stages": [
@@ -266,18 +324,33 @@
         },
         {
           "language": "ko",
-          "text": "C 스타일 반복문은 continue 뒤에도 증가식을 실행합니다.",
+          "text": "씨 스타일 반복문은 컨티뉴 뒤에도 증가식을 실행합니다.",
           "caption": "C 스타일 반복문은 continue 뒤에도 증가식을 실행합니다.",
           "direction": {
             "stages": [
               "continue와 증가식"
             ],
-            "panel": "code"
+            "panel": "code",
+            "references": [
+              {
+                "phrase": "continue",
+                "offsetSec": 1.6,
+                "lines": [
+                  3
+                ],
+                "targets": [
+                  {
+                    "line": 3,
+                    "text": "continue"
+                  }
+                ]
+              }
+            ]
           }
         },
         {
           "language": "ko",
-          "text": "while로 옮기면 증가식을 본문 안에 직접 적어야 합니다.",
+          "text": "와일로 옮기면 증가식을 본문 안에 직접 적어야 합니다.",
           "caption": "while로 옮기면 증가식을 본문 안에 직접 적어야 합니다.",
           "direction": {
             "stages": [
@@ -294,7 +367,22 @@
             "stages": [
               "continue와 증가식"
             ],
-            "panel": "code"
+            "panel": "code",
+            "references": [
+              {
+                "phrase": "마지막 줄",
+                "offsetSec": 2.4,
+                "lines": [
+                  5
+                ],
+                "targets": [
+                  {
+                    "line": 5,
+                    "text": "i += 1"
+                  }
+                ]
+              }
+            ]
           }
         },
         {
@@ -305,7 +393,22 @@
             "stages": [
               "continue와 증가식"
             ],
-            "panel": "code"
+            "panel": "code",
+            "references": [
+              {
+                "phrase": "i는 0에",
+                "offsetSec": 0.0,
+                "lines": [
+                  1
+                ],
+                "targets": [
+                  {
+                    "line": 1,
+                    "text": "i = 0"
+                  }
+                ]
+              }
+            ]
           }
         }
       ],
@@ -351,18 +454,51 @@
         },
         {
           "language": "ko",
-          "text": "새 문법에서는 stride 두 개를 zip으로 묶습니다.",
+          "text": "새 문법에서는 스트라이드 두 개를 집으로 묶습니다.",
           "caption": "새 문법에서는 stride 두 개를 zip으로 묶습니다.",
           "direction": {
             "stages": [
               "두 변수를 함께 움직이는 반복"
             ],
-            "panel": "codeAfter"
+            "panel": "codeAfter",
+            "references": [
+              {
+                "phrase": "stride",
+                "offsetSec": 0.96,
+                "lines": [
+                  1,
+                  2
+                ],
+                "targets": [
+                  {
+                    "line": 1,
+                    "text": "stride"
+                  },
+                  {
+                    "line": 2,
+                    "text": "stride"
+                  }
+                ]
+              },
+              {
+                "phrase": "zip",
+                "offsetSec": 2.08,
+                "lines": [
+                  3
+                ],
+                "targets": [
+                  {
+                    "line": 3,
+                    "text": "zip"
+                  }
+                ]
+              }
+            ]
           }
         },
         {
           "language": "ko",
-          "text": "데이비드 오언스는 최적화하지 않은 빌드에서 새 코드가 약 17배 느리다고 측정했습니다.",
+          "text": "데이비드 오언스는 최적화하지 않은 빌드에서 새 코드가 약 십칠 배 느리다고 측정했습니다.",
           "caption": "데이비드 오언스는 최적화하지 않은 빌드에서 새 코드가 약 17배 느리다고 측정했습니다.",
           "direction": {
             "stages": [
@@ -373,7 +509,7 @@
         },
         {
           "language": "ko",
-          "text": "최적화한 빌드에서도 약 2배 느렸습니다.",
+          "text": "최적화한 빌드에서도 약 두 배 느렸습니다.",
           "caption": "최적화한 빌드에서도 약 2배 느렸습니다.",
           "direction": {
             "stages": [
@@ -384,7 +520,7 @@
         },
         {
           "language": "ko",
-          "text": "토르스텐은 이 결과와 defer를 쓰자는 제안을 이유로 지지를 철회했습니다.",
+          "text": "토르스텐은 이 결과와 디퍼를 쓰자는 제안을 이유로 지지를 철회했습니다.",
           "caption": "토르스텐은 이 결과와 defer를 쓰자는 제안을 이유로 지지를 철회했습니다.",
           "direction": {
             "stages": [
@@ -441,7 +577,7 @@
       "speech": [
         {
           "language": "ko",
-          "text": "12월 14일, 리뷰를 맡은 더그 그레거가 채택을 발표했습니다.",
+          "text": "십이월 십사일, 리뷰를 맡은 더그 그레거가 채택을 발표했습니다.",
           "caption": "12월 14일, 리뷰를 맡은 더그 그레거가 채택을 발표했습니다.",
           "direction": {
             "stages": [
@@ -452,7 +588,7 @@
         },
         {
           "language": "ko",
-          "text": "코어 팀은 C 스타일 반복문이 Swift 코드에서 드물다고 봤습니다.",
+          "text": "코어 팀은 씨 스타일 반복문이 스위프트 코드에서 드물다고 봤습니다.",
           "caption": "코어 팀은 C 스타일 반복문이 Swift 코드에서 드물다고 봤습니다.",
           "direction": {
             "stages": [
@@ -474,7 +610,7 @@
         },
         {
           "language": "ko",
-          "text": "성능 차이는 최적화로 줄일 수 있고, 급한 코드에는 while을 쓰면 된다고 판단했습니다.",
+          "text": "성능 차이는 최적화로 줄일 수 있고, 급한 코드에는 와일을 쓰면 된다고 판단했습니다.",
           "caption": "성능 차이는 최적화로 줄일 수 있고, 급한 코드에는 while을 쓰면 된다고 판단했습니다.",
           "direction": {
             "stages": [
@@ -491,7 +627,22 @@
             "stages": [
               "더그 그레거의 채택 발표"
             ],
-            "panel": "code"
+            "panel": "code",
+            "references": [
+              {
+                "phrase": "reversed()",
+                "offsetSec": 0.64,
+                "lines": [
+                  1
+                ],
+                "targets": [
+                  {
+                    "line": 1,
+                    "text": "reversed()"
+                  }
+                ]
+              }
+            ]
           }
         }
       ],
@@ -536,7 +687,22 @@
             "stages": [
               "처음 반복문으로"
             ],
-            "panel": "codeAfter"
+            "panel": "codeAfter",
+            "references": [
+              {
+                "phrase": "for i in 0..<3",
+                "offsetSec": 0.48,
+                "lines": [
+                  1
+                ],
+                "targets": [
+                  {
+                    "line": 1,
+                    "text": "0..<3"
+                  }
+                ]
+              }
+            ]
           }
         },
         {
@@ -552,7 +718,7 @@
         },
         {
           "language": "ko",
-          "text": "드물게 쓰이고 Swift답지 않은 C 스타일 반복문을 없애 언어를 단순하게 만들려는 제안이었습니다.",
+          "text": "드물게 쓰이고 스위프트답지 않은 씨 스타일 반복문을 없애 언어를 단순하게 만들려는 제안이었습니다.",
           "caption": "드물게 쓰이고 Swift답지 않은 C 스타일 반복문을 없애 언어를 단순하게 만들려는 제안이었습니다.",
           "direction": {
             "stages": [
@@ -610,10 +776,6 @@
   },
   "visualStyle": "archive-print",
   "narrationMix": "soft",
-  "backgroundMusic": {
-    "file": "quiet-pulse.m4a",
-    "duckUnderNarration": true
-  },
   "shortCloneTempo": 1.2,
   "showStageLabels": false,
   "sceneTransition": "shared-layout",
@@ -693,12 +855,27 @@
             "stages": [
               "for-in과 범위"
             ],
-            "panel": "codeAfter"
+            "panel": "codeAfter",
+            "references": [
+              {
+                "phrase": "for i in 0..<3",
+                "offsetSec": 0.48,
+                "lines": [
+                  1
+                ],
+                "targets": [
+                  {
+                    "line": 1,
+                    "text": "0..<3"
+                  }
+                ]
+              }
+            ]
           }
         },
         {
           "language": "ko",
-          "text": "코어 팀은 C 스타일 반복문이 드물고, 대부분 for-in이 더 읽기 쉽다고 봤습니다.",
+          "text": "코어 팀은 씨 스타일 반복문이 드물고, 대부분 포 인이 더 읽기 쉽다고 봤습니다.",
           "caption": "코어 팀은 C 스타일 반복문이 드물고, 대부분 for-in이 더 읽기 쉽다고 봤습니다.",
           "direction": {
             "stages": [
@@ -738,7 +915,7 @@
         },
         {
           "language": "ko",
-          "text": "드물게 쓰이고 Swift답지 않은 C 스타일 반복문을 없애 언어를 단순하게 만들려는 제안이었습니다.",
+          "text": "드물게 쓰이고 스위프트답지 않은 씨 스타일 반복문을 없애 언어를 단순하게 만들려는 제안이었습니다.",
           "caption": "드물게 쓰이고 Swift답지 않은 C 스타일 반복문을 없애 언어를 단순하게 만들려는 제안이었습니다.",
           "direction": {
             "stages": [
@@ -753,5 +930,9 @@
         "code": "for i in 0..<3 {\n    print(i)\n}"
       }
     }
-  ]
+  ],
+  "backgroundMusic": {
+    "file": "lunar-concurrency.flac",
+    "duckUnderNarration": true
+  }
 }

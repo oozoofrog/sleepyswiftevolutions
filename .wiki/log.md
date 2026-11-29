@@ -166,3 +166,4 @@ type: chronicle
 
 - 2026-11-28 · Published the Unicode chronology full edition (`eVXZMR9GoK8`) and Short (`UvNizJ4WiqE`) publicly into playlist `유니코드 연대기` (`PLfEnlqRjmO_8`), completed custom thumbnails and 4-language captions via YouTube API + Chrome Studio, and linked [[2026-11-28-unicode-youtube-publication]] in [[overview]].
 - 2026-11-28 · Published all 7 published Shorts (`SE-0001`–`SE-0006` and `unicode-1.0`) as Korean-subtitled Instagram Reels on `@oozoofrog` via Google Chrome (`DgRohDsx5oC`–`DgRq_zcBET7`), saved `SE-0004-9x16-ko.mp4` and [instagram-reels-receipt.json](../data/instagram-reels-receipt.json), and linked [[2026-11-28-instagram-reels-publication]] in [[overview]].
+- 2026-11-29 · Produced SE-0007 (script, voice, render, four caption languages, Korean burned-in copies), added the shared music library with listen-before-render selection, and linked [[2026-11-29-se-0007-and-music-library]].

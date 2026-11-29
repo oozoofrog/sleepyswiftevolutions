@@ -1,0 +1,1178 @@
+{
+  "bpm": 94,
+  "bars": 16,
+  "beats_per_bar": 4,
+  "key": "Db major",
+  "events": [
+    {
+      "role": "pad",
+      "beat": 0.0,
+      "dur": 3.85,
+      "notes": [
+        49,
+        53,
+        56,
+        60,
+        63
+      ],
+      "vel": 0.76
+    },
+    {
+      "role": "pad",
+      "beat": 4.0,
+      "dur": 3.85,
+      "notes": [
+        46,
+        49,
+        53,
+        56,
+        60
+      ],
+      "vel": 0.76
+    },
+    {
+      "role": "pad",
+      "beat": 8.0,
+      "dur": 3.85,
+      "notes": [
+        42,
+        46,
+        49,
+        53,
+        56
+      ],
+      "vel": 0.76
+    },
+    {
+      "role": "bass",
+      "beat": 8.0,
+      "dur": 1.8,
+      "note": 30,
+      "vel": 0.75
+    },
+    {
+      "role": "bass",
+      "beat": 10.0,
+      "dur": 1.5,
+      "note": 30,
+      "vel": 0.66
+    },
+    {
+      "role": "pad",
+      "beat": 12.0,
+      "dur": 3.85,
+      "notes": [
+        44,
+        48,
+        51,
+        53,
+        56
+      ],
+      "vel": 0.76
+    },
+    {
+      "role": "bass",
+      "beat": 12.0,
+      "dur": 1.8,
+      "note": 32,
+      "vel": 0.75
+    },
+    {
+      "role": "bass",
+      "beat": 14.0,
+      "dur": 1.5,
+      "note": 32,
+      "vel": 0.66
+    },
+    {
+      "role": "hook",
+      "beat": 0.0,
+      "dur": 1.2,
+      "note": 68,
+      "vel": 0.85
+    },
+    {
+      "role": "hook",
+      "beat": 1.5,
+      "dur": 1.5,
+      "note": 73,
+      "vel": 0.84
+    },
+    {
+      "role": "hook",
+      "beat": 4.0,
+      "dur": 1.4,
+      "note": 72,
+      "vel": 0.82
+    },
+    {
+      "role": "hook",
+      "beat": 6.0,
+      "dur": 1.4,
+      "note": 68,
+      "vel": 0.78
+    },
+    {
+      "role": "hook",
+      "beat": 8.0,
+      "dur": 1.5,
+      "note": 65,
+      "vel": 0.82
+    },
+    {
+      "role": "hook",
+      "beat": 10.0,
+      "dur": 1.4,
+      "note": 68,
+      "vel": 0.8
+    },
+    {
+      "role": "hook",
+      "beat": 12.0,
+      "dur": 2.2,
+      "note": 68,
+      "vel": 0.8
+    },
+    {
+      "role": "pad",
+      "beat": 16.0,
+      "dur": 3.85,
+      "notes": [
+        49,
+        53,
+        56,
+        60,
+        75
+      ],
+      "vel": 0.82
+    },
+    {
+      "role": "bass",
+      "beat": 16.0,
+      "dur": 1.8,
+      "note": 37,
+      "vel": 0.75
+    },
+    {
+      "role": "bass",
+      "beat": 18.0,
+      "dur": 1.5,
+      "note": 37,
+      "vel": 0.66
+    },
+    {
+      "role": "arp",
+      "beat": 16.0,
+      "dur": 0.32,
+      "note": 61,
+      "vel": 0.52
+    },
+    {
+      "role": "arp",
+      "beat": 16.5,
+      "dur": 0.32,
+      "note": 53,
+      "vel": 0.38
+    },
+    {
+      "role": "arp",
+      "beat": 17.0,
+      "dur": 0.32,
+      "note": 68,
+      "vel": 0.52
+    },
+    {
+      "role": "arp",
+      "beat": 17.5,
+      "dur": 0.32,
+      "note": 60,
+      "vel": 0.38
+    },
+    {
+      "role": "arp",
+      "beat": 18.0,
+      "dur": 0.32,
+      "note": 75,
+      "vel": 0.52
+    },
+    {
+      "role": "arp",
+      "beat": 18.5,
+      "dur": 0.32,
+      "note": 49,
+      "vel": 0.38
+    },
+    {
+      "role": "arp",
+      "beat": 19.0,
+      "dur": 0.32,
+      "note": 65,
+      "vel": 0.52
+    },
+    {
+      "role": "arp",
+      "beat": 19.5,
+      "dur": 0.32,
+      "note": 56,
+      "vel": 0.38
+    },
+    {
+      "role": "drum",
+      "kind": "kick",
+      "beat": 16.0,
+      "dur": 0.2,
+      "vel": 0.48
+    },
+    {
+      "role": "drum",
+      "kind": "hat",
+      "beat": 18.0,
+      "dur": 0.1,
+      "vel": 0.42
+    },
+    {
+      "role": "pad",
+      "beat": 20.0,
+      "dur": 3.85,
+      "notes": [
+        46,
+        49,
+        53,
+        56,
+        72
+      ],
+      "vel": 0.82
+    },
+    {
+      "role": "bass",
+      "beat": 20.0,
+      "dur": 1.8,
+      "note": 34,
+      "vel": 0.75
+    },
+    {
+      "role": "bass",
+      "beat": 22.0,
+      "dur": 1.5,
+      "note": 34,
+      "vel": 0.66
+    },
+    {
+      "role": "arp",
+      "beat": 20.0,
+      "dur": 0.32,
+      "note": 58,
+      "vel": 0.52
+    },
+    {
+      "role": "arp",
+      "beat": 20.5,
+      "dur": 0.32,
+      "note": 49,
+      "vel": 0.38
+    },
+    {
+      "role": "arp",
+      "beat": 21.0,
+      "dur": 0.32,
+      "note": 65,
+      "vel": 0.52
+    },
+    {
+      "role": "arp",
+      "beat": 21.5,
+      "dur": 0.32,
+      "note": 56,
+      "vel": 0.38
+    },
+    {
+      "role": "arp",
+      "beat": 22.0,
+      "dur": 0.32,
+      "note": 72,
+      "vel": 0.52
+    },
+    {
+      "role": "arp",
+      "beat": 22.5,
+      "dur": 0.32,
+      "note": 46,
+      "vel": 0.38
+    },
+    {
+      "role": "arp",
+      "beat": 23.0,
+      "dur": 0.32,
+      "note": 61,
+      "vel": 0.52
+    },
+    {
+      "role": "arp",
+      "beat": 23.5,
+      "dur": 0.32,
+      "note": 53,
+      "vel": 0.38
+    },
+    {
+      "role": "drum",
+      "kind": "kick",
+      "beat": 20.0,
+      "dur": 0.2,
+      "vel": 0.48
+    },
+    {
+      "role": "drum",
+      "kind": "hat",
+      "beat": 22.0,
+      "dur": 0.1,
+      "vel": 0.42
+    },
+    {
+      "role": "drum",
+      "kind": "snare",
+      "beat": 23.0,
+      "dur": 0.1,
+      "vel": 0.36
+    },
+    {
+      "role": "pad",
+      "beat": 24.0,
+      "dur": 3.85,
+      "notes": [
+        42,
+        46,
+        49,
+        53,
+        68
+      ],
+      "vel": 0.82
+    },
+    {
+      "role": "bass",
+      "beat": 24.0,
+      "dur": 1.8,
+      "note": 30,
+      "vel": 0.75
+    },
+    {
+      "role": "bass",
+      "beat": 26.0,
+      "dur": 1.5,
+      "note": 30,
+      "vel": 0.66
+    },
+    {
+      "role": "arp",
+      "beat": 24.0,
+      "dur": 0.32,
+      "note": 54,
+      "vel": 0.52
+    },
+    {
+      "role": "arp",
+      "beat": 24.5,
+      "dur": 0.32,
+      "note": 46,
+      "vel": 0.38
+    },
+    {
+      "role": "arp",
+      "beat": 25.0,
+      "dur": 0.32,
+      "note": 61,
+      "vel": 0.52
+    },
+    {
+      "role": "arp",
+      "beat": 25.5,
+      "dur": 0.32,
+      "note": 53,
+      "vel": 0.38
+    },
+    {
+      "role": "arp",
+      "beat": 26.0,
+      "dur": 0.32,
+      "note": 68,
+      "vel": 0.52
+    },
+    {
+      "role": "arp",
+      "beat": 26.5,
+      "dur": 0.32,
+      "note": 42,
+      "vel": 0.38
+    },
+    {
+      "role": "arp",
+      "beat": 27.0,
+      "dur": 0.32,
+      "note": 58,
+      "vel": 0.52
+    },
+    {
+      "role": "arp",
+      "beat": 27.5,
+      "dur": 0.32,
+      "note": 49,
+      "vel": 0.38
+    },
+    {
+      "role": "drum",
+      "kind": "kick",
+      "beat": 24.0,
+      "dur": 0.2,
+      "vel": 0.48
+    },
+    {
+      "role": "drum",
+      "kind": "hat",
+      "beat": 26.0,
+      "dur": 0.1,
+      "vel": 0.42
+    },
+    {
+      "role": "pad",
+      "beat": 28.0,
+      "dur": 3.85,
+      "notes": [
+        44,
+        48,
+        51,
+        53,
+        68
+      ],
+      "vel": 0.82
+    },
+    {
+      "role": "bass",
+      "beat": 28.0,
+      "dur": 1.8,
+      "note": 32,
+      "vel": 0.75
+    },
+    {
+      "role": "bass",
+      "beat": 30.0,
+      "dur": 1.5,
+      "note": 32,
+      "vel": 0.66
+    },
+    {
+      "role": "arp",
+      "beat": 28.0,
+      "dur": 0.32,
+      "note": 56,
+      "vel": 0.52
+    },
+    {
+      "role": "arp",
+      "beat": 28.5,
+      "dur": 0.32,
+      "note": 48,
+      "vel": 0.38
+    },
+    {
+      "role": "arp",
+      "beat": 29.0,
+      "dur": 0.32,
+      "note": 63,
+      "vel": 0.52
+    },
+    {
+      "role": "arp",
+      "beat": 29.5,
+      "dur": 0.32,
+      "note": 53,
+      "vel": 0.38
+    },
+    {
+      "role": "arp",
+      "beat": 30.0,
+      "dur": 0.32,
+      "note": 68,
+      "vel": 0.52
+    },
+    {
+      "role": "arp",
+      "beat": 30.5,
+      "dur": 0.32,
+      "note": 44,
+      "vel": 0.38
+    },
+    {
+      "role": "arp",
+      "beat": 31.0,
+      "dur": 0.32,
+      "note": 60,
+      "vel": 0.52
+    },
+    {
+      "role": "arp",
+      "beat": 31.5,
+      "dur": 0.32,
+      "note": 51,
+      "vel": 0.38
+    },
+    {
+      "role": "drum",
+      "kind": "kick",
+      "beat": 28.0,
+      "dur": 0.2,
+      "vel": 0.48
+    },
+    {
+      "role": "drum",
+      "kind": "hat",
+      "beat": 30.0,
+      "dur": 0.1,
+      "vel": 0.42
+    },
+    {
+      "role": "drum",
+      "kind": "snare",
+      "beat": 31.0,
+      "dur": 0.1,
+      "vel": 0.36
+    },
+    {
+      "role": "hook",
+      "beat": 16.0,
+      "dur": 1.2,
+      "note": 73,
+      "vel": 0.86
+    },
+    {
+      "role": "hook",
+      "beat": 17.5,
+      "dur": 1.2,
+      "note": 75,
+      "vel": 0.84
+    },
+    {
+      "role": "hook",
+      "beat": 19.0,
+      "dur": 1.6,
+      "note": 77,
+      "vel": 0.84
+    },
+    {
+      "role": "hook",
+      "beat": 21.5,
+      "dur": 1.5,
+      "note": 73,
+      "vel": 0.8
+    },
+    {
+      "role": "hook",
+      "beat": 24.0,
+      "dur": 1.4,
+      "note": 70,
+      "vel": 0.82
+    },
+    {
+      "role": "hook",
+      "beat": 25.5,
+      "dur": 1.4,
+      "note": 73,
+      "vel": 0.8
+    },
+    {
+      "role": "hook",
+      "beat": 28.0,
+      "dur": 2.4,
+      "note": 72,
+      "vel": 0.82
+    },
+    {
+      "role": "pad",
+      "beat": 32.0,
+      "dur": 3.85,
+      "notes": [
+        49,
+        53,
+        56,
+        60,
+        63
+      ],
+      "vel": 0.85
+    },
+    {
+      "role": "bass",
+      "beat": 32.0,
+      "dur": 1.8,
+      "note": 37,
+      "vel": 0.75
+    },
+    {
+      "role": "bass",
+      "beat": 34.0,
+      "dur": 1.5,
+      "note": 37,
+      "vel": 0.66
+    },
+    {
+      "role": "arp",
+      "beat": 32.0,
+      "dur": 0.32,
+      "note": 61,
+      "vel": 0.52
+    },
+    {
+      "role": "arp",
+      "beat": 32.5,
+      "dur": 0.32,
+      "note": 53,
+      "vel": 0.38
+    },
+    {
+      "role": "arp",
+      "beat": 33.0,
+      "dur": 0.32,
+      "note": 68,
+      "vel": 0.52
+    },
+    {
+      "role": "arp",
+      "beat": 33.5,
+      "dur": 0.32,
+      "note": 60,
+      "vel": 0.38
+    },
+    {
+      "role": "arp",
+      "beat": 34.0,
+      "dur": 0.32,
+      "note": 75,
+      "vel": 0.52
+    },
+    {
+      "role": "arp",
+      "beat": 34.5,
+      "dur": 0.32,
+      "note": 49,
+      "vel": 0.38
+    },
+    {
+      "role": "arp",
+      "beat": 35.0,
+      "dur": 0.32,
+      "note": 65,
+      "vel": 0.52
+    },
+    {
+      "role": "arp",
+      "beat": 35.5,
+      "dur": 0.32,
+      "note": 56,
+      "vel": 0.38
+    },
+    {
+      "role": "drum",
+      "kind": "kick",
+      "beat": 32.0,
+      "dur": 0.2,
+      "vel": 0.48
+    },
+    {
+      "role": "drum",
+      "kind": "hat",
+      "beat": 34.0,
+      "dur": 0.1,
+      "vel": 0.42
+    },
+    {
+      "role": "pad",
+      "beat": 36.0,
+      "dur": 3.85,
+      "notes": [
+        46,
+        49,
+        53,
+        56,
+        60
+      ],
+      "vel": 0.85
+    },
+    {
+      "role": "bass",
+      "beat": 36.0,
+      "dur": 1.8,
+      "note": 34,
+      "vel": 0.75
+    },
+    {
+      "role": "bass",
+      "beat": 38.0,
+      "dur": 1.5,
+      "note": 34,
+      "vel": 0.66
+    },
+    {
+      "role": "arp",
+      "beat": 36.0,
+      "dur": 0.32,
+      "note": 58,
+      "vel": 0.52
+    },
+    {
+      "role": "arp",
+      "beat": 36.5,
+      "dur": 0.32,
+      "note": 49,
+      "vel": 0.38
+    },
+    {
+      "role": "arp",
+      "beat": 37.0,
+      "dur": 0.32,
+      "note": 65,
+      "vel": 0.52
+    },
+    {
+      "role": "arp",
+      "beat": 37.5,
+      "dur": 0.32,
+      "note": 56,
+      "vel": 0.38
+    },
+    {
+      "role": "arp",
+      "beat": 38.0,
+      "dur": 0.32,
+      "note": 72,
+      "vel": 0.52
+    },
+    {
+      "role": "arp",
+      "beat": 38.5,
+      "dur": 0.32,
+      "note": 46,
+      "vel": 0.38
+    },
+    {
+      "role": "arp",
+      "beat": 39.0,
+      "dur": 0.32,
+      "note": 61,
+      "vel": 0.52
+    },
+    {
+      "role": "arp",
+      "beat": 39.5,
+      "dur": 0.32,
+      "note": 53,
+      "vel": 0.38
+    },
+    {
+      "role": "drum",
+      "kind": "kick",
+      "beat": 36.0,
+      "dur": 0.2,
+      "vel": 0.48
+    },
+    {
+      "role": "drum",
+      "kind": "hat",
+      "beat": 38.0,
+      "dur": 0.1,
+      "vel": 0.42
+    },
+    {
+      "role": "drum",
+      "kind": "snare",
+      "beat": 39.0,
+      "dur": 0.1,
+      "vel": 0.36
+    },
+    {
+      "role": "pad",
+      "beat": 40.0,
+      "dur": 3.85,
+      "notes": [
+        42,
+        46,
+        49,
+        53,
+        56
+      ],
+      "vel": 0.85
+    },
+    {
+      "role": "bass",
+      "beat": 40.0,
+      "dur": 1.8,
+      "note": 30,
+      "vel": 0.75
+    },
+    {
+      "role": "bass",
+      "beat": 42.0,
+      "dur": 1.5,
+      "note": 30,
+      "vel": 0.66
+    },
+    {
+      "role": "arp",
+      "beat": 40.0,
+      "dur": 0.32,
+      "note": 54,
+      "vel": 0.52
+    },
+    {
+      "role": "arp",
+      "beat": 40.5,
+      "dur": 0.32,
+      "note": 46,
+      "vel": 0.38
+    },
+    {
+      "role": "arp",
+      "beat": 41.0,
+      "dur": 0.32,
+      "note": 61,
+      "vel": 0.52
+    },
+    {
+      "role": "arp",
+      "beat": 41.5,
+      "dur": 0.32,
+      "note": 53,
+      "vel": 0.38
+    },
+    {
+      "role": "arp",
+      "beat": 42.0,
+      "dur": 0.32,
+      "note": 68,
+      "vel": 0.52
+    },
+    {
+      "role": "arp",
+      "beat": 42.5,
+      "dur": 0.32,
+      "note": 42,
+      "vel": 0.38
+    },
+    {
+      "role": "arp",
+      "beat": 43.0,
+      "dur": 0.32,
+      "note": 58,
+      "vel": 0.52
+    },
+    {
+      "role": "arp",
+      "beat": 43.5,
+      "dur": 0.32,
+      "note": 49,
+      "vel": 0.38
+    },
+    {
+      "role": "drum",
+      "kind": "kick",
+      "beat": 40.0,
+      "dur": 0.2,
+      "vel": 0.48
+    },
+    {
+      "role": "drum",
+      "kind": "hat",
+      "beat": 42.0,
+      "dur": 0.1,
+      "vel": 0.42
+    },
+    {
+      "role": "pad",
+      "beat": 44.0,
+      "dur": 3.85,
+      "notes": [
+        44,
+        48,
+        51,
+        53,
+        56
+      ],
+      "vel": 0.85
+    },
+    {
+      "role": "bass",
+      "beat": 44.0,
+      "dur": 1.8,
+      "note": 32,
+      "vel": 0.75
+    },
+    {
+      "role": "bass",
+      "beat": 46.0,
+      "dur": 1.5,
+      "note": 32,
+      "vel": 0.66
+    },
+    {
+      "role": "arp",
+      "beat": 44.0,
+      "dur": 0.32,
+      "note": 56,
+      "vel": 0.52
+    },
+    {
+      "role": "arp",
+      "beat": 44.5,
+      "dur": 0.32,
+      "note": 48,
+      "vel": 0.38
+    },
+    {
+      "role": "arp",
+      "beat": 45.0,
+      "dur": 0.32,
+      "note": 63,
+      "vel": 0.52
+    },
+    {
+      "role": "arp",
+      "beat": 45.5,
+      "dur": 0.32,
+      "note": 53,
+      "vel": 0.38
+    },
+    {
+      "role": "arp",
+      "beat": 46.0,
+      "dur": 0.32,
+      "note": 68,
+      "vel": 0.52
+    },
+    {
+      "role": "arp",
+      "beat": 46.5,
+      "dur": 0.32,
+      "note": 44,
+      "vel": 0.38
+    },
+    {
+      "role": "arp",
+      "beat": 47.0,
+      "dur": 0.32,
+      "note": 60,
+      "vel": 0.52
+    },
+    {
+      "role": "arp",
+      "beat": 47.5,
+      "dur": 0.32,
+      "note": 51,
+      "vel": 0.38
+    },
+    {
+      "role": "drum",
+      "kind": "kick",
+      "beat": 44.0,
+      "dur": 0.2,
+      "vel": 0.48
+    },
+    {
+      "role": "drum",
+      "kind": "hat",
+      "beat": 46.0,
+      "dur": 0.1,
+      "vel": 0.42
+    },
+    {
+      "role": "drum",
+      "kind": "snare",
+      "beat": 47.0,
+      "dur": 0.1,
+      "vel": 0.36
+    },
+    {
+      "role": "hook",
+      "beat": 32.5,
+      "dur": 1.2,
+      "note": 77,
+      "vel": 0.84
+    },
+    {
+      "role": "hook",
+      "beat": 34.0,
+      "dur": 1.2,
+      "note": 73,
+      "vel": 0.8
+    },
+    {
+      "role": "hook",
+      "beat": 36.0,
+      "dur": 1.5,
+      "note": 72,
+      "vel": 0.82
+    },
+    {
+      "role": "hook",
+      "beat": 38.5,
+      "dur": 1.2,
+      "note": 68,
+      "vel": 0.78
+    },
+    {
+      "role": "hook",
+      "beat": 40.5,
+      "dur": 1.4,
+      "note": 70,
+      "vel": 0.82
+    },
+    {
+      "role": "hook",
+      "beat": 42.5,
+      "dur": 1.2,
+      "note": 68,
+      "vel": 0.78
+    },
+    {
+      "role": "hook",
+      "beat": 44.5,
+      "dur": 2.0,
+      "note": 65,
+      "vel": 0.8
+    },
+    {
+      "role": "pad",
+      "beat": 48.0,
+      "dur": 3.85,
+      "notes": [
+        49,
+        53,
+        56,
+        60
+      ],
+      "vel": 0.7
+    },
+    {
+      "role": "bass",
+      "beat": 48.0,
+      "dur": 1.8,
+      "note": 37,
+      "vel": 0.75
+    },
+    {
+      "role": "bass",
+      "beat": 50.0,
+      "dur": 1.5,
+      "note": 37,
+      "vel": 0.66
+    },
+    {
+      "role": "pad",
+      "beat": 52.0,
+      "dur": 3.85,
+      "notes": [
+        46,
+        49,
+        53,
+        56
+      ],
+      "vel": 0.7
+    },
+    {
+      "role": "bass",
+      "beat": 52.0,
+      "dur": 1.8,
+      "note": 34,
+      "vel": 0.75
+    },
+    {
+      "role": "bass",
+      "beat": 54.0,
+      "dur": 1.5,
+      "note": 34,
+      "vel": 0.66
+    },
+    {
+      "role": "pad",
+      "beat": 56.0,
+      "dur": 3.85,
+      "notes": [
+        42,
+        46,
+        49,
+        53
+      ],
+      "vel": 0.7
+    },
+    {
+      "role": "bass",
+      "beat": 56.0,
+      "dur": 1.8,
+      "note": 30,
+      "vel": 0.75
+    },
+    {
+      "role": "bass",
+      "beat": 58.0,
+      "dur": 1.5,
+      "note": 30,
+      "vel": 0.66
+    },
+    {
+      "role": "pad",
+      "beat": 60.0,
+      "dur": 3.85,
+      "notes": [
+        44,
+        48,
+        51,
+        53
+      ],
+      "vel": 0.7
+    },
+    {
+      "role": "bass",
+      "beat": 60.0,
+      "dur": 1.8,
+      "note": 32,
+      "vel": 0.75
+    },
+    {
+      "role": "bass",
+      "beat": 62.0,
+      "dur": 1.5,
+      "note": 32,
+      "vel": 0.66
+    },
+    {
+      "role": "hook",
+      "beat": 48.0,
+      "dur": 2.0,
+      "note": 68,
+      "vel": 0.8
+    },
+    {
+      "role": "hook",
+      "beat": 52.0,
+      "dur": 2.0,
+      "note": 65,
+      "vel": 0.78
+    },
+    {
+      "role": "hook",
+      "beat": 56.0,
+      "dur": 2.0,
+      "note": 61,
+      "vel": 0.76
+    },
+    {
+      "role": "hook",
+      "beat": 60.0,
+      "dur": 1.8,
+      "note": 63,
+      "vel": 0.78
+    },
+    {
+      "role": "hook",
+      "beat": 62.0,
+      "dur": 1.5,
+      "note": 65,
+      "vel": 0.76
+    }
+  ]
+}

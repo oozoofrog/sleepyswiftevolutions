@@ -1,0 +1,31 @@
+1
+00:00:00,608 --> 00:00:02,992
+Let’s look at another line of Swift together.
+
+2
+00:00:03,508 --> 00:00:06,783
+This loop prints 0, 1 and 2.
+
+3
+00:00:07,300 --> 00:00:09,400
+From Swift 3 on, this first line is an error.
+
+4
+00:00:09,917 --> 00:00:11,992
+Think about how to fix the first line.
+
+5
+00:00:13,142 --> 00:00:15,717
+The answer is for i in 0..<3.
+
+6
+00:00:16,233 --> 00:00:21,200
+The core team found C-style loops rare and most of them easier to read as for-in.
+
+7
+00:00:22,345 --> 00:00:24,911
+The output is still 0, 1, 2.
+
+8
+00:00:25,428 --> 00:00:31,361
+The proposal aimed to simplify the language by removing the rarely used, un-Swift-like C-style loop.

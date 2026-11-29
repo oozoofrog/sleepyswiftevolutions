@@ -219,7 +219,7 @@ export const YouTubeFormatMetaSchema = z.object({
 });
 export type YouTubeFormatMeta = z.infer<typeof YouTubeFormatMetaSchema>;
 
-const MusicFile = z.string().regex(/^[a-zA-Z0-9_-]+\.(m4a|mp3|wav)$/);
+const MusicFile = z.string().regex(/^[a-zA-Z0-9_-]+\.(m4a|mp3|wav|flac)$/);
 
 export const EpisodeScriptSchema = z.object({
   schemaVersion: z.literal(1),

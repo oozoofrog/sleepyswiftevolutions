@@ -135,3 +135,4 @@ last_updated: "2026-11-28"
 
 - [[2026-11-28-unicode-youtube-publication|유니코드 연대기 본편·쇼츠 유튜브 공개]]
 - [[2026-11-28-instagram-reels-publication|쇼츠 7편 인스타그램 릴스 공개]]
+- [[2026-11-29-se-0007-and-music-library|SE-0007 제작과 공용 배경 음악 라이브러리]]

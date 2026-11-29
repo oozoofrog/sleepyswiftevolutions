@@ -1,0 +1,127 @@
+1
+00:00:00,495 --> 00:00:03,055
+Let’s look at another line of Swift together.
+
+2
+00:00:03,675 --> 00:00:08,515
+This loop starts i at 0 and adds one while it is less than 3.
+
+3
+00:00:09,135 --> 00:00:13,465
+It prints 0, 1 and 2 in turn.
+
+4
+00:00:14,065 --> 00:00:18,025
+From Swift 3 on, the compiler rejects this first line.
+
+5
+00:00:18,645 --> 00:00:22,935
+Think about how to rewrite the first line to get the same output.
+
+6
+00:00:24,285 --> 00:00:27,405
+The answer is for i in 0..<3.
+
+7
+00:00:28,025 --> 00:00:32,935
+The two semicolons that separated the initializer, condition and increment disappear.
+
+8
+00:00:33,555 --> 00:00:36,865
+In their place goes a range from 0 up to, but not including, 3.
+
+9
+00:00:37,485 --> 00:00:40,385
+The output is still 0, 1, 2.
+
+10
+00:00:41,735 --> 00:00:48,785
+The discussion about removing this syntax began on December 3, 2015, with a question Erica Sadun posted on the forum.
+
+11
+00:00:49,405 --> 00:00:51,545
+Eleven days later, the proposal was accepted.
+
+12
+00:00:52,165 --> 00:00:57,525
+Swift 2.2, released in March 2016, showed a warning for this syntax.
+
+13
+00:00:58,145 --> 00:01:02,915
+In Swift 3, released that September, the syntax was gone.
+
+14
+00:01:04,265 --> 00:01:10,545
+On December 7, when the review opened, Dmitri Gribenko raised a concern about loops that contain continue.
+
+15
+00:01:11,165 --> 00:01:15,115
+A C-style loop still runs its increment after continue.
+
+16
+00:01:15,735 --> 00:01:19,175
+When you move it to while, you have to write the increment inside the body yourself.
+
+17
+00:01:19,795 --> 00:01:23,775
+In this code, when i is 0, continue skips the last line.
+
+18
+00:01:24,395 --> 00:01:27,485
+i stays at 0, and the loop never ends.
+
+19
+00:01:28,835 --> 00:01:32,615
+Loops that move two variables together were also discussed.
+
+20
+00:01:33,235 --> 00:01:36,465
+The new syntax combines two strides with zip.
+
+21
+00:01:37,085 --> 00:01:43,305
+David Owens measured the new code at about 17 times slower in an unoptimized build.
+
+22
+00:01:43,925 --> 00:01:46,755
+Even in an optimized build it was about twice as slow.
+
+23
+00:01:47,375 --> 00:01:52,435
+Citing those results and the suggestions to use defer, Thorsten withdrew his support.
+
+24
+00:01:53,785 --> 00:01:58,295
+On December 14, review manager Doug Gregor announced the acceptance.
+
+25
+00:01:58,915 --> 00:02:02,965
+The core team found C-style loops rare in Swift code.
+
+26
+00:02:03,585 --> 00:02:08,895
+For awkward cases such as counting down, it proposed improving the standard library.
+
+27
+00:02:09,515 --> 00:02:15,235
+It judged that optimization could close the performance gap, and that performance-critical code could use while.
+
+28
+00:02:15,855 --> 00:02:19,465
+Today, reversed() prints 2, 1, 0.
+
+29
+00:02:20,815 --> 00:02:23,195
+Let’s go back to the first loop.
+
+30
+00:02:23,815 --> 00:02:29,985
+The first line became for i in 0..<3, and the output is still 0, 1, 2.
+
+31
+00:02:30,605 --> 00:02:35,005
+Swift 6.4.2 still treats the old syntax as an error.
+
+32
+00:02:35,625 --> 00:02:41,825
+The proposal aimed to simplify the language by removing the rarely used, un-Swift-like C-style loop.

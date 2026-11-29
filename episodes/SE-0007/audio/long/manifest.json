@@ -4,9 +4,9 @@
   "provider": "qwen3-clone",
   "voice": "voice-profile",
   "fps": 30,
-  "totalDurationSec": 160.155,
-  "totalFrames": 4805,
-  "generatedAt": "2026-11-28T11:13:46.060Z",
+  "totalDurationSec": 162.725,
+  "totalFrames": 4882,
+  "generatedAt": "2026-11-29T04:39:58.526Z",
   "scenes": [
     {
       "sceneId": "01-loop",
@@ -81,180 +81,180 @@
     },
     {
       "sceneId": "03-history",
-      "endingDigest": "0a8d7d2db3bbca65516f83e23236ff309f97359fafca322cd6565157b8c8155e",
-      "audioFile": "long/03-history.mp3",
-      "durationSec": 19.9,
+      "endingDigest": "0d81d292b0700bcb3acdd7148fec62b55ce37078b93f04d9b4f80e6a236ab36c",
+      "audioFile": "long/revision-R1geG0/03-history.mp3",
+      "durationSec": 21.23,
       "leadInSec": 0.4,
       "tailPadSec": 0.9,
-      "totalDurationSec": 21.2,
+      "totalDurationSec": 22.53,
       "startSec": 41.285,
-      "endSec": 62.485,
+      "endSec": 63.815,
       "cues": [
         {
           "startSec": 41.735,
-          "endSec": 49.375,
+          "endSec": 48.785,
           "text": "이 문법을 없애자는 논의는 2015년 12월 3일, 에리카 새던이 포럼에 올린 질문에서 시작했습니다."
         },
         {
-          "startSec": 49.995,
-          "endSec": 52.115,
+          "startSec": 49.405,
+          "endSec": 51.545,
           "text": "11일 뒤 제안이 채택됐습니다."
         },
         {
-          "startSec": 52.735,
-          "endSec": 57.705,
+          "startSec": 52.165,
+          "endSec": 57.525,
           "text": "2016년 3월에 나온 Swift 2.2는 이 문법에 경고를 보여 줬습니다."
         },
         {
-          "startSec": 58.325,
-          "endSec": 61.585,
+          "startSec": 58.145,
+          "endSec": 62.915,
           "text": "9월에 나온 Swift 3에서는 이 문법이 사라졌습니다."
         }
       ]
     },
     {
       "sceneId": "04-continue",
-      "endingDigest": "4e4e7c19dad227e4d105648366a68472acaa40f82889f58d35207334463c2b0d",
-      "audioFile": "long/04-continue.mp3",
-      "durationSec": 23.07,
+      "endingDigest": "8915b8e1139e88c60ad919d317e1b8bd4d2ae2df63cef7607d5df389d891c76a",
+      "audioFile": "long/revision-R1geG0/04-continue.mp3",
+      "durationSec": 23.27,
       "leadInSec": 0.4,
       "tailPadSec": 0.9,
-      "totalDurationSec": 24.37,
-      "startSec": 62.485,
-      "endSec": 86.855,
+      "totalDurationSec": 24.57,
+      "startSec": 63.815,
+      "endSec": 88.385,
       "cues": [
         {
-          "startSec": 62.935,
-          "endSec": 68.885,
+          "startSec": 64.265,
+          "endSec": 70.545,
           "text": "리뷰가 열린 12월 7일, 드미트리 그리벤코는 continue가 들어 있는 반복문을 걱정했습니다."
         },
         {
-          "startSec": 69.505,
-          "endSec": 73.075,
+          "startSec": 71.165,
+          "endSec": 75.115,
           "text": "C 스타일 반복문은 continue 뒤에도 증가식을 실행합니다."
         },
         {
-          "startSec": 73.695,
-          "endSec": 77.335,
+          "startSec": 75.735,
+          "endSec": 79.175,
           "text": "while로 옮기면 증가식을 본문 안에 직접 적어야 합니다."
         },
         {
-          "startSec": 77.945,
-          "endSec": 82.345,
+          "startSec": 79.795,
+          "endSec": 83.775,
           "text": "이 코드에서 i가 0이면 continue가 마지막 줄을 건너뜁니다."
         },
         {
-          "startSec": 82.965,
-          "endSec": 85.955,
+          "startSec": 84.395,
+          "endSec": 87.485,
           "text": "i는 0에 머물고, 반복은 끝나지 않습니다."
         }
       ]
     },
     {
       "sceneId": "05-speed",
-      "endingDigest": "63e711bdac715d820a41cb7287d65d30c5f4325f5ed483a3e595b9c7a9132007",
-      "audioFile": "long/05-speed.mp3",
-      "durationSec": 22.69,
+      "endingDigest": "61f16e9eae000d83c9cf9bfc65f9a768b50a603846af58cbcbced22ee1de1f69",
+      "audioFile": "long/revision-R1geG0/05-speed.mp3",
+      "durationSec": 23.65,
       "leadInSec": 0.4,
       "tailPadSec": 0.9,
-      "totalDurationSec": 23.99,
-      "startSec": 86.855,
-      "endSec": 110.845,
+      "totalDurationSec": 24.95,
+      "startSec": 88.385,
+      "endSec": 113.335,
       "cues": [
         {
-          "startSec": 87.305,
-          "endSec": 90.665,
+          "startSec": 88.835,
+          "endSec": 92.615,
           "text": "두 변수를 함께 움직이는 반복문도 논의됐습니다."
         },
         {
-          "startSec": 91.285,
-          "endSec": 94.975,
+          "startSec": 93.235,
+          "endSec": 96.465,
           "text": "새 문법에서는 stride 두 개를 zip으로 묶습니다."
         },
         {
-          "startSec": 95.595,
-          "endSec": 101.535,
+          "startSec": 97.085,
+          "endSec": 103.305,
           "text": "데이비드 오언스는 최적화하지 않은 빌드에서 새 코드가 약 17배 느리다고 측정했습니다."
         },
         {
-          "startSec": 102.155,
-          "endSec": 104.875,
+          "startSec": 103.925,
+          "endSec": 106.755,
           "text": "최적화한 빌드에서도 약 2배 느렸습니다."
         },
         {
-          "startSec": 105.495,
-          "endSec": 109.945,
+          "startSec": 107.375,
+          "endSec": 112.435,
           "text": "토르스텐은 이 결과와 defer를 쓰자는 제안을 이유로 지지를 철회했습니다."
         }
       ]
     },
     {
       "sceneId": "06-decision",
-      "endingDigest": "e4d45b1a3a13441e6f833baa64d1d17fb1c88dd2a8c5dd9cb452421004c39c28",
-      "audioFile": "long/06-decision.mp3",
-      "durationSec": 25.69,
+      "endingDigest": "5d1eff3003742b0d401a76563e15e092748bd8fbf938a8df8d296a3be35f8c71",
+      "audioFile": "long/revision-R1geG0/06-decision.mp3",
+      "durationSec": 25.73,
       "leadInSec": 0.4,
       "tailPadSec": 0.9,
-      "totalDurationSec": 26.99,
-      "startSec": 110.845,
-      "endSec": 137.835,
+      "totalDurationSec": 27.03,
+      "startSec": 113.335,
+      "endSec": 140.365,
       "cues": [
         {
-          "startSec": 111.295,
-          "endSec": 115.705,
+          "startSec": 113.785,
+          "endSec": 118.295,
           "text": "12월 14일, 리뷰를 맡은 더그 그레거가 채택을 발표했습니다."
         },
         {
-          "startSec": 116.325,
-          "endSec": 120.935,
+          "startSec": 118.915,
+          "endSec": 122.965,
           "text": "코어 팀은 C 스타일 반복문이 Swift 코드에서 드물다고 봤습니다."
         },
         {
-          "startSec": 121.555,
-          "endSec": 126.925,
+          "startSec": 123.585,
+          "endSec": 128.895,
           "text": "거꾸로 세는 반복처럼 어색한 경우는 표준 라이브러리를 개선해 풀자고 했습니다."
         },
         {
-          "startSec": 127.545,
-          "endSec": 133.015,
+          "startSec": 129.515,
+          "endSec": 135.235,
           "text": "성능 차이는 최적화로 줄일 수 있고, 급한 코드에는 while을 쓰면 된다고 판단했습니다."
         },
         {
-          "startSec": 133.635,
-          "endSec": 136.935,
+          "startSec": 135.855,
+          "endSec": 139.465,
           "text": "지금은 reversed()로 2, 1, 0을 출력합니다."
         }
       ]
     },
     {
       "sceneId": "07-outro",
-      "endingDigest": "708468e3b24805b35c1e586551da82a1c64bc724f994e5f2e4a53476c02caef7",
-      "audioFile": "long/07-outro.mp3",
-      "durationSec": 21.02,
+      "endingDigest": "94fc7578161ff38929c1bae2d71bbacab84233dfb21657ad19eb575cbe9df1e8",
+      "audioFile": "long/revision-R1geG0/07-outro.mp3",
+      "durationSec": 21.06,
       "leadInSec": 0.4,
       "tailPadSec": 0.9,
-      "totalDurationSec": 22.32,
-      "startSec": 137.835,
-      "endSec": 160.155,
+      "totalDurationSec": 22.36,
+      "startSec": 140.365,
+      "endSec": 162.725,
       "cues": [
         {
-          "startSec": 138.285,
-          "endSec": 140.395,
+          "startSec": 140.815,
+          "endSec": 143.195,
           "text": "처음 반복문으로 돌아가 보겠습니다."
         },
         {
-          "startSec": 141.015,
-          "endSec": 147.345,
+          "startSec": 143.815,
+          "endSec": 149.985,
           "text": "첫 줄은 for i in 0..<3이 됐고, 출력은 여전히 0, 1, 2입니다."
         },
         {
-          "startSec": 147.965,
-          "endSec": 152.245,
+          "startSec": 150.605,
+          "endSec": 155.005,
           "text": "Swift 6.4.2도 옛 문법을 오류로 처리합니다."
         },
         {
-          "startSec": 152.865,
-          "endSec": 159.255,
+          "startSec": 155.625,
+          "endSec": 161.825,
           "text": "드물게 쓰이고 Swift답지 않은 C 스타일 반복문을 없애 언어를 단순하게 만들려는 제안이었습니다."
         }
       ]
