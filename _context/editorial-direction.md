@@ -143,3 +143,8 @@ For Korean history chapters, name the actual event or work. Use the source to id
 ## Choose background music by ear
 
 Keep background tracks in `assets/music/`. After narration exists, run `pnpm evo music <id>` and let the creator listen to each track under the real narration. Record the choice with `--pick`. Encode loops losslessly (FLAC) so the loop seam has no dropout. [Creator request and checks](../.wiki/sources/2026-11-29-se-0007-and-music-library.md)
+
+## Bounce mentioned content with a spring
+
+When the narrator mentions something already on screen, bounce it with a spring: an output value, a fixed variable, an iteration count, a timeline date or a repeated code fragment. Program output enters with a spring at the moment its value is spoken. Time each mention from the forced alignment of the final audio. Shared code: `src/remotion/springBump.ts`. [Creator request](../.wiki/sources/2026-11-29-se-0007-and-music-library.md)
+

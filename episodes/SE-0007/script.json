@@ -84,7 +84,48 @@
             "stages": [
               "C 스타일 for 반복문"
             ],
-            "panel": "code"
+            "panel": "code",
+            "references": [
+              {
+                "phrase": "0",
+                "offsetSec": 1.36,
+                "lines": [
+                  2
+                ],
+                "targets": [
+                  {
+                    "line": 2,
+                    "text": "print(i)"
+                  }
+                ]
+              },
+              {
+                "phrase": "1",
+                "offsetSec": 1.84,
+                "lines": [
+                  2
+                ],
+                "targets": [
+                  {
+                    "line": 2,
+                    "text": "print(i)"
+                  }
+                ]
+              },
+              {
+                "phrase": "2",
+                "offsetSec": 2.64,
+                "lines": [
+                  2
+                ],
+                "targets": [
+                  {
+                    "line": 2,
+                    "text": "print(i)"
+                  }
+                ]
+              }
+            ]
           }
         },
         {
@@ -121,7 +162,26 @@
           "meaning": "초기값; 조건; 증가식을 세미콜론으로 나눠 쓰는 반복문",
           "cue": "이 반복문은 i를 0에서 시작해 3보다 작은 동안 하나씩 늘립니다."
         }
-      ]
+      ],
+      "consoleOutput": {
+        "lines": [
+          {
+            "text": "0",
+            "cue": "화면에는 0, 1, 2가 차례로 출력됩니다.",
+            "offsetSec": 1.36
+          },
+          {
+            "text": "1",
+            "cue": "화면에는 0, 1, 2가 차례로 출력됩니다.",
+            "offsetSec": 1.84
+          },
+          {
+            "text": "2",
+            "cue": "화면에는 0, 1, 2가 차례로 출력됩니다.",
+            "offsetSec": 2.64
+          }
+        ]
+      }
     },
     {
       "id": "02-answer",
@@ -220,7 +280,37 @@
           "meaning": "0부터 3 바로 앞까지, 즉 0, 1, 2",
           "cue": "그 자리에 0부터 3 바로 앞까지의 범위가 들어갑니다."
         }
-      ]
+      ],
+      "consoleOutput": {
+        "lines": [
+          {
+            "text": "0"
+          },
+          {
+            "text": "1"
+          },
+          {
+            "text": "2"
+          }
+        ],
+        "mentions": [
+          {
+            "target": "0",
+            "cue": "출력은 그대로 0, 1, 2입니다.",
+            "offsetSec": 1.12
+          },
+          {
+            "target": "1",
+            "cue": "출력은 그대로 0, 1, 2입니다.",
+            "offsetSec": 1.52
+          },
+          {
+            "target": "2",
+            "cue": "출력은 그대로 0, 1, 2입니다.",
+            "offsetSec": 1.92
+          }
+        ]
+      }
     },
     {
       "id": "03-history",
@@ -289,17 +379,29 @@
         {
           "date": "2015.12.03",
           "event": "에리카 새던의 제안 글",
-          "sourceUrl": "https://forums.swift.org/t/c-style-for-loops/31"
+          "sourceUrl": "https://forums.swift.org/t/c-style-for-loops/31",
+          "mention": {
+            "cue": "이 문법을 없애자는 논의는 2015년 12월 3일, 에리카 새던이 포럼에 올린 질문에서 시작했습니다.",
+            "offsetSec": 1.92
+          }
         },
         {
           "date": "2015.12.14",
           "event": "Swift 3.0 대상으로 채택",
-          "sourceUrl": "https://forums.swift.org/t/accepted-se-0007-remove-c-style-for-loops-with-conditions-and-incrementers/512/1"
+          "sourceUrl": "https://forums.swift.org/t/accepted-se-0007-remove-c-style-for-loops-with-conditions-and-incrementers/512/1",
+          "mention": {
+            "cue": "11일 뒤 제안이 채택됐습니다.",
+            "offsetSec": 0.0
+          }
         },
         {
           "date": "2016.09.13",
           "event": "Swift 3.0 출시",
-          "sourceUrl": "https://www.swift.org/blog/swift-3.0-released/"
+          "sourceUrl": "https://www.swift.org/blog/swift-3.0-released/",
+          "mention": {
+            "cue": "9월에 나온 Swift 3에서는 이 문법이 사라졌습니다.",
+            "offsetSec": 0.4
+          }
         }
       ]
     },
@@ -307,14 +409,14 @@
       "id": "04-continue",
       "type": "code-focus",
       "chapterTitle": "continue와 증가식",
-      "heading": "while로 옮기면 무엇이 달라질까?",
-      "narration": "리뷰가 열린 12월 7일, 드미트리 그리벤코는 continue가 들어 있는 반복문을 걱정했습니다. C 스타일 반복문은 continue 뒤에도 증가식을 실행합니다. while로 옮기면 증가식을 본문 안에 직접 적어야 합니다. 이 코드에서 i가 0이면 continue가 마지막 줄을 건너뜁니다. i는 0에 머물고, 반복은 끝나지 않습니다.",
-      "deliveryNote": "‘건너뜁니다’에서 셋째 줄과 다섯째 줄을 번갈아 봅니다. ‘끝나지 않습니다’ 뒤에 짧게 멈춥니다.",
+      "heading": "짝수를 건너뛰는 반복문",
+      "narration": "이번에는 짝수를 건너뛰고 홀수만 출력하는 반복문을 보겠습니다. continue는 본문의 나머지를 건너뛰고 다음 반복으로 넘어갑니다. C 스타일 반복문에서는 continue 뒤에도 첫 줄의 i++가 실행됩니다. 그래서 화면에는 1, 3, 5가 출력됩니다.",
+      "deliveryNote": "‘건너뛰고’와 ‘첫 줄의 i++’를 또렷하게 읽습니다. 마지막 문장에서 출력 숫자를 하나씩 끊어 읽습니다.",
       "speech": [
         {
           "language": "ko",
-          "text": "리뷰가 열린 십이월 칠일, 드미트리 그리벤코는 컨티뉴가 들어 있는 반복문을 걱정했습니다.",
-          "caption": "리뷰가 열린 12월 7일, 드미트리 그리벤코는 continue가 들어 있는 반복문을 걱정했습니다.",
+          "text": "이번에는 짝수를 건너뛰고 홀수만 출력하는 반복문을 보겠습니다.",
+          "caption": "이번에는 짝수를 건너뛰고 홀수만 출력하는 반복문을 보겠습니다.",
           "direction": {
             "stages": [
               "continue와 증가식"
@@ -324,8 +426,34 @@
         },
         {
           "language": "ko",
-          "text": "씨 스타일 반복문은 컨티뉴 뒤에도 증가식을 실행합니다.",
-          "caption": "C 스타일 반복문은 continue 뒤에도 증가식을 실행합니다.",
+          "text": "컨티뉴는 본문의 나머지를 건너뛰고 다음 반복으로 넘어갑니다.",
+          "caption": "continue는 본문의 나머지를 건너뛰고 다음 반복으로 넘어갑니다.",
+          "direction": {
+            "stages": [
+              "continue와 증가식"
+            ],
+            "panel": "code",
+            "references": [
+              {
+                "phrase": "continue",
+                "offsetSec": 0.0,
+                "lines": [
+                  2
+                ],
+                "targets": [
+                  {
+                    "line": 2,
+                    "text": "continue"
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "language": "ko",
+          "text": "씨 스타일 반복문에서는 컨티뉴 뒤에도 첫 줄의 아이 플러스 플러스가 실행됩니다.",
+          "caption": "C 스타일 반복문에서는 continue 뒤에도 첫 줄의 i++가 실행됩니다.",
           "direction": {
             "stages": [
               "continue와 증가식"
@@ -336,12 +464,25 @@
                 "phrase": "continue",
                 "offsetSec": 1.6,
                 "lines": [
-                  3
+                  2
                 ],
                 "targets": [
                   {
-                    "line": 3,
+                    "line": 2,
                     "text": "continue"
+                  }
+                ]
+              },
+              {
+                "phrase": "i++",
+                "offsetSec": 3.12,
+                "lines": [
+                  1
+                ],
+                "targets": [
+                  {
+                    "line": 1,
+                    "text": "i++"
                   }
                 ]
               }
@@ -350,19 +491,8 @@
         },
         {
           "language": "ko",
-          "text": "와일로 옮기면 증가식을 본문 안에 직접 적어야 합니다.",
-          "caption": "while로 옮기면 증가식을 본문 안에 직접 적어야 합니다.",
-          "direction": {
-            "stages": [
-              "continue와 증가식"
-            ],
-            "panel": "code"
-          }
-        },
-        {
-          "language": "ko",
-          "text": "이 코드에서 아이가 영이면 컨티뉴가 마지막 줄을 건너뜁니다.",
-          "caption": "이 코드에서 i가 0이면 continue가 마지막 줄을 건너뜁니다.",
+          "text": "그래서 화면에는 일, 삼, 오가 출력됩니다.",
+          "caption": "그래서 화면에는 1, 3, 5가 출력됩니다.",
           "direction": {
             "stages": [
               "continue와 증가식"
@@ -370,8 +500,155 @@
             "panel": "code",
             "references": [
               {
+                "phrase": "1",
+                "offsetSec": 1.75,
+                "lines": [
+                  3
+                ],
+                "targets": [
+                  {
+                    "line": 3,
+                    "text": "print(i)"
+                  }
+                ]
+              },
+              {
+                "phrase": "3",
+                "offsetSec": 2.16,
+                "lines": [
+                  3
+                ],
+                "targets": [
+                  {
+                    "line": 3,
+                    "text": "print(i)"
+                  }
+                ]
+              },
+              {
+                "phrase": "5",
+                "offsetSec": 2.88,
+                "lines": [
+                  3
+                ],
+                "targets": [
+                  {
+                    "line": 3,
+                    "text": "print(i)"
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "code": {
+        "label": "Swift 2.2",
+        "code": "for var i = 0; i < 6; i++ {\n    if i % 2 == 0 { continue }\n    print(i)\n}"
+      },
+      "termNotes": [
+        {
+          "term": "continue",
+          "meaning": "본문의 나머지를 건너뛰고 다음 반복으로 가는 문장",
+          "cue": "continue는 본문의 나머지를 건너뛰고 다음 반복으로 넘어갑니다."
+        },
+        {
+          "term": "증가식",
+          "meaning": "반복할 때마다 본문 다음에 실행되는 부분. 여기서는 i++",
+          "cue": "C 스타일 반복문에서는 continue 뒤에도 첫 줄의 i++가 실행됩니다."
+        }
+      ],
+      "consoleOutput": {
+        "lines": [
+          {
+            "text": "1",
+            "cue": "그래서 화면에는 1, 3, 5가 출력됩니다.",
+            "offsetSec": 1.75
+          },
+          {
+            "text": "3",
+            "cue": "그래서 화면에는 1, 3, 5가 출력됩니다.",
+            "offsetSec": 2.16
+          },
+          {
+            "text": "5",
+            "cue": "그래서 화면에는 1, 3, 5가 출력됩니다.",
+            "offsetSec": 2.88
+          }
+        ]
+      }
+    },
+    {
+      "id": "04b-while",
+      "type": "code-focus",
+      "chapterTitle": "while과 증가식",
+      "heading": "i++는 어디에 둘까?",
+      "narration": "리뷰가 열린 12월 7일, 드미트리 그리벤코는 이런 반복문을 while로 옮기는 경우를 걱정했습니다. while에는 증가식을 둘 자리가 없어서 본문 맨 아래에 i += 1을 적습니다. i가 0이면 continue가 이 마지막 줄까지 건너뜁니다. i는 0에 머물고, 반복은 끝나지 않습니다. 막으려면 continue 앞에도 i += 1을 한 번 더 적어야 합니다. 그리벤코는 이렇게 증가식이 두 번 들어가는 점을 지적했습니다. for-in에는 따로 적는 증가식이 없어서 continue를 그대로 써도 됩니다.",
+      "deliveryNote": "‘맨 아래’와 ‘한 번 더’를 강조합니다. ‘끝나지 않습니다’ 뒤에 짧게 멈춥니다.",
+      "speech": [
+        {
+          "language": "ko",
+          "text": "리뷰가 열린 십이월 칠일, 드미트리 그리벤코는 이런 반복문을 와일로 옮기는 경우를 걱정했습니다.",
+          "caption": "리뷰가 열린 12월 7일, 드미트리 그리벤코는 이런 반복문을 while로 옮기는 경우를 걱정했습니다.",
+          "direction": {
+            "stages": [
+              "while과 증가식"
+            ],
+            "panel": "codeBefore"
+          }
+        },
+        {
+          "language": "ko",
+          "text": "와일에는 증가식을 둘 자리가 없어서 본문 맨 아래에 아이 플러스 이퀄 일을 적습니다.",
+          "caption": "while에는 증가식을 둘 자리가 없어서 본문 맨 아래에 i += 1을 적습니다.",
+          "direction": {
+            "stages": [
+              "while과 증가식"
+            ],
+            "panel": "codeBefore",
+            "references": [
+              {
+                "phrase": "i += 1",
+                "offsetSec": 3.84,
+                "lines": [
+                  5
+                ],
+                "targets": [
+                  {
+                    "line": 5,
+                    "text": "i += 1"
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "language": "ko",
+          "text": "아이가 영이면 컨티뉴가 이 마지막 줄까지 건너뜁니다.",
+          "caption": "i가 0이면 continue가 이 마지막 줄까지 건너뜁니다.",
+          "direction": {
+            "stages": [
+              "while과 증가식"
+            ],
+            "panel": "codeBefore",
+            "references": [
+              {
+                "phrase": "continue",
+                "offsetSec": 1.76,
+                "lines": [
+                  3
+                ],
+                "targets": [
+                  {
+                    "line": 3,
+                    "text": "continue"
+                  }
+                ]
+              },
+              {
                 "phrase": "마지막 줄",
-                "offsetSec": 2.4,
+                "offsetSec": 2.64,
                 "lines": [
                   5
                 ],
@@ -391,13 +668,13 @@
           "caption": "i는 0에 머물고, 반복은 끝나지 않습니다.",
           "direction": {
             "stages": [
-              "continue와 증가식"
+              "while과 증가식"
             ],
-            "panel": "code",
+            "panel": "codeBefore",
             "references": [
               {
                 "phrase": "i는 0에",
-                "offsetSec": 0,
+                "offsetSec": 0.0,
                 "lines": [
                   1
                 ],
@@ -410,11 +687,102 @@
               }
             ]
           }
+        },
+        {
+          "language": "ko",
+          "text": "막으려면 컨티뉴 앞에도 아이 플러스 이퀄 일을 한 번 더 적어야 합니다.",
+          "caption": "막으려면 continue 앞에도 i += 1을 한 번 더 적어야 합니다.",
+          "direction": {
+            "stages": [
+              "while과 증가식"
+            ],
+            "panel": "codeAfter",
+            "references": [
+              {
+                "phrase": "i += 1",
+                "offsetSec": 2.16,
+                "lines": [
+                  3
+                ],
+                "targets": [
+                  {
+                    "line": 3,
+                    "text": "i += 1"
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "language": "ko",
+          "text": "그리벤코는 이렇게 증가식이 두 번 들어가는 점을 지적했습니다.",
+          "caption": "그리벤코는 이렇게 증가식이 두 번 들어가는 점을 지적했습니다.",
+          "direction": {
+            "stages": [
+              "while과 증가식"
+            ],
+            "panel": "codeAfter",
+            "references": [
+              {
+                "phrase": "두 번",
+                "offsetSec": 1.92,
+                "lines": [
+                  3,
+                  5
+                ],
+                "targets": [
+                  {
+                    "line": 3,
+                    "text": "i += 1"
+                  },
+                  {
+                    "line": 5,
+                    "text": "i += 1"
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "language": "ko",
+          "text": "포 인에는 따로 적는 증가식이 없어서 컨티뉴를 그대로 써도 됩니다.",
+          "caption": "for-in에는 따로 적는 증가식이 없어서 continue를 그대로 써도 됩니다.",
+          "direction": {
+            "stages": [
+              "while과 증가식"
+            ],
+            "panel": "code",
+            "references": [
+              {
+                "phrase": "continue",
+                "offsetSec": 2.56,
+                "lines": [
+                  2
+                ],
+                "targets": [
+                  {
+                    "line": 2,
+                    "text": "continue"
+                  }
+                ]
+              }
+            ]
+          }
         }
       ],
-      "code": {
+      "codeBefore": {
         "label": "while로 옮긴 예",
-        "code": "var i = 0\nwhile i < 10 {\n    if i % 2 == 0 { continue }\n    print(i)\n    i += 1\n}"
+        "code": "var i = 0\nwhile i < 6 {\n    if i % 2 == 0 { continue }\n    print(i)\n    i += 1\n}"
+      },
+      "codeAfter": {
+        "label": "증가식을 두 번 적은 예",
+        "code": "var i = 0\nwhile i < 6 {\n    if i % 2 == 0 { i += 1; continue }\n    print(i)\n    i += 1\n}"
+      },
+      "code": {
+        "label": "Swift 3 · for-in",
+        "code": "for i in 0..<6 {\n    if i % 2 == 0 { continue }\n    print(i)\n}"
       },
       "people": [
         {
@@ -425,13 +793,46 @@
           "profile": "https://forums.swift.org/t/review-for-remove-c-style-for-loops-with-conditions-and-incrementers/259/1"
         }
       ],
-      "termNotes": [
-        {
-          "term": "continue",
-          "meaning": "본문의 나머지를 건너뛰고 다음 반복으로 가는 문장",
-          "cue": "리뷰가 열린 12월 7일, 드미트리 그리벤코는 continue가 들어 있는 반복문을 걱정했습니다."
-        }
-      ]
+      "consoleOutput": {
+        "lines": [
+          {
+            "text": "1",
+            "cue": "막으려면 continue 앞에도 i += 1을 한 번 더 적어야 합니다.",
+            "offsetSec": 2.4
+          },
+          {
+            "text": "3",
+            "cue": "막으려면 continue 앞에도 i += 1을 한 번 더 적어야 합니다.",
+            "offsetSec": 2.7
+          },
+          {
+            "text": "5",
+            "cue": "막으려면 continue 앞에도 i += 1을 한 번 더 적어야 합니다.",
+            "offsetSec": 3.0
+          }
+        ],
+        "spin": {
+          "cue": "i가 0이면 continue가 이 마지막 줄까지 건너뜁니다.",
+          "offsetSec": 3.52,
+          "watch": "i = 0",
+          "until": {
+            "cue": "막으려면 continue 앞에도 i += 1을 한 번 더 적어야 합니다.",
+            "offsetSec": 2.16
+          }
+        },
+        "mentions": [
+          {
+            "target": "watch",
+            "cue": "i는 0에 머물고, 반복은 끝나지 않습니다.",
+            "offsetSec": 0.0
+          },
+          {
+            "target": "count",
+            "cue": "i는 0에 머물고, 반복은 끝나지 않습니다.",
+            "offsetSec": 2.08
+          }
+        ]
+      }
     },
     {
       "id": "05-speed",
@@ -641,6 +1042,45 @@
                     "text": "reversed()"
                   }
                 ]
+              },
+              {
+                "phrase": "2",
+                "offsetSec": 1.52,
+                "lines": [
+                  2
+                ],
+                "targets": [
+                  {
+                    "line": 2,
+                    "text": "print(i)"
+                  }
+                ]
+              },
+              {
+                "phrase": "1",
+                "offsetSec": 2.08,
+                "lines": [
+                  2
+                ],
+                "targets": [
+                  {
+                    "line": 2,
+                    "text": "print(i)"
+                  }
+                ]
+              },
+              {
+                "phrase": "0",
+                "offsetSec": 2.48,
+                "lines": [
+                  2
+                ],
+                "targets": [
+                  {
+                    "line": 2,
+                    "text": "print(i)"
+                  }
+                ]
               }
             ]
           }
@@ -658,7 +1098,26 @@
           "role": "리뷰 매니저",
           "profile": "https://github.com/DougGregor"
         }
-      ]
+      ],
+      "consoleOutput": {
+        "lines": [
+          {
+            "text": "2",
+            "cue": "지금은 reversed()로 2, 1, 0을 출력합니다.",
+            "offsetSec": 1.52
+          },
+          {
+            "text": "1",
+            "cue": "지금은 reversed()로 2, 1, 0을 출력합니다.",
+            "offsetSec": 2.08
+          },
+          {
+            "text": "0",
+            "cue": "지금은 reversed()로 2, 1, 0을 출력합니다.",
+            "offsetSec": 2.48
+          }
+        ]
+      }
     },
     {
       "id": "07-outro",
@@ -735,6 +1194,36 @@
       "codeAfter": {
         "label": "Swift 3 이후",
         "code": "for i in 0..<3 {\n    print(i)\n}"
+      },
+      "consoleOutput": {
+        "lines": [
+          {
+            "text": "0"
+          },
+          {
+            "text": "1"
+          },
+          {
+            "text": "2"
+          }
+        ],
+        "mentions": [
+          {
+            "target": "0",
+            "cue": "첫 줄은 for i in 0..<3이 됐고, 출력은 여전히 0, 1, 2입니다.",
+            "offsetSec": 4.48
+          },
+          {
+            "target": "1",
+            "cue": "첫 줄은 for i in 0..<3이 됐고, 출력은 여전히 0, 1, 2입니다.",
+            "offsetSec": 5.12
+          },
+          {
+            "target": "2",
+            "cue": "첫 줄은 for i in 0..<3이 됐고, 출력은 여전히 0, 1, 2입니다.",
+            "offsetSec": 5.52
+          }
+        ]
       }
     }
   ],
@@ -807,7 +1296,48 @@
             "stages": [
               "C 스타일 for"
             ],
-            "panel": "code"
+            "panel": "code",
+            "references": [
+              {
+                "phrase": "0",
+                "offsetSec": 0.88,
+                "lines": [
+                  2
+                ],
+                "targets": [
+                  {
+                    "line": 2,
+                    "text": "print(i)"
+                  }
+                ]
+              },
+              {
+                "phrase": "1",
+                "offsetSec": 1.68,
+                "lines": [
+                  2
+                ],
+                "targets": [
+                  {
+                    "line": 2,
+                    "text": "print(i)"
+                  }
+                ]
+              },
+              {
+                "phrase": "2",
+                "offsetSec": 2.48,
+                "lines": [
+                  2
+                ],
+                "targets": [
+                  {
+                    "line": 2,
+                    "text": "print(i)"
+                  }
+                ]
+              }
+            ]
           }
         },
         {
@@ -837,7 +1367,26 @@
         "label": "Swift 2.2",
         "code": "for var i = 0; i < 3; i++ {\n    print(i)\n}"
       },
-      "badge": "듣다 보면 잠이 오는 스위프트 에볼루션 훑어보기"
+      "badge": "듣다 보면 잠이 오는 스위프트 에볼루션 훑어보기",
+      "consoleOutput": {
+        "lines": [
+          {
+            "text": "0",
+            "cue": "이 반복문은 0, 1, 2를 출력합니다.",
+            "offsetSec": 0.88
+          },
+          {
+            "text": "1",
+            "cue": "이 반복문은 0, 1, 2를 출력합니다.",
+            "offsetSec": 1.68
+          },
+          {
+            "text": "2",
+            "cue": "이 반복문은 0, 1, 2를 출력합니다.",
+            "offsetSec": 2.48
+          }
+        ]
+      }
     },
     {
       "id": "s02-answer",
@@ -928,6 +1477,36 @@
       "code": {
         "label": "Swift 3 이후",
         "code": "for i in 0..<3 {\n    print(i)\n}"
+      },
+      "consoleOutput": {
+        "lines": [
+          {
+            "text": "0"
+          },
+          {
+            "text": "1"
+          },
+          {
+            "text": "2"
+          }
+        ],
+        "mentions": [
+          {
+            "target": "0",
+            "cue": "출력은 여전히 0, 1, 2입니다.",
+            "offsetSec": 1.2
+          },
+          {
+            "target": "1",
+            "cue": "출력은 여전히 0, 1, 2입니다.",
+            "offsetSec": 1.6
+          },
+          {
+            "target": "2",
+            "cue": "출력은 여전히 0, 1, 2입니다.",
+            "offsetSec": 2.08
+          }
+        ]
       }
     }
   ],

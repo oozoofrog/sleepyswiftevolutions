@@ -5,6 +5,8 @@ import { FONT_SANS, THEME } from "../theme";
 import { CodeGlyphMorph } from "./CodeGlyphMorph";
 import { CodePanel } from "./CodePanel";
 import { BibOrder } from "./BibOrder";
+import { ConsoleOutput } from "./ConsoleOutput";
+import { springBump } from "../springBump";
 import { PathDrawing } from "./PathDrawing";
 import { ParameterValueFlow } from "./ParameterValueFlow";
 import { SceneTitle } from "./SceneTitle";
@@ -119,7 +121,7 @@ export function DirectedScene({ timing, preceding, showStageLabels = true, anima
       const ease = (fraction: number) => Easing.inOut(Easing.sin)(Math.max(0, Math.min(1, fraction)));
       return { targets: ref.targets, repeated: timing.repeatedTargets,
         opacity: ease(age / fade) * ease((duration - age) / Math.min(0.35, duration * 0.4)),
-        pulse: Math.sin(Math.PI * Math.min(1, age / Math.min(1, duration))) ** 2,
+        pulse: springBump(age, fps),
       };
     })() : undefined;
     const current = <CodePanel snippet={{...code, highlightLines: targetPanel === panel ? selectedLines : []}}
@@ -176,15 +178,19 @@ export function DirectedScene({ timing, preceding, showStageLabels = true, anima
   }
   const comparePaths = scene.pathDestination && scene.comparisonStyle === "parallel" && !portrait;
   const timeline = scene.milestones?.some(point => beat?.stages.includes(point.date)) && scene.milestones;
-  return <AbsoluteFill style={{ padding: scene.bibOrder ? (portrait ? "390px 8% 0" : "196px 14% 0") : (portrait ? "500px 8% 0" : "244px 14% 0"), gap: 30 }}>
+  return <AbsoluteFill style={{ padding: scene.bibOrder || scene.consoleOutput ? (portrait ? "390px 8% 0" : "196px 14% 0") : (portrait ? "500px 8% 0" : "244px 14% 0"), gap: 30 }}>
     <div data-layout-part="heading"><SceneTitle heading={scene.heading} eyebrow={scene.chapterTitle}/></div>
     {timeline && <div data-layout-part="timeline" data-layout-id={JSON.stringify(timeline)} style={{ display: "flex", gap: 18 }}>
       {timeline.map((point, index) => <div key={point.date} style={{ flex: 1,
         borderTop: `4px solid ${index <= cueIndex ? THEME.swiftAmber : THEME.borderSubtle}`,
         paddingTop: 12, font: `500 27px ${FONT_SANS}`, color: THEME.textSecondary,
-        opacity: index <= cueIndex ? 1 : 0.45 }}>{point.date}</div>)}
+        opacity: index <= cueIndex ? 1 : 0.45 }}><span style={{ display: "inline-block", transformOrigin: "left center",
+          transform: `scale(${1 + 0.3 * (() => {
+            const anchor = point.mention && timing.cues.find(item => item.text === point.mention?.cue);
+            return anchor ? springBump(now - anchor.startSec - (point.mention?.offsetSec ?? 0), fps) : 0;
+          })()})` }}>{point.date}</span></div>)}
     </div>}
-    {(showStageLabels || !scene.bibOrder) && strip}
+    {(showStageLabels || !(scene.bibOrder || scene.consoleOutput)) && strip}
     {comparePaths && scene.codeBefore && scene.codeAfter ? (
       <div style={{display: "grid", gridTemplateColumns: "1fr 1fr", gap: 20, marginInline: "-8%"}}>
         {(["codeBefore", "codeAfter"] as const).map(panel =>
@@ -192,6 +198,7 @@ export function DirectedScene({ timing, preceding, showStageLabels = true, anima
       </div>
     ) : focused && codeView(beat?.panel, portrait ? 34 : 36)}
     {scene.bibOrder && <BibOrder example={scene.bibOrder} timing={timing} now={now}/>}
+    {scene.consoleOutput && <ConsoleOutput output={scene.consoleOutput} timing={timing} now={now} portrait={portrait}/>}
     {scene.pathDestination && <div data-layout-part="destination" data-layout-id={JSON.stringify(scene.pathDestination)} style={{display: "flex", alignItems: "center", gap: 16,
       color: THEME.textPrimary, font: `600 ${portrait ? 34 : 31}px ${FONT_SANS}`}}>
       <span style={{width: 18, height: 18, borderRadius: "50%", background: THEME.swiftAmber}} />

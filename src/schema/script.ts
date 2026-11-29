@@ -79,6 +79,7 @@ export const SceneSchema = z.object({
     date: z.string().trim().min(1),
     event: z.string().trim().min(1),
     sourceUrl: z.string().url(),
+    mention: z.object({ cue: z.string().trim().min(1), offsetSec: z.number().nonnegative() }).optional(),
   })).min(1).max(3).optional(),
   codeSteps: z.array(z.object({
     cue: z.string().min(1),
@@ -102,6 +103,15 @@ export const SceneSchema = z.object({
     events: z.array(z.object({
       cue: z.string().min(1), offsetSec: z.number().nonnegative(), operation: z.enum(["copy", "in-place"]),
     })),
+  }).optional(),
+  consoleOutput: z.object({
+    // A line without a cue is visible for the whole scene.
+    lines: z.array(z.object({ text: z.string().min(1), cue: z.string().min(1).optional(), offsetSec: z.number().nonnegative().optional() })),
+    // An endless loop: the watched value stays fixed while the iteration count climbs.
+    spin: z.object({ cue: z.string().min(1), offsetSec: z.number().nonnegative(), watch: z.string().min(1),
+      until: z.object({ cue: z.string().min(1), offsetSec: z.number().nonnegative() }).optional() }).optional(),
+    // Later spoken mentions bounce an item: a line's text, "watch" or "count".
+    mentions: z.array(z.object({ target: z.string().min(1), cue: z.string().min(1), offsetSec: z.number().nonnegative() })).optional(),
   }).optional(),
   pathDestination: DrawingPoint.optional(),
   drawingEntrance: z.object({ mark: DrawingCue, place: DrawingCue }).optional(),
@@ -137,6 +147,12 @@ export const SceneSchema = z.object({
   }
   if (scene.bibOrder?.events.some(event => !scene.speech?.some(part => part.caption === event.cue))) {
     ctx.addIssue({ code: "custom", path: ["bibOrder", "events"], message: "등번호 이동은 실제 대사와 연결해야 합니다." });
+  }
+  const consoleCues = [...(scene.consoleOutput?.lines.map(line => line.cue) ?? []), scene.consoleOutput?.spin?.cue, scene.consoleOutput?.spin?.until?.cue,
+    ...(scene.consoleOutput?.mentions?.map(item => item.cue) ?? []), ...(scene.milestones?.map(item => item.mention?.cue) ?? [])];
+  const spoken = [...(scene.speech ?? []), ...(scene.shortSpeech ?? [])].map(part => part.caption);
+  if (consoleCues.some(cue => cue !== undefined && !spoken.includes(cue))) {
+    ctx.addIssue({ code: "custom", path: ["consoleOutput"], message: "출력과 언급 시점은 실제 대사와 연결해야 합니다." });
   }
   if (scene.drawingEntrance) {
     for (const event of Object.values(scene.drawingEntrance)) {

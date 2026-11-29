@@ -19,10 +19,18 @@ A loop is written `for var i = 0; i < 3; i++ { … }`. In Swift 2.2 the compiler
 
 - Opening draft: `for var i = 0; i < 3; i++` morphs into `for i in 0..<3`. The edit adds characters, so it MUST use the glyph-morph animation. `codeReveal` only removes text.
 - Swift 6.4.2 (local) still rejects the C-style form and offers no fix-it. Its message reads "was removed in Swift 3". Swift 3.0 read "has been removed in Swift 3".
-- The Swift 2.2 fix-it rewrote only simple counting-up loops. It did not handle counting down, steps other than 1, `<=`, or a loop variable changed inside the body.
 - The 2.2 blog spellings `reverse()` and `0.stride(...)` do not compile in Swift 6.4.2. The proposal's `blk_xor` example still compiles.
 - The proposal's `println` example is a deliberate verbatim copy of Swift 1.x gist code (PR #28 tried to modernize it and was closed). If shown, label it as Swift 1.x code found in the wild.
-- No Swift 2.2 or 3.0 compiler was run. Behaviour of those releases comes from the tagged tests only.
+
+## Historical compiler runs (2026-11-30)
+
+The official Linux toolchains ran in an Ubuntu 14.04 amd64 container. The container ran under qemu-user in a Fedora 44 arm64 VMPal VM on this Mac. Both tarballs passed PGP verification against their release keys: "Swift 2.2 Release Signing Key" (fingerprint `1BE1 E29A 084C B305 F397 D62A 9F59 7F4D 21A5 6D5F`) and "Swift 3.x Release Signing Key" (`A3BA FD35 56A5 9079 C068 94BD 63BC 1CFE 91D3 06C6`). The Swift 2.2 tarball SHA-256 is `0b104977bc28e846de1bdce865453fbf2b6cfada6f152a13d4c7200ab0974f83`. Test sources are in [verify/](verify/).
+
+- `swift-2.2-RELEASE` ([loops.swift](verify/loops.swift)): the opening loop prints 0 1 2. The C-style loop with `continue` prints 1 3 5, so `continue` still reaches `i++`. The two-variable loop prints `9 18`, `7 14`, `5 10`, `3 6`, `1 2`.
+- Swift 2.2 warning text: "C-style for statement is deprecated and will be removed in a future version of Swift". It does not name Swift 3. The same build warns "'++' is deprecated: it will be removed in Swift 3".
+- Swift 2.2 fix-it ([fixits.swift](verify/fixits.swift)): it offers `in` / `..<` only for counting up by one with `<` (`a++` or `b += 1`). It offers nothing for counting down, a step of 2 or `<=`. For a loop variable changed in the body it adds the note "C-style for statement can't be automatically fixed to for-in, because the loop variable is modified inside the loop".
+- [hang.swift](verify/hang.swift) under Swift 2.2: the `while` rewrite that increments only at the bottom stays at `i = 0` after 100,001 iterations.
+- `swift-3.0-RELEASE`: "error: C-style for statement has been removed in Swift 3" and "error: '++' is unavailable: it has been removed in Swift 3".
 
 ## Objections worth telling
 

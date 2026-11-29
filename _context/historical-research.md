@@ -12,3 +12,5 @@ Start the episode notebook with the question a developer faced at the time. Run 
 [Worked example and coverage gaps](../episodes/SE-0004/research.md)
 
 During the closing review, read the last line of each edition in isolation. It should identify the proposal’s intended benefit. Check that claim against a specific passage in the episode ledger.
+
+When old behaviour matters to a scene, run the release's own compiler rather than infer it from tagged tests. Use the [historical compiler environment](../.wiki/sources/2026-11-30-historical-swift-compilers.md).

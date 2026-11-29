@@ -401,3 +401,11 @@ Untested: the AAC originals may have the same seam dropout in earlier episodes. 
 
 Revision the same day: the creator found `lunar-concurrency` a poor fit and asked for an addictive repeating kick that does not disturb narration. Production choice: three kick-forward house loops (`deep-commit`, `low-tide-loop`, `warm-compile`) with a 55 Hz four-on-the-floor kick, no snare, a faint offbeat hat, pumped offbeat sub bass and a short low motif. They measure 12–17 dB of on-beat kick emphasis and −50 dB or lower at 1–4 kHz. The creator chose `warm-compile` for SE-0007 after listening.
 
+## 2026-11-29 · Program output and spring emphasis in SE-0007
+
+Creator feedback: the creator asked how to show "0, 1, 2가 차례로 출력됩니다", chose an output panel across scenes including the endless loop in scene 04, and then asked for a spring effect when the output, or any other on-screen content, is mentioned (`"컨텐츠의 내용이 언급시 스프링효과추가"`).
+
+Production choice: `consoleOutput` adds an output panel under the code. Values spring in when spoken. Scene 04 keeps `i = 0` fixed while the iteration count climbs. Mentions of output values, timeline dates and repeated code fragments use one shared spring bump. Repeated code fragments now scale to 114% with a spring instead of 108% on a sine curve. This changes earlier episodes only if they are rendered again.
+
+Revision the same day: the creator found the `continue` and increment explanation too dependent on context. Scene 04 now first shows the C-style loop and states its purpose (print only odd numbers). It shows that `continue` still reaches `i++`. Scene 04b then moves the loop to `while` and shows the endless loop. It shows Gribenko's documented point that the increment must be written twice, and ends with `for-in`, where `continue` needs no extra increment. The `for-in` line is the series' explanation, not the core team's stated reason. The full edition grew from 2:43 to 3:18.
+

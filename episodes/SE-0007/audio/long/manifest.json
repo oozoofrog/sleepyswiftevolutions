@@ -4,9 +4,9 @@
   "provider": "qwen3-clone",
   "voice": "voice-profile",
   "fps": 30,
-  "totalDurationSec": 162.725,
-  "totalFrames": 4882,
-  "generatedAt": "2026-11-29T04:39:58.526Z",
+  "totalDurationSec": 197.705,
+  "totalFrames": 5932,
+  "generatedAt": "2026-11-29T14:30:28.388Z",
   "scenes": [
     {
       "sceneId": "01-loop",
@@ -114,39 +114,82 @@
     },
     {
       "sceneId": "04-continue",
-      "endingDigest": "8915b8e1139e88c60ad919d317e1b8bd4d2ae2df63cef7607d5df389d891c76a",
-      "audioFile": "long/revision-R1geG0/04-continue.mp3",
-      "durationSec": 23.27,
+      "endingDigest": "a21975abe7c7183d5a8f242fbb4781fcd79ff0bead399815c36222755ae237d7",
+      "audioFile": "long/revision-syTF58/04-continue.mp3",
+      "durationSec": 19.67,
       "leadInSec": 0.4,
       "tailPadSec": 0.9,
-      "totalDurationSec": 24.57,
+      "totalDurationSec": 20.97,
       "startSec": 63.815,
-      "endSec": 88.385,
+      "endSec": 84.785,
       "cues": [
         {
           "startSec": 64.265,
-          "endSec": 70.545,
-          "text": "리뷰가 열린 12월 7일, 드미트리 그리벤코는 continue가 들어 있는 반복문을 걱정했습니다."
+          "endSec": 68.625,
+          "text": "이번에는 짝수를 건너뛰고 홀수만 출력하는 반복문을 보겠습니다."
         },
         {
-          "startSec": 71.165,
-          "endSec": 75.115,
-          "text": "C 스타일 반복문은 continue 뒤에도 증가식을 실행합니다."
+          "startSec": 69.225,
+          "endSec": 73.215,
+          "text": "continue는 본문의 나머지를 건너뛰고 다음 반복으로 넘어갑니다."
         },
         {
-          "startSec": 75.735,
-          "endSec": 79.175,
-          "text": "while로 옮기면 증가식을 본문 안에 직접 적어야 합니다."
+          "startSec": 73.835,
+          "endSec": 79.135,
+          "text": "C 스타일 반복문에서는 continue 뒤에도 첫 줄의 i++가 실행됩니다."
         },
         {
-          "startSec": 79.795,
-          "endSec": 83.775,
-          "text": "이 코드에서 i가 0이면 continue가 마지막 줄을 건너뜁니다."
+          "startSec": 79.755,
+          "endSec": 83.885,
+          "text": "그래서 화면에는 1, 3, 5가 출력됩니다."
+        }
+      ]
+    },
+    {
+      "sceneId": "04b-while",
+      "endingDigest": "f9f40698571d5ec7a258db8e87dd3f4cb82001fbdd2807ec077d675635941bec",
+      "audioFile": "long/revision-syTF58/04b-while.mp3",
+      "durationSec": 37.28,
+      "leadInSec": 0.4,
+      "tailPadSec": 0.9,
+      "totalDurationSec": 38.58,
+      "startSec": 84.785,
+      "endSec": 123.365,
+      "cues": [
+        {
+          "startSec": 85.235,
+          "endSec": 92.325,
+          "text": "리뷰가 열린 12월 7일, 드미트리 그리벤코는 이런 반복문을 while로 옮기는 경우를 걱정했습니다."
         },
         {
-          "startSec": 84.395,
-          "endSec": 87.485,
+          "startSec": 92.945,
+          "endSec": 98.835,
+          "text": "while에는 증가식을 둘 자리가 없어서 본문 맨 아래에 i += 1을 적습니다."
+        },
+        {
+          "startSec": 99.455,
+          "endSec": 103.835,
+          "text": "i가 0이면 continue가 이 마지막 줄까지 건너뜁니다."
+        },
+        {
+          "startSec": 104.425,
+          "endSec": 107.485,
           "text": "i는 0에 머물고, 반복은 끝나지 않습니다."
+        },
+        {
+          "startSec": 108.105,
+          "endSec": 113.015,
+          "text": "막으려면 continue 앞에도 i += 1을 한 번 더 적어야 합니다."
+        },
+        {
+          "startSec": 113.635,
+          "endSec": 117.545,
+          "text": "그리벤코는 이렇게 증가식이 두 번 들어가는 점을 지적했습니다."
+        },
+        {
+          "startSec": 118.165,
+          "endSec": 122.465,
+          "text": "for-in에는 따로 적는 증가식이 없어서 continue를 그대로 써도 됩니다."
         }
       ]
     },
@@ -158,32 +201,32 @@
       "leadInSec": 0.4,
       "tailPadSec": 0.9,
       "totalDurationSec": 24.95,
-      "startSec": 88.385,
-      "endSec": 113.335,
+      "startSec": 123.365,
+      "endSec": 148.315,
       "cues": [
         {
-          "startSec": 88.835,
-          "endSec": 92.615,
+          "startSec": 123.815,
+          "endSec": 127.595,
           "text": "두 변수를 함께 움직이는 반복문도 논의됐습니다."
         },
         {
-          "startSec": 93.235,
-          "endSec": 96.465,
+          "startSec": 128.215,
+          "endSec": 131.445,
           "text": "새 문법에서는 stride 두 개를 zip으로 묶습니다."
         },
         {
-          "startSec": 97.085,
-          "endSec": 103.305,
+          "startSec": 132.065,
+          "endSec": 138.285,
           "text": "데이비드 오언스는 최적화하지 않은 빌드에서 새 코드가 약 17배 느리다고 측정했습니다."
         },
         {
-          "startSec": 103.925,
-          "endSec": 106.755,
+          "startSec": 138.905,
+          "endSec": 141.735,
           "text": "최적화한 빌드에서도 약 2배 느렸습니다."
         },
         {
-          "startSec": 107.375,
-          "endSec": 112.435,
+          "startSec": 142.355,
+          "endSec": 147.415,
           "text": "토르스텐은 이 결과와 defer를 쓰자는 제안을 이유로 지지를 철회했습니다."
         }
       ]
@@ -196,32 +239,32 @@
       "leadInSec": 0.4,
       "tailPadSec": 0.9,
       "totalDurationSec": 27.03,
-      "startSec": 113.335,
-      "endSec": 140.365,
+      "startSec": 148.315,
+      "endSec": 175.345,
       "cues": [
         {
-          "startSec": 113.785,
-          "endSec": 118.295,
+          "startSec": 148.765,
+          "endSec": 153.275,
           "text": "12월 14일, 리뷰를 맡은 더그 그레거가 채택을 발표했습니다."
         },
         {
-          "startSec": 118.915,
-          "endSec": 122.965,
+          "startSec": 153.895,
+          "endSec": 157.945,
           "text": "코어 팀은 C 스타일 반복문이 Swift 코드에서 드물다고 봤습니다."
         },
         {
-          "startSec": 123.585,
-          "endSec": 128.895,
+          "startSec": 158.565,
+          "endSec": 163.875,
           "text": "거꾸로 세는 반복처럼 어색한 경우는 표준 라이브러리를 개선해 풀자고 했습니다."
         },
         {
-          "startSec": 129.515,
-          "endSec": 135.235,
+          "startSec": 164.495,
+          "endSec": 170.215,
           "text": "성능 차이는 최적화로 줄일 수 있고, 급한 코드에는 while을 쓰면 된다고 판단했습니다."
         },
         {
-          "startSec": 135.855,
-          "endSec": 139.465,
+          "startSec": 170.835,
+          "endSec": 174.445,
           "text": "지금은 reversed()로 2, 1, 0을 출력합니다."
         }
       ]
@@ -234,27 +277,27 @@
       "leadInSec": 0.4,
       "tailPadSec": 0.9,
       "totalDurationSec": 22.36,
-      "startSec": 140.365,
-      "endSec": 162.725,
+      "startSec": 175.345,
+      "endSec": 197.705,
       "cues": [
         {
-          "startSec": 140.815,
-          "endSec": 143.195,
+          "startSec": 175.795,
+          "endSec": 178.175,
           "text": "처음 반복문으로 돌아가 보겠습니다."
         },
         {
-          "startSec": 143.815,
-          "endSec": 149.985,
+          "startSec": 178.795,
+          "endSec": 184.965,
           "text": "첫 줄은 for i in 0..<3이 됐고, 출력은 여전히 0, 1, 2입니다."
         },
         {
-          "startSec": 150.605,
-          "endSec": 155.005,
+          "startSec": 185.585,
+          "endSec": 189.985,
           "text": "Swift 6.4.2도 옛 문법을 오류로 처리합니다."
         },
         {
-          "startSec": 155.625,
-          "endSec": 161.825,
+          "startSec": 190.605,
+          "endSec": 196.805,
           "text": "드물게 쓰이고 Swift답지 않은 C 스타일 반복문을 없애 언어를 단순하게 만들려는 제안이었습니다."
         }
       ]

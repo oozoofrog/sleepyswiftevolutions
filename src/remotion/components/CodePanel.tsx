@@ -60,7 +60,7 @@ function renderCodeLine(tokens: SwiftToken[], hideGlyphs: boolean, focus: Pinpoi
     column += token.text.length;
   }
   const repeated = focus.repeated?.has(target);
-  const scale = 1 + 0.08 * focus.pulse;
+  const scale = 1 + 0.14 * focus.pulse;
   return <>{renderTokens(groups[0], hideGlyphs)}<span style={{
     display: "inline-block", position: "relative", isolation: "isolate",
     transform: repeated ? `scale(${scale})` : undefined,
