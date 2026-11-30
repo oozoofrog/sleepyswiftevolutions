@@ -14,17 +14,17 @@
     "eyebrow": "SE-0007 · Swift 3.0",
     "headline": "C 스타일 for가\n사라졌다",
     "subheadline": "듣다 보면 잠이 오는 스위프트 에볼루션 훑어보기",
-    "codeBefore": "for var i = 0; i < 3; i++",
-    "codeAfter": "for i in 0..<3"
+    "codeBefore": "for(var i=0 ; i < array.count ;i++)",
+    "codeAfter": "for value in array"
   },
   "scenes": [
     {
-      "id": "01-loop",
+      "id": "01-gist",
       "type": "code-focus",
-      "chapterTitle": "C 스타일 for 반복문",
-      "heading": "Swift 3에서는 첫 줄을 어떻게 쓸까?",
-      "narration": "오늘도 코드 한 줄을 함께 살펴보겠습니다. 이 반복문은 i를 0에서 시작해 3보다 작은 동안 하나씩 늘립니다. 화면에는 0, 1, 2가 차례로 출력됩니다. Swift 3부터는 이 첫 줄을 컴파일하지 않습니다. 같은 출력을 얻으려면 첫 줄을 어떻게 고쳐야 할지 생각해 보겠습니다.",
-      "deliveryNote": "‘하나씩 늘립니다’에서 증가식을 또렷하게 읽습니다. 마지막 문장 뒤에 시청자가 코드를 볼 기다림을 둡니다.",
+      "chapterTitle": "2015년의 반복문",
+      "heading": "번호를 세어 배열 값을 꺼내는 코드",
+      "narration": "오늘도 코드 한 줄을 함께 살펴보겠습니다. 2015년 깃허브에 공개된 코드입니다. 배열에 담긴 값 다섯 개를 차례로 출력합니다. 그런데 값을 꺼내려고 번호 i를 따로 만듭니다. i를 0에서 시작해 배열 길이보다 작은 동안 하나씩 늘리고, 그 번호로 값을 찾습니다. 이 반복문의 무엇이 문제였는지 살펴보겠습니다.",
+      "deliveryNote": "‘번호 i를 따로’를 또렷하게 읽습니다. 다섯째 문장은 쉼표에서 짧게 숨을 고릅니다.",
       "speech": [
         {
           "language": "ko",
@@ -32,96 +32,118 @@
           "caption": "오늘도 코드 한 줄을 함께 살펴보겠습니다.",
           "direction": {
             "stages": [
-              "C 스타일 for 반복문"
+              "2015년의 반복문"
             ],
             "panel": "code"
           }
         },
         {
           "language": "ko",
-          "text": "이 반복문은 아이를 영에서 시작해 삼보다 작은 동안 하나씩 늘립니다.",
-          "caption": "이 반복문은 i를 0에서 시작해 3보다 작은 동안 하나씩 늘립니다.",
+          "text": "이천십오 년 깃허브에 공개된 코드입니다.",
+          "caption": "2015년 깃허브에 공개된 코드입니다.",
           "direction": {
             "stages": [
-              "C 스타일 for 반복문"
+              "2015년의 반복문"
+            ],
+            "panel": "code"
+          }
+        },
+        {
+          "language": "ko",
+          "text": "배열에 담긴 값 다섯 개를 차례로 출력합니다.",
+          "caption": "배열에 담긴 값 다섯 개를 차례로 출력합니다.",
+          "direction": {
+            "stages": [
+              "2015년의 반복문"
+            ],
+            "panel": "code"
+          }
+        },
+        {
+          "language": "ko",
+          "text": "그런데 값을 꺼내려고 번호 아이를 따로 만듭니다.",
+          "caption": "그런데 값을 꺼내려고 번호 i를 따로 만듭니다.",
+          "direction": {
+            "stages": [
+              "2015년의 반복문"
             ],
             "panel": "code",
             "references": [
               {
-                "phrase": "3보다",
-                "offsetSec": 2.72,
+                "phrase": "번호 i",
+                "offsetSec": 2.16,
                 "lines": [
-                  1
+                  2
                 ],
                 "targets": [
                   {
-                    "line": 1,
-                    "text": "i < 3"
+                    "line": 2,
+                    "text": "var i=0"
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "language": "ko",
+          "text": "아이를 영에서 시작해 배열 길이보다 작은 동안 하나씩 늘리고, 그 번호로 값을 찾습니다.",
+          "caption": "i를 0에서 시작해 배열 길이보다 작은 동안 하나씩 늘리고, 그 번호로 값을 찾습니다.",
+          "direction": {
+            "stages": [
+              "2015년의 반복문"
+            ],
+            "panel": "code",
+            "references": [
+              {
+                "phrase": "0에서",
+                "offsetSec": 0.64,
+                "lines": [
+                  2
+                ],
+                "targets": [
+                  {
+                    "line": 2,
+                    "text": "i=0"
                   }
                 ]
               },
               {
-                "phrase": "하나씩",
-                "offsetSec": 3.76,
+                "phrase": "배열 길이보다",
+                "offsetSec": 1.6,
                 "lines": [
-                  1
+                  2
                 ],
                 "targets": [
                   {
-                    "line": 1,
+                    "line": 2,
+                    "text": "i < array.count"
+                  }
+                ]
+              },
+              {
+                "phrase": "하나씩 늘리고",
+                "offsetSec": 3.44,
+                "lines": [
+                  2
+                ],
+                "targets": [
+                  {
+                    "line": 2,
                     "text": "i++"
                   }
                 ]
-              }
-            ]
-          }
-        },
-        {
-          "language": "ko",
-          "text": "화면에는 영, 일, 이가 차례로 출력됩니다.",
-          "caption": "화면에는 0, 1, 2가 차례로 출력됩니다.",
-          "direction": {
-            "stages": [
-              "C 스타일 for 반복문"
-            ],
-            "panel": "code",
-            "references": [
-              {
-                "phrase": "0",
-                "offsetSec": 1.36,
-                "lines": [
-                  2
-                ],
-                "targets": [
-                  {
-                    "line": 2,
-                    "text": "print(i)"
-                  }
-                ]
               },
               {
-                "phrase": "1",
-                "offsetSec": 1.84,
+                "phrase": "그 번호로",
+                "offsetSec": 4.72,
                 "lines": [
-                  2
+                  3
                 ],
                 "targets": [
                   {
-                    "line": 2,
-                    "text": "print(i)"
-                  }
-                ]
-              },
-              {
-                "phrase": "2",
-                "offsetSec": 2.64,
-                "lines": [
-                  2
-                ],
-                "targets": [
-                  {
-                    "line": 2,
-                    "text": "print(i)"
+                    "line": 3,
+                    "text": "\\(array[i])"
                   }
                 ]
               }
@@ -130,87 +152,68 @@
         },
         {
           "language": "ko",
-          "text": "스위프트 삼부터는 이 첫 줄을 컴파일하지 않습니다.",
-          "caption": "Swift 3부터는 이 첫 줄을 컴파일하지 않습니다.",
+          "text": "이 반복문의 무엇이 문제였는지 살펴보겠습니다.",
+          "caption": "이 반복문의 무엇이 문제였는지 살펴보겠습니다.",
           "direction": {
             "stages": [
-              "C 스타일 for 반복문"
-            ],
-            "panel": "code"
-          }
-        },
-        {
-          "language": "ko",
-          "text": "같은 출력을 얻으려면 첫 줄을 어떻게 고쳐야 할지 생각해 보겠습니다.",
-          "caption": "같은 출력을 얻으려면 첫 줄을 어떻게 고쳐야 할지 생각해 보겠습니다.",
-          "direction": {
-            "stages": [
-              "C 스타일 for 반복문"
+              "2015년의 반복문"
             ],
             "panel": "code"
           }
         }
       ],
       "code": {
-        "label": "Swift 2.2 · 2016",
-        "code": "for var i = 0; i < 3; i++ {\n    print(i)\n}"
+        "label": "Swift 1.x · 2015 gist",
+        "code": "var array = [10,20,30,40,50]\nfor(var i=0 ; i < array.count ;i++){\n    println(\"array[i] \\(array[i])\")\n}"
       },
       "badge": "듣다 보면 잠이 오는 스위프트 에볼루션 훑어보기",
       "termNotes": [
         {
           "term": "C 스타일 for",
           "meaning": "초기값; 조건; 증가식을 세미콜론으로 나눠 쓰는 반복문",
-          "cue": "이 반복문은 i를 0에서 시작해 3보다 작은 동안 하나씩 늘립니다."
+          "cue": "그런데 값을 꺼내려고 번호 i를 따로 만듭니다."
         }
-      ],
-      "consoleOutput": {
-        "lines": [
-          {
-            "text": "0",
-            "cue": "화면에는 0, 1, 2가 차례로 출력됩니다.",
-            "offsetSec": 1.36
-          },
-          {
-            "text": "1",
-            "cue": "화면에는 0, 1, 2가 차례로 출력됩니다.",
-            "offsetSec": 1.84
-          },
-          {
-            "text": "2",
-            "cue": "화면에는 0, 1, 2가 차례로 출력됩니다.",
-            "offsetSec": 2.64
-          }
-        ]
-      }
+      ]
     },
     {
-      "id": "02-answer",
+      "id": "02-problem",
       "type": "code-compare",
-      "chapterTitle": "for-in과 범위",
-      "heading": "세미콜론 대신 범위 하나",
-      "narration": "답은 for i in 0..<3입니다. 초기값, 조건, 증가식을 나누던 세미콜론 두 개가 사라집니다. 그 자리에 0부터 3 바로 앞까지의 범위가 들어갑니다. 출력은 그대로 0, 1, 2입니다.",
-      "deliveryNote": "‘범위’를 또렷하게 읽습니다. 세미콜론이 사라지는 문장 뒤에서 숨을 고릅니다.",
+      "chapterTitle": "같은 일을 하는 두 가지 방법",
+      "heading": "번호 없이 값을 꺼내는 for-in",
+      "narration": "이 시기의 스위프트에도 for-in이 있었습니다. for-in은 배열에서 값을 하나씩 바로 꺼내므로 번호를 세지 않습니다. 제안서는 이 문법이 for-in과 같은 일을 하면서 더 길고, 배열 같은 컬렉션과 잘 맞지 않는다고 지적했습니다. 깃허브의 예제를 살펴보니, 이런 코드는 주로 스위프트를 막 배운 사람에게서 보였다고도 적었습니다. 곧 사라질 ++를 쓰게 만든다는 점도 문제로 꼽았습니다.",
+      "deliveryNote": "‘번호를 세지 않습니다’를 강조합니다. 제안서의 지적은 하나씩 끊어 읽습니다.",
       "speech": [
         {
           "language": "ko",
-          "text": "답은 포 아이 인 영 점점 미만 삼입니다.",
-          "caption": "답은 for i in 0..<3입니다.",
+          "text": "이 시기의 스위프트에도 포 인이 있었습니다.",
+          "caption": "이 시기의 스위프트에도 for-in이 있었습니다.",
           "direction": {
             "stages": [
-              "for-in과 범위"
+              "같은 일을 하는 두 가지 방법"
+            ],
+            "panel": "codeAfter"
+          }
+        },
+        {
+          "language": "ko",
+          "text": "포 인은 배열에서 값을 하나씩 바로 꺼내므로 번호를 세지 않습니다.",
+          "caption": "for-in은 배열에서 값을 하나씩 바로 꺼내므로 번호를 세지 않습니다.",
+          "direction": {
+            "stages": [
+              "같은 일을 하는 두 가지 방법"
             ],
             "panel": "codeAfter",
             "references": [
               {
-                "phrase": "for i in 0..<3",
-                "offsetSec": 0.64,
+                "phrase": "값을 하나씩",
+                "offsetSec": 1.28,
                 "lines": [
-                  1
+                  2
                 ],
                 "targets": [
                   {
-                    "line": 1,
-                    "text": "0..<3"
+                    "line": 2,
+                    "text": "value in array"
                   }
                 ]
               }
@@ -219,98 +222,73 @@
         },
         {
           "language": "ko",
-          "text": "초기값, 조건, 증가식을 나누던 세미콜론 두 개가 사라집니다.",
-          "caption": "초기값, 조건, 증가식을 나누던 세미콜론 두 개가 사라집니다.",
+          "text": "제안서는 이 문법이 포 인과 같은 일을 하면서 더 길고, 배열 같은 컬렉션과 잘 맞지 않는다고 지적했습니다.",
+          "caption": "제안서는 이 문법이 for-in과 같은 일을 하면서 더 길고, 배열 같은 컬렉션과 잘 맞지 않는다고 지적했습니다.",
           "direction": {
             "stages": [
-              "for-in과 범위"
+              "같은 일을 하는 두 가지 방법"
             ],
             "panel": "codeAfter"
           }
         },
         {
           "language": "ko",
-          "text": "그 자리에 영부터 삼 바로 앞까지의 범위가 들어갑니다.",
-          "caption": "그 자리에 0부터 3 바로 앞까지의 범위가 들어갑니다.",
+          "text": "깃허브의 예제를 살펴보니, 이런 코드는 주로 스위프트를 막 배운 사람에게서 보였다고도 적었습니다.",
+          "caption": "깃허브의 예제를 살펴보니, 이런 코드는 주로 스위프트를 막 배운 사람에게서 보였다고도 적었습니다.",
           "direction": {
             "stages": [
-              "for-in과 범위"
+              "같은 일을 하는 두 가지 방법"
             ],
-            "panel": "codeAfter",
+            "panel": "codeBefore"
+          }
+        },
+        {
+          "language": "ko",
+          "text": "곧 사라질 플러스 플러스를 쓰게 만든다는 점도 문제로 꼽았습니다.",
+          "caption": "곧 사라질 ++를 쓰게 만든다는 점도 문제로 꼽았습니다.",
+          "direction": {
+            "stages": [
+              "같은 일을 하는 두 가지 방법"
+            ],
+            "panel": "codeBefore",
             "references": [
               {
-                "phrase": "범위",
-                "offsetSec": 2.16,
+                "phrase": "++",
+                "offsetSec": 0.96,
                 "lines": [
-                  1
+                  2
                 ],
                 "targets": [
                   {
-                    "line": 1,
-                    "text": "0..<3"
+                    "line": 2,
+                    "text": "i++"
                   }
                 ]
               }
             ]
-          }
-        },
-        {
-          "language": "ko",
-          "text": "출력은 그대로 영, 일, 이입니다.",
-          "caption": "출력은 그대로 0, 1, 2입니다.",
-          "direction": {
-            "stages": [
-              "for-in과 범위"
-            ],
-            "panel": "codeAfter"
           }
         }
       ],
       "codeBefore": {
-        "label": "Swift 2.2",
-        "code": "for var i = 0; i < 3; i++ {\n    print(i)\n}"
+        "label": "Swift 1.x · 2015 gist",
+        "code": "var array = [10,20,30,40,50]\nfor(var i=0 ; i < array.count ;i++){\n    println(\"array[i] \\(array[i])\")\n}"
       },
       "codeAfter": {
-        "label": "Swift 3",
-        "code": "for i in 0..<3 {\n    print(i)\n}"
+        "label": "Swift 1.x · for-in",
+        "code": "var array = [10,20,30,40,50]\nfor value in array {\n    println(value)\n}"
       },
       "termNotes": [
         {
-          "term": "범위 0..<3",
-          "meaning": "0부터 3 바로 앞까지, 즉 0, 1, 2",
-          "cue": "그 자리에 0부터 3 바로 앞까지의 범위가 들어갑니다."
+          "term": "for-in",
+          "meaning": "컬렉션의 값을 하나씩 꺼내 반복하는 문법",
+          "cue": "이 시기의 스위프트에도 for-in이 있었습니다."
+        },
+        {
+          "term": "컬렉션",
+          "meaning": "배열처럼 값 여러 개를 담는 타입",
+          "cue": "제안서는 이 문법이 for-in과 같은 일을 하면서 더 길고, 배열 같은 컬렉션과 잘 맞지 않는다고 지적했습니다."
         }
-      ],
-      "consoleOutput": {
-        "lines": [
-          {
-            "text": "0"
-          },
-          {
-            "text": "1"
-          },
-          {
-            "text": "2"
-          }
-        ],
-        "mentions": [
-          {
-            "target": "0",
-            "cue": "출력은 그대로 0, 1, 2입니다.",
-            "offsetSec": 1.12
-          },
-          {
-            "target": "1",
-            "cue": "출력은 그대로 0, 1, 2입니다.",
-            "offsetSec": 1.52
-          },
-          {
-            "target": "2",
-            "cue": "출력은 그대로 0, 1, 2입니다.",
-            "offsetSec": 1.92
-          }
-        ]
-      }
+      ]
     },
     {
       "id": "03-history",
@@ -1122,55 +1100,40 @@
     {
       "id": "07-outro",
       "type": "outro",
-      "chapterTitle": "처음 반복문으로",
-      "heading": "0, 1, 2는 그대로다",
-      "narration": "처음 반복문으로 돌아가 보겠습니다. 첫 줄은 for i in 0..<3이 됐고, 출력은 여전히 0, 1, 2입니다. Swift 6.4.2도 옛 문법을 오류로 처리합니다. 드물게 쓰이고 Swift답지 않은 C 스타일 반복문을 없애 언어를 단순하게 만들려는 제안이었습니다.",
+      "chapterTitle": "처음 코드로",
+      "heading": "번호를 세던 반복문",
+      "narration": "처음 코드로 돌아가 보겠습니다. 이런 반복문은 Swift 2.2에서 경고를 받았고, Swift 3부터는 컴파일되지 않습니다. 지금의 스위프트에서는 for-in으로 배열의 값을 바로 꺼냅니다. 드물게 쓰이고 Swift답지 않은 C 스타일 반복문을 없애 언어를 단순하게 만들려는 제안이었습니다.",
       "deliveryNote": "마지막 문장은 천천히 읽고 ‘단순하게’를 강조합니다. 대사가 끝난 뒤 코드를 잠시 남깁니다.",
       "speech": [
         {
           "language": "ko",
-          "text": "처음 반복문으로 돌아가 보겠습니다.",
-          "caption": "처음 반복문으로 돌아가 보겠습니다.",
+          "text": "처음 코드로 돌아가 보겠습니다.",
+          "caption": "처음 코드로 돌아가 보겠습니다.",
           "direction": {
             "stages": [
-              "처음 반복문으로"
+              "처음 코드로"
             ],
-            "panel": "codeAfter"
+            "panel": "codeBefore"
           }
         },
         {
           "language": "ko",
-          "text": "첫 줄은 포 아이 인 영 점점 미만 삼이 됐고, 출력은 여전히 영, 일, 이입니다.",
-          "caption": "첫 줄은 for i in 0..<3이 됐고, 출력은 여전히 0, 1, 2입니다.",
+          "text": "이런 반복문은 스위프트 이 점 이에서 경고를 받았고, 스위프트 삼부터는 컴파일되지 않습니다.",
+          "caption": "이런 반복문은 Swift 2.2에서 경고를 받았고, Swift 3부터는 컴파일되지 않습니다.",
           "direction": {
             "stages": [
-              "처음 반복문으로"
+              "처음 코드로"
             ],
-            "panel": "codeAfter",
-            "references": [
-              {
-                "phrase": "for i in 0..<3",
-                "offsetSec": 0.48,
-                "lines": [
-                  1
-                ],
-                "targets": [
-                  {
-                    "line": 1,
-                    "text": "0..<3"
-                  }
-                ]
-              }
-            ]
+            "panel": "codeBefore"
           }
         },
         {
           "language": "ko",
-          "text": "스위프트 육 점 사 점 이도 옛 문법을 오류로 처리합니다.",
-          "caption": "Swift 6.4.2도 옛 문법을 오류로 처리합니다.",
+          "text": "지금의 스위프트에서는 포 인으로 배열의 값을 바로 꺼냅니다.",
+          "caption": "지금의 스위프트에서는 for-in으로 배열의 값을 바로 꺼냅니다.",
           "direction": {
             "stages": [
-              "처음 반복문으로"
+              "처음 코드로"
             ],
             "panel": "codeAfter"
           }
@@ -1181,56 +1144,26 @@
           "caption": "드물게 쓰이고 Swift답지 않은 C 스타일 반복문을 없애 언어를 단순하게 만들려는 제안이었습니다.",
           "direction": {
             "stages": [
-              "처음 반복문으로"
+              "처음 코드로"
             ],
             "panel": "codeAfter"
           }
         }
       ],
       "codeBefore": {
-        "label": "Swift 2.2",
-        "code": "for var i = 0; i < 3; i++ {\n    print(i)\n}"
+        "label": "Swift 1.x · 2015 gist",
+        "code": "var array = [10,20,30,40,50]\nfor(var i=0 ; i < array.count ;i++){\n    println(\"array[i] \\(array[i])\")\n}"
       },
       "codeAfter": {
         "label": "Swift 3 이후",
-        "code": "for i in 0..<3 {\n    print(i)\n}"
-      },
-      "consoleOutput": {
-        "lines": [
-          {
-            "text": "0"
-          },
-          {
-            "text": "1"
-          },
-          {
-            "text": "2"
-          }
-        ],
-        "mentions": [
-          {
-            "target": "0",
-            "cue": "첫 줄은 for i in 0..<3이 됐고, 출력은 여전히 0, 1, 2입니다.",
-            "offsetSec": 4.48
-          },
-          {
-            "target": "1",
-            "cue": "첫 줄은 for i in 0..<3이 됐고, 출력은 여전히 0, 1, 2입니다.",
-            "offsetSec": 5.12
-          },
-          {
-            "target": "2",
-            "cue": "첫 줄은 for i in 0..<3이 됐고, 출력은 여전히 0, 1, 2입니다.",
-            "offsetSec": 5.52
-          }
-        ]
+        "code": "let array = [10, 20, 30, 40, 50]\nfor value in array {\n    print(value)\n}"
       }
     }
   ],
   "youtube": {
     "long": {
       "title": "C 스타일 for 반복문이 사라졌다 · SE-0007",
-      "description": "Swift 2.2의 C 스타일 for 반복문이 Swift 3에서 for-in과 범위로 바뀐 과정을 따라갑니다. continue와 성능을 둘러싼 리뷰 논쟁과 코어 팀의 결정을 소개합니다.\n\n제안서 · https://github.com/swiftlang/swift-evolution/blob/main/proposals/0007-remove-c-style-for-loops.md\n제안 글 · https://forums.swift.org/t/c-style-for-loops/31\n공개 리뷰 · https://forums.swift.org/t/review-remove-c-style-for-loops-with-conditions-and-incrementers/255/1\n채택 결정 · https://forums.swift.org/t/accepted-se-0007-remove-c-style-for-loops-with-conditions-and-incrementers/512/1\nSwift 3 출시 · https://www.swift.org/blog/swift-3.0-released/\n\n제안자 · Erica Sadun (GitHub @erica)\n사진 · Erica Sadun: Swift.org · Apache 2.0",
+      "description": "2015년 깃허브 코드 한 조각으로 C 스타일 for 반복문이 왜 문제로 꼽혔는지 살펴봅니다. continue와 성능을 둘러싼 리뷰 논쟁과 코어 팀의 결정을 소개합니다.\n\n제안서 · https://github.com/swiftlang/swift-evolution/blob/main/proposals/0007-remove-c-style-for-loops.md\n제안 글 · https://forums.swift.org/t/c-style-for-loops/31\n공개 리뷰 · https://forums.swift.org/t/review-remove-c-style-for-loops-with-conditions-and-incrementers/255/1\n채택 결정 · https://forums.swift.org/t/accepted-se-0007-remove-c-style-for-loops-with-conditions-and-incrementers/512/1\nSwift 3 출시 · https://www.swift.org/blog/swift-3.0-released/\n\n제안자 · Erica Sadun (GitHub @erica)\n사진 · Erica Sadun: Swift.org · Apache 2.0",
       "tags": [
         "Swift",
         "Swift Evolution",
@@ -1247,7 +1180,7 @@
     },
     "short": {
       "title": "C 스타일 for 반복문이 사라졌다 · SE-0007 #Shorts",
-      "description": "Swift 2.2의 C 스타일 for 반복문이 Swift 3에서 for-in과 범위로 바뀐 과정을 따라갑니다. continue와 성능을 둘러싼 리뷰 논쟁과 코어 팀의 결정을 소개합니다.\n\n제안서 · https://github.com/swiftlang/swift-evolution/blob/main/proposals/0007-remove-c-style-for-loops.md\n제안 글 · https://forums.swift.org/t/c-style-for-loops/31\n공개 리뷰 · https://forums.swift.org/t/review-remove-c-style-for-loops-with-conditions-and-incrementers/255/1\n채택 결정 · https://forums.swift.org/t/accepted-se-0007-remove-c-style-for-loops-with-conditions-and-incrementers/512/1\nSwift 3 출시 · https://www.swift.org/blog/swift-3.0-released/\n\n제안자 · Erica Sadun (GitHub @erica)\n사진 · Erica Sadun: Swift.org · Apache 2.0",
+      "description": "2015년 깃허브 코드 한 조각으로 C 스타일 for 반복문이 왜 문제로 꼽혔는지 살펴봅니다. continue와 성능을 둘러싼 리뷰 논쟁과 코어 팀의 결정을 소개합니다.\n\n제안서 · https://github.com/swiftlang/swift-evolution/blob/main/proposals/0007-remove-c-style-for-loops.md\n제안 글 · https://forums.swift.org/t/c-style-for-loops/31\n공개 리뷰 · https://forums.swift.org/t/review-remove-c-style-for-loops-with-conditions-and-incrementers/255/1\n채택 결정 · https://forums.swift.org/t/accepted-se-0007-remove-c-style-for-loops-with-conditions-and-incrementers/512/1\nSwift 3 출시 · https://www.swift.org/blog/swift-3.0-released/\n\n제안자 · Erica Sadun (GitHub @erica)\n사진 · Erica Sadun: Swift.org · Apache 2.0",
       "tags": [
         "Swift",
         "Swift Evolution",
@@ -1270,12 +1203,12 @@
   "sceneTransition": "shared-layout",
   "shortsScenes": [
     {
-      "id": "s01-loop",
+      "id": "s01-gist",
       "type": "code-focus",
-      "chapterTitle": "C 스타일 for",
-      "heading": "Swift 3에서는 첫 줄을 어떻게 쓸까?",
-      "narration": "오늘도 코드 한 줄을 함께 살펴보겠습니다. 이 반복문은 0, 1, 2를 출력합니다. Swift 3부터는 이 첫 줄이 오류입니다. 첫 줄을 어떻게 고칠지 생각해 보겠습니다.",
-      "deliveryNote": "마지막 문장 뒤에 코드를 볼 기다림을 둡니다.",
+      "chapterTitle": "2015년의 반복문",
+      "heading": "번호를 세어 배열 값을 꺼내는 코드",
+      "narration": "오늘도 코드 한 줄을 함께 살펴보겠습니다. 2015년 깃허브에 공개된 코드입니다. 값을 꺼내려고 번호 i를 0부터 하나씩 늘립니다.",
+      "deliveryNote": "‘번호 i’를 또렷하게 읽습니다.",
       "speech": [
         {
           "language": "ko",
@@ -1283,23 +1216,34 @@
           "caption": "오늘도 코드 한 줄을 함께 살펴보겠습니다.",
           "direction": {
             "stages": [
-              "C 스타일 for"
+              "2015년의 반복문"
             ],
             "panel": "code"
           }
         },
         {
           "language": "ko",
-          "text": "이 반복문은 영, 일, 이를 출력합니다.",
-          "caption": "이 반복문은 0, 1, 2를 출력합니다.",
+          "text": "이천십오 년 깃허브에 공개된 코드입니다.",
+          "caption": "2015년 깃허브에 공개된 코드입니다.",
           "direction": {
             "stages": [
-              "C 스타일 for"
+              "2015년의 반복문"
+            ],
+            "panel": "code"
+          }
+        },
+        {
+          "language": "ko",
+          "text": "값을 꺼내려고 번호 아이를 영부터 하나씩 늘립니다.",
+          "caption": "값을 꺼내려고 번호 i를 0부터 하나씩 늘립니다.",
+          "direction": {
+            "stages": [
+              "2015년의 반복문"
             ],
             "panel": "code",
             "references": [
               {
-                "phrase": "0",
+                "phrase": "번호 i",
                 "offsetSec": 0.88,
                 "lines": [
                   2
@@ -1307,157 +1251,88 @@
                 "targets": [
                   {
                     "line": 2,
-                    "text": "print(i)"
+                    "text": "var i=0"
                   }
                 ]
               },
               {
-                "phrase": "1",
-                "offsetSec": 1.68,
+                "phrase": "하나씩",
+                "offsetSec": 2.0,
                 "lines": [
                   2
                 ],
                 "targets": [
                   {
                     "line": 2,
-                    "text": "print(i)"
-                  }
-                ]
-              },
-              {
-                "phrase": "2",
-                "offsetSec": 2.48,
-                "lines": [
-                  2
-                ],
-                "targets": [
-                  {
-                    "line": 2,
-                    "text": "print(i)"
+                    "text": "i++"
                   }
                 ]
               }
             ]
-          }
-        },
-        {
-          "language": "ko",
-          "text": "스위프트 삼부터는 이 첫 줄이 오류입니다.",
-          "caption": "Swift 3부터는 이 첫 줄이 오류입니다.",
-          "direction": {
-            "stages": [
-              "C 스타일 for"
-            ],
-            "panel": "code"
-          }
-        },
-        {
-          "language": "ko",
-          "text": "첫 줄을 어떻게 고칠지 생각해 보겠습니다.",
-          "caption": "첫 줄을 어떻게 고칠지 생각해 보겠습니다.",
-          "direction": {
-            "stages": [
-              "C 스타일 for"
-            ],
-            "panel": "code"
           }
         }
       ],
       "code": {
-        "label": "Swift 2.2",
-        "code": "for var i = 0; i < 3; i++ {\n    print(i)\n}"
+        "label": "Swift 1.x · 2015 gist",
+        "code": "var array = [10,20,30,40,50]\nfor(var i=0 ; i < array.count ;i++){\n    println(\"array[i] \\(array[i])\")\n}"
       },
-      "badge": "듣다 보면 잠이 오는 스위프트 에볼루션 훑어보기",
-      "consoleOutput": {
-        "lines": [
-          {
-            "text": "0",
-            "cue": "이 반복문은 0, 1, 2를 출력합니다.",
-            "offsetSec": 0.88
-          },
-          {
-            "text": "1",
-            "cue": "이 반복문은 0, 1, 2를 출력합니다.",
-            "offsetSec": 1.68
-          },
-          {
-            "text": "2",
-            "cue": "이 반복문은 0, 1, 2를 출력합니다.",
-            "offsetSec": 2.48
-          }
-        ]
-      }
+      "badge": "듣다 보면 잠이 오는 스위프트 에볼루션 훑어보기"
     },
     {
-      "id": "s02-answer",
+      "id": "s02-problem",
       "type": "code-compare",
-      "chapterTitle": "for-in과 범위",
-      "heading": "세미콜론 대신 범위 하나",
-      "narration": "답은 for i in 0..<3입니다. 코어 팀은 C 스타일 반복문이 드물고, 대부분 for-in이 더 읽기 쉽다고 봤습니다.",
+      "chapterTitle": "같은 일을 하는 두 가지 방법",
+      "heading": "번호 없이 값을 꺼내는 for-in",
+      "narration": "제안서는 for-in이 같은 일을 번호 없이 더 짧게 한다고 지적했습니다. 코어 팀은 이런 반복문이 드물고, 대부분 for-in이 더 읽기 쉽다고 봤습니다.",
       "deliveryNote": "‘드물고’를 강조합니다.",
       "speech": [
         {
           "language": "ko",
-          "text": "답은 포 아이 인 영 점점 미만 삼입니다.",
-          "caption": "답은 for i in 0..<3입니다.",
+          "text": "제안서는 포 인이 같은 일을 번호 없이 더 짧게 한다고 지적했습니다.",
+          "caption": "제안서는 for-in이 같은 일을 번호 없이 더 짧게 한다고 지적했습니다.",
           "direction": {
             "stages": [
-              "for-in과 범위"
+              "같은 일을 하는 두 가지 방법"
             ],
-            "panel": "codeAfter",
-            "references": [
-              {
-                "phrase": "for i in 0..<3",
-                "offsetSec": 0.48,
-                "lines": [
-                  1
-                ],
-                "targets": [
-                  {
-                    "line": 1,
-                    "text": "0..<3"
-                  }
-                ]
-              }
-            ]
+            "panel": "codeAfter"
           }
         },
         {
           "language": "ko",
-          "text": "코어 팀은 씨 스타일 반복문이 드물고, 대부분 포 인이 더 읽기 쉽다고 봤습니다.",
-          "caption": "코어 팀은 C 스타일 반복문이 드물고, 대부분 for-in이 더 읽기 쉽다고 봤습니다.",
+          "text": "코어 팀은 이런 반복문이 드물고, 대부분 포 인이 더 읽기 쉽다고 봤습니다.",
+          "caption": "코어 팀은 이런 반복문이 드물고, 대부분 for-in이 더 읽기 쉽다고 봤습니다.",
           "direction": {
             "stages": [
-              "for-in과 범위"
+              "같은 일을 하는 두 가지 방법"
             ],
             "panel": "codeAfter"
           }
         }
       ],
       "codeBefore": {
-        "label": "Swift 2.2",
-        "code": "for var i = 0; i < 3; i++ {\n    print(i)\n}"
+        "label": "Swift 1.x · 2015 gist",
+        "code": "var array = [10,20,30,40,50]\nfor(var i=0 ; i < array.count ;i++){\n    println(\"array[i] \\(array[i])\")\n}"
       },
       "codeAfter": {
-        "label": "Swift 3",
-        "code": "for i in 0..<3 {\n    print(i)\n}"
+        "label": "for-in",
+        "code": "var array = [10,20,30,40,50]\nfor value in array {\n    println(value)\n}"
       }
     },
     {
       "id": "s03-outro",
       "type": "outro",
-      "chapterTitle": "처음 반복문으로",
-      "heading": "0, 1, 2는 그대로다",
-      "narration": "출력은 여전히 0, 1, 2입니다. 드물게 쓰이고 Swift답지 않은 C 스타일 반복문을 없애 언어를 단순하게 만들려는 제안이었습니다.",
-      "deliveryNote": "마지막 문장 뒤에 코드를 잠시 남깁니다.",
+      "chapterTitle": "처음 코드로",
+      "heading": "번호를 세던 반복문",
+      "narration": "이런 반복문은 Swift 3부터 컴파일되지 않습니다. 드물게 쓰이고 Swift답지 않은 C 스타일 반복문을 없애 언어를 단순하게 만들려는 제안이었습니다.",
+      "deliveryNote": "마지막 대사 뒤에 코드를 잠시 남깁니다.",
       "speech": [
         {
           "language": "ko",
-          "text": "출력은 여전히 영, 일, 이입니다.",
-          "caption": "출력은 여전히 0, 1, 2입니다.",
+          "text": "이런 반복문은 스위프트 삼부터 컴파일되지 않습니다.",
+          "caption": "이런 반복문은 Swift 3부터 컴파일되지 않습니다.",
           "direction": {
             "stages": [
-              "처음 반복문으로"
+              "처음 코드로"
             ],
             "panel": "code"
           }
@@ -1468,45 +1343,15 @@
           "caption": "드물게 쓰이고 Swift답지 않은 C 스타일 반복문을 없애 언어를 단순하게 만들려는 제안이었습니다.",
           "direction": {
             "stages": [
-              "처음 반복문으로"
+              "처음 코드로"
             ],
             "panel": "code"
           }
         }
       ],
       "code": {
-        "label": "Swift 3 이후",
-        "code": "for i in 0..<3 {\n    print(i)\n}"
-      },
-      "consoleOutput": {
-        "lines": [
-          {
-            "text": "0"
-          },
-          {
-            "text": "1"
-          },
-          {
-            "text": "2"
-          }
-        ],
-        "mentions": [
-          {
-            "target": "0",
-            "cue": "출력은 여전히 0, 1, 2입니다.",
-            "offsetSec": 1.2
-          },
-          {
-            "target": "1",
-            "cue": "출력은 여전히 0, 1, 2입니다.",
-            "offsetSec": 1.6
-          },
-          {
-            "target": "2",
-            "cue": "출력은 여전히 0, 1, 2입니다.",
-            "offsetSec": 2.08
-          }
-        ]
+        "label": "Swift 1.x · 2015 gist",
+        "code": "var array = [10,20,30,40,50]\nfor(var i=0 ; i < array.count ;i++){\n    println(\"array[i] \\(array[i])\")\n}"
       }
     }
   ],

@@ -278,18 +278,42 @@
       "title": "Remove C-style for-loops with conditions and incrementers",
       "proposalState": "implemented",
       "swiftVersion": "3.0",
-      "stage": "rendered",
-      "updatedAt": "2026-11-29T14:34:25.909Z",
+      "stage": "uploaded",
+      "updatedAt": "2026-11-29T22:56:58.122Z",
       "formats": {
         "long": {
-          "voicedAt": "2026-11-29T14:30:28.450Z",
-          "renderedAt": "2026-11-29T14:34:12.380Z",
-          "durationSec": 197.705
+          "voicedAt": "2026-11-29T18:47:05.980Z",
+          "renderedAt": "2026-11-29T22:43:07.874Z",
+          "durationSec": 213.75,
+          "upload": {
+            "videoId": "AeTdLqWaZPY",
+            "url": "https://youtu.be/AeTdLqWaZPY",
+            "uploadedAt": "2026-11-29T22:56:42.727Z",
+            "privacyStatus": "public",
+            "title": "C 스타일 for 반복문이 사라졌다 · SE-0007",
+            "playlists": [
+              "Swift Evolution 처음부터 끝까지"
+            ],
+            "captionsUploaded": true,
+            "thumbnailUploaded": true
+          }
         },
         "short": {
-          "voicedAt": "2026-11-29T04:40:16.329Z",
-          "renderedAt": "2026-11-29T14:34:25.909Z",
-          "durationSec": 32.117
+          "voicedAt": "2026-11-29T18:47:41.268Z",
+          "renderedAt": "2026-11-29T22:43:21.152Z",
+          "durationSec": 29.398,
+          "upload": {
+            "videoId": "NKjG2JEi25Y",
+            "url": "https://www.youtube.com/shorts/NKjG2JEi25Y",
+            "uploadedAt": "2026-11-29T22:56:58.115Z",
+            "privacyStatus": "public",
+            "title": "C 스타일 for 반복문이 사라졌다 · SE-0007 #Shorts",
+            "playlists": [
+              "Swift Evolution Shorts"
+            ],
+            "captionsUploaded": true,
+            "thumbnailUploaded": true
+          }
         }
       }
     },

@@ -137,3 +137,5 @@ last_updated: "2026-11-28"
 - [[2026-11-28-instagram-reels-publication|쇼츠 7편 인스타그램 릴스 공개]]
 - [[2026-11-29-se-0007-and-music-library|SE-0007 제작과 공용 배경 음악 라이브러리]]
 - [[2026-11-30-historical-swift-compilers|옛 Swift 컴파일러 실행 환경]]
+- [[2026-11-30-history-not-quiz|퀴즈가 아니라 역사: 당시 코드로 문제 보여 주기]]
+- [[2026-11-30-se-0007-publication|SE-0007 유튜브·릴스 공개와 게시 스킬]]

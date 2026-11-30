@@ -4,85 +4,80 @@
   "provider": "qwen3-clone",
   "voice": "voice-profile",
   "fps": 30,
-  "totalDurationSec": 32.117,
-  "totalFrames": 964,
-  "generatedAt": "2026-11-29T04:40:16.316Z",
+  "totalDurationSec": 29.398,
+  "totalFrames": 882,
+  "generatedAt": "2026-11-29T18:47:41.207Z",
   "scenes": [
     {
-      "sceneId": "s01-loop",
-      "endingDigest": "3ecf374b50820d69fbb761e048fddc9593d987db547cb4d504f16997e819baf0",
-      "audioFile": "short/s01-loop.mp3",
-      "durationSec": 11.65,
+      "sceneId": "s01-gist",
+      "endingDigest": "63a19d90d87ca5f39aff0ad2b447f8726808ccaf0c3351a04b489fc8672b076e",
+      "audioFile": "short/s01-gist.mp3",
+      "durationSec": 8.875,
       "leadInSec": 0.35,
       "tailPadSec": 0.75,
-      "totalDurationSec": 12.75,
+      "totalDurationSec": 9.975,
       "startSec": 0,
-      "endSec": 12.75,
+      "endSec": 9.975,
       "cues": [
         {
-          "startSec": 0.608,
-          "endSec": 2.992,
+          "startSec": 0.5,
+          "endSec": 2.95,
           "text": "오늘도 코드 한 줄을 함께 살펴보겠습니다."
         },
         {
-          "startSec": 3.508,
-          "endSec": 6.783,
-          "text": "이 반복문은 0, 1, 2를 출력합니다."
+          "startSec": 3.467,
+          "endSec": 5.808,
+          "text": "2015년 깃허브에 공개된 코드입니다."
         },
         {
-          "startSec": 7.3,
-          "endSec": 9.4,
-          "text": "Swift 3부터는 이 첫 줄이 오류입니다."
-        },
-        {
-          "startSec": 9.917,
-          "endSec": 11.992,
-          "text": "첫 줄을 어떻게 고칠지 생각해 보겠습니다."
+          "startSec": 6.325,
+          "endSec": 9.225,
+          "text": "값을 꺼내려고 번호 i를 0부터 하나씩 늘립니다."
         }
       ]
     },
     {
-      "sceneId": "s02-answer",
-      "endingDigest": "944676cf3ff8e7f41c133a6d7d932a4efe16a75d2e7727879c4d733d446f4c0e",
-      "audioFile": "short/revision-JVIty1/s02-answer.mp3",
-      "durationSec": 8.103,
+      "sceneId": "s02-problem",
+      "endingDigest": "21c68554720622adacf7be5397f557c3b1bfe4e6bbe817a8a661a76b4eae5dcc",
+      "audioFile": "short/s02-problem.mp3",
+      "durationSec": 8.397,
       "leadInSec": 0.35,
       "tailPadSec": 0.75,
-      "totalDurationSec": 9.203,
-      "startSec": 12.75,
-      "endSec": 21.953,
+      "totalDurationSec": 9.497,
+      "startSec": 9.975,
+      "endSec": 19.472,
       "cues": [
         {
-          "startSec": 13.142,
-          "endSec": 15.717,
-          "text": "답은 for i in 0..<3입니다."
+          "startSec": 10.367,
+          "endSec": 14.083,
+          "text": "제안서는 for-in이 같은 일을 번호 없이 더 짧게 한다고 지적했습니다."
         },
         {
-          "startSec": 16.233,
-          "endSec": 21.2,
-          "text": "코어 팀은 C 스타일 반복문이 드물고, 대부분 for-in이 더 읽기 쉽다고 봤습니다."
+          "startSec": 14.6,
+          "endSec": 18.717,
+          "text": "코어 팀은 이런 반복문이 드물고, 대부분 for-in이 더 읽기 쉽다고 봤습니다."
         }
       ]
     },
     {
       "sceneId": "s03-outro",
-      "endingDigest": "146d09b6d68081f7a720631e639e648f72fdecfb94f3b0acecef512fa90c284c",
-      "audioFile": "short/revision-JVIty1/s03-outro.mp3",
-      "durationSec": 9.064,
+      "endingDigest": "e71f3f2c8e08f76f82134491d5c9ef4ebacadb917c585212cfe8298ca4d0e44b",
+      "audioFile": "short/s03-outro.mp3",
+      "durationSec": 8.826,
       "leadInSec": 0.35,
       "tailPadSec": 0.75,
-      "totalDurationSec": 10.164,
-      "startSec": 21.953,
-      "endSec": 32.117,
+      "totalDurationSec": 9.926,
+      "startSec": 19.472,
+      "endSec": 29.398,
       "cues": [
         {
-          "startSec": 22.345,
-          "endSec": 24.911,
-          "text": "출력은 여전히 0, 1, 2입니다."
+          "startSec": 19.864,
+          "endSec": 22.889,
+          "text": "이런 반복문은 Swift 3부터 컴파일되지 않습니다."
         },
         {
-          "startSec": 25.428,
-          "endSec": 31.361,
+          "startSec": 23.405,
+          "endSec": 28.647,
           "text": "드물게 쓰이고 Swift답지 않은 C 스타일 반복문을 없애 언어를 단순하게 만들려는 제안이었습니다."
         }
       ]

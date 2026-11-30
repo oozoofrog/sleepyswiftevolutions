@@ -4,78 +4,88 @@
   "provider": "qwen3-clone",
   "voice": "voice-profile",
   "fps": 30,
-  "totalDurationSec": 197.705,
-  "totalFrames": 5932,
-  "generatedAt": "2026-11-29T14:30:28.388Z",
+  "totalDurationSec": 213.75,
+  "totalFrames": 6413,
+  "generatedAt": "2026-11-29T18:47:05.899Z",
   "scenes": [
     {
-      "sceneId": "01-loop",
-      "endingDigest": "aaaf9eb1d6d76e533fe05175f9130148693a13afa70c7a1eae07971e8b2b1377",
-      "audioFile": "long/01-loop.mp3",
-      "durationSec": 22.535,
+      "sceneId": "01-gist",
+      "endingDigest": "0025517e413a2ffd36d9481e2304e636f25596f9cf35ea02c74425d63e98cf6e",
+      "audioFile": "long/revision-ZbL8si/01-gist.mp3",
+      "durationSec": 25.82,
       "leadInSec": 0.4,
       "tailPadSec": 0.9,
-      "totalDurationSec": 23.835,
+      "totalDurationSec": 27.12,
       "startSec": 0,
-      "endSec": 23.835,
+      "endSec": 27.12,
       "cues": [
         {
-          "startSec": 0.495,
-          "endSec": 3.055,
+          "startSec": 0.67,
+          "endSec": 3.42,
           "text": "오늘도 코드 한 줄을 함께 살펴보겠습니다."
         },
         {
-          "startSec": 3.675,
-          "endSec": 8.515,
-          "text": "이 반복문은 i를 0에서 시작해 3보다 작은 동안 하나씩 늘립니다."
+          "startSec": 4.04,
+          "endSec": 6.83,
+          "text": "2015년 깃허브에 공개된 코드입니다."
         },
         {
-          "startSec": 9.135,
-          "endSec": 13.465,
-          "text": "화면에는 0, 1, 2가 차례로 출력됩니다."
+          "startSec": 7.45,
+          "endSec": 10.61,
+          "text": "배열에 담긴 값 다섯 개를 차례로 출력합니다."
         },
         {
-          "startSec": 14.065,
-          "endSec": 18.025,
-          "text": "Swift 3부터는 이 첫 줄을 컴파일하지 않습니다."
+          "startSec": 11.23,
+          "endSec": 15.15,
+          "text": "그런데 값을 꺼내려고 번호 i를 따로 만듭니다."
         },
         {
-          "startSec": 18.645,
-          "endSec": 22.935,
-          "text": "같은 출력을 얻으려면 첫 줄을 어떻게 고쳐야 할지 생각해 보겠습니다."
+          "startSec": 15.77,
+          "endSec": 22.07,
+          "text": "i를 0에서 시작해 배열 길이보다 작은 동안 하나씩 늘리고, 그 번호로 값을 찾습니다."
+        },
+        {
+          "startSec": 22.69,
+          "endSec": 26.22,
+          "text": "이 반복문의 무엇이 문제였는지 살펴보겠습니다."
         }
       ]
     },
     {
-      "sceneId": "02-answer",
-      "endingDigest": "5096ba8a74096e1155eaec69a56213606d423bbab1e45ca92309a7dae6732184",
-      "audioFile": "long/02-answer.mp3",
-      "durationSec": 16.15,
+      "sceneId": "02-problem",
+      "endingDigest": "f7b5c2477c16d196529adedb7275a919de11e5206309c7e9e534e6bee4e3ac11",
+      "audioFile": "long/revision-ZbL8si/02-problem.mp3",
+      "durationSec": 29.28,
       "leadInSec": 0.4,
       "tailPadSec": 0.9,
-      "totalDurationSec": 17.45,
-      "startSec": 23.835,
-      "endSec": 41.285,
+      "totalDurationSec": 30.58,
+      "startSec": 27.12,
+      "endSec": 57.7,
       "cues": [
         {
-          "startSec": 24.285,
-          "endSec": 27.405,
-          "text": "답은 for i in 0..<3입니다."
+          "startSec": 27.57,
+          "endSec": 30.26,
+          "text": "이 시기의 스위프트에도 for-in이 있었습니다."
         },
         {
-          "startSec": 28.025,
-          "endSec": 32.935,
-          "text": "초기값, 조건, 증가식을 나누던 세미콜론 두 개가 사라집니다."
+          "startSec": 30.88,
+          "endSec": 35.56,
+          "text": "for-in은 배열에서 값을 하나씩 바로 꺼내므로 번호를 세지 않습니다."
         },
         {
-          "startSec": 33.555,
-          "endSec": 36.865,
-          "text": "그 자리에 0부터 3 바로 앞까지의 범위가 들어갑니다."
+          "startSec": 36.18,
+          "endSec": 44.32,
+          "text": "제안서는 이 문법이 for-in과 같은 일을 하면서 더 길고, 배열 같은 컬렉션과 잘 맞지 않는다고 지적했습니다."
         },
         {
-          "startSec": 37.485,
-          "endSec": 40.385,
-          "text": "출력은 그대로 0, 1, 2입니다."
+          "startSec": 44.94,
+          "endSec": 51.36,
+          "text": "깃허브의 예제를 살펴보니, 이런 코드는 주로 스위프트를 막 배운 사람에게서 보였다고도 적었습니다."
+        },
+        {
+          "startSec": 51.98,
+          "endSec": 56.8,
+          "text": "곧 사라질 ++를 쓰게 만든다는 점도 문제로 꼽았습니다."
         }
       ]
     },
@@ -87,27 +97,27 @@
       "leadInSec": 0.4,
       "tailPadSec": 0.9,
       "totalDurationSec": 22.53,
-      "startSec": 41.285,
-      "endSec": 63.815,
+      "startSec": 57.7,
+      "endSec": 80.23,
       "cues": [
         {
-          "startSec": 41.735,
-          "endSec": 48.785,
+          "startSec": 58.15,
+          "endSec": 65.2,
           "text": "이 문법을 없애자는 논의는 2015년 12월 3일, 에리카 새던이 포럼에 올린 질문에서 시작했습니다."
         },
         {
-          "startSec": 49.405,
-          "endSec": 51.545,
+          "startSec": 65.82,
+          "endSec": 67.96,
           "text": "11일 뒤 제안이 채택됐습니다."
         },
         {
-          "startSec": 52.165,
-          "endSec": 57.525,
+          "startSec": 68.58,
+          "endSec": 73.94,
           "text": "2016년 3월에 나온 Swift 2.2는 이 문법에 경고를 보여 줬습니다."
         },
         {
-          "startSec": 58.145,
-          "endSec": 62.915,
+          "startSec": 74.56,
+          "endSec": 79.33,
           "text": "9월에 나온 Swift 3에서는 이 문법이 사라졌습니다."
         }
       ]
@@ -120,27 +130,27 @@
       "leadInSec": 0.4,
       "tailPadSec": 0.9,
       "totalDurationSec": 20.97,
-      "startSec": 63.815,
-      "endSec": 84.785,
+      "startSec": 80.23,
+      "endSec": 101.2,
       "cues": [
         {
-          "startSec": 64.265,
-          "endSec": 68.625,
+          "startSec": 80.68,
+          "endSec": 85.04,
           "text": "이번에는 짝수를 건너뛰고 홀수만 출력하는 반복문을 보겠습니다."
         },
         {
-          "startSec": 69.225,
-          "endSec": 73.215,
+          "startSec": 85.64,
+          "endSec": 89.63,
           "text": "continue는 본문의 나머지를 건너뛰고 다음 반복으로 넘어갑니다."
         },
         {
-          "startSec": 73.835,
-          "endSec": 79.135,
+          "startSec": 90.25,
+          "endSec": 95.55,
           "text": "C 스타일 반복문에서는 continue 뒤에도 첫 줄의 i++가 실행됩니다."
         },
         {
-          "startSec": 79.755,
-          "endSec": 83.885,
+          "startSec": 96.17,
+          "endSec": 100.3,
           "text": "그래서 화면에는 1, 3, 5가 출력됩니다."
         }
       ]
@@ -153,42 +163,42 @@
       "leadInSec": 0.4,
       "tailPadSec": 0.9,
       "totalDurationSec": 38.58,
-      "startSec": 84.785,
-      "endSec": 123.365,
+      "startSec": 101.2,
+      "endSec": 139.78,
       "cues": [
         {
-          "startSec": 85.235,
-          "endSec": 92.325,
+          "startSec": 101.65,
+          "endSec": 108.74,
           "text": "리뷰가 열린 12월 7일, 드미트리 그리벤코는 이런 반복문을 while로 옮기는 경우를 걱정했습니다."
         },
         {
-          "startSec": 92.945,
-          "endSec": 98.835,
+          "startSec": 109.36,
+          "endSec": 115.25,
           "text": "while에는 증가식을 둘 자리가 없어서 본문 맨 아래에 i += 1을 적습니다."
         },
         {
-          "startSec": 99.455,
-          "endSec": 103.835,
+          "startSec": 115.87,
+          "endSec": 120.25,
           "text": "i가 0이면 continue가 이 마지막 줄까지 건너뜁니다."
         },
         {
-          "startSec": 104.425,
-          "endSec": 107.485,
+          "startSec": 120.84,
+          "endSec": 123.9,
           "text": "i는 0에 머물고, 반복은 끝나지 않습니다."
         },
         {
-          "startSec": 108.105,
-          "endSec": 113.015,
+          "startSec": 124.52,
+          "endSec": 129.43,
           "text": "막으려면 continue 앞에도 i += 1을 한 번 더 적어야 합니다."
         },
         {
-          "startSec": 113.635,
-          "endSec": 117.545,
+          "startSec": 130.05,
+          "endSec": 133.96,
           "text": "그리벤코는 이렇게 증가식이 두 번 들어가는 점을 지적했습니다."
         },
         {
-          "startSec": 118.165,
-          "endSec": 122.465,
+          "startSec": 134.58,
+          "endSec": 138.88,
           "text": "for-in에는 따로 적는 증가식이 없어서 continue를 그대로 써도 됩니다."
         }
       ]
@@ -201,32 +211,32 @@
       "leadInSec": 0.4,
       "tailPadSec": 0.9,
       "totalDurationSec": 24.95,
-      "startSec": 123.365,
-      "endSec": 148.315,
+      "startSec": 139.78,
+      "endSec": 164.73,
       "cues": [
         {
-          "startSec": 123.815,
-          "endSec": 127.595,
+          "startSec": 140.23,
+          "endSec": 144.01,
           "text": "두 변수를 함께 움직이는 반복문도 논의됐습니다."
         },
         {
-          "startSec": 128.215,
-          "endSec": 131.445,
+          "startSec": 144.63,
+          "endSec": 147.86,
           "text": "새 문법에서는 stride 두 개를 zip으로 묶습니다."
         },
         {
-          "startSec": 132.065,
-          "endSec": 138.285,
+          "startSec": 148.48,
+          "endSec": 154.7,
           "text": "데이비드 오언스는 최적화하지 않은 빌드에서 새 코드가 약 17배 느리다고 측정했습니다."
         },
         {
-          "startSec": 138.905,
-          "endSec": 141.735,
+          "startSec": 155.32,
+          "endSec": 158.15,
           "text": "최적화한 빌드에서도 약 2배 느렸습니다."
         },
         {
-          "startSec": 142.355,
-          "endSec": 147.415,
+          "startSec": 158.77,
+          "endSec": 163.83,
           "text": "토르스텐은 이 결과와 defer를 쓰자는 제안을 이유로 지지를 철회했습니다."
         }
       ]
@@ -239,65 +249,65 @@
       "leadInSec": 0.4,
       "tailPadSec": 0.9,
       "totalDurationSec": 27.03,
-      "startSec": 148.315,
-      "endSec": 175.345,
+      "startSec": 164.73,
+      "endSec": 191.76,
       "cues": [
         {
-          "startSec": 148.765,
-          "endSec": 153.275,
+          "startSec": 165.18,
+          "endSec": 169.69,
           "text": "12월 14일, 리뷰를 맡은 더그 그레거가 채택을 발표했습니다."
         },
         {
-          "startSec": 153.895,
-          "endSec": 157.945,
+          "startSec": 170.31,
+          "endSec": 174.36,
           "text": "코어 팀은 C 스타일 반복문이 Swift 코드에서 드물다고 봤습니다."
         },
         {
-          "startSec": 158.565,
-          "endSec": 163.875,
+          "startSec": 174.98,
+          "endSec": 180.29,
           "text": "거꾸로 세는 반복처럼 어색한 경우는 표준 라이브러리를 개선해 풀자고 했습니다."
         },
         {
-          "startSec": 164.495,
-          "endSec": 170.215,
+          "startSec": 180.91,
+          "endSec": 186.63,
           "text": "성능 차이는 최적화로 줄일 수 있고, 급한 코드에는 while을 쓰면 된다고 판단했습니다."
         },
         {
-          "startSec": 170.835,
-          "endSec": 174.445,
+          "startSec": 187.25,
+          "endSec": 190.86,
           "text": "지금은 reversed()로 2, 1, 0을 출력합니다."
         }
       ]
     },
     {
       "sceneId": "07-outro",
-      "endingDigest": "94fc7578161ff38929c1bae2d71bbacab84233dfb21657ad19eb575cbe9df1e8",
-      "audioFile": "long/revision-R1geG0/07-outro.mp3",
-      "durationSec": 21.06,
+      "endingDigest": "3fd1eb211717a9e3fbe530d31bd3ea6b817d4dcd22d5559d2a7f2fb427df6774",
+      "audioFile": "long/revision-ZbL8si/07-outro.mp3",
+      "durationSec": 20.69,
       "leadInSec": 0.4,
       "tailPadSec": 0.9,
-      "totalDurationSec": 22.36,
-      "startSec": 175.345,
-      "endSec": 197.705,
+      "totalDurationSec": 21.99,
+      "startSec": 191.76,
+      "endSec": 213.75,
       "cues": [
         {
-          "startSec": 175.795,
-          "endSec": 178.175,
-          "text": "처음 반복문으로 돌아가 보겠습니다."
+          "startSec": 192.21,
+          "endSec": 194.04,
+          "text": "처음 코드로 돌아가 보겠습니다."
         },
         {
-          "startSec": 178.795,
-          "endSec": 184.965,
-          "text": "첫 줄은 for i in 0..<3이 됐고, 출력은 여전히 0, 1, 2입니다."
+          "startSec": 194.66,
+          "endSec": 201.16,
+          "text": "이런 반복문은 Swift 2.2에서 경고를 받았고, Swift 3부터는 컴파일되지 않습니다."
         },
         {
-          "startSec": 185.585,
-          "endSec": 189.985,
-          "text": "Swift 6.4.2도 옛 문법을 오류로 처리합니다."
+          "startSec": 201.78,
+          "endSec": 205.66,
+          "text": "지금의 스위프트에서는 for-in으로 배열의 값을 바로 꺼냅니다."
         },
         {
-          "startSec": 190.605,
-          "endSec": 196.805,
+          "startSec": 206.28,
+          "endSec": 212.85,
           "text": "드물게 쓰이고 Swift답지 않은 C 스타일 반복문을 없애 언어를 단순하게 만들려는 제안이었습니다."
         }
       ]

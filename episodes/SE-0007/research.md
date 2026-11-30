@@ -31,6 +31,7 @@ The official Linux toolchains ran in an Ubuntu 14.04 amd64 container. The contai
 - Swift 2.2 fix-it ([fixits.swift](verify/fixits.swift)): it offers `in` / `..<` only for counting up by one with `<` (`a++` or `b += 1`). It offers nothing for counting down, a step of 2 or `<=`. For a loop variable changed in the body it adds the note "C-style for statement can't be automatically fixed to for-in, because the loop variable is modified inside the loop".
 - [hang.swift](verify/hang.swift) under Swift 2.2: the `while` rewrite that increments only at the bottom stays at `i = 0` after 100,001 iterations.
 - `swift-3.0-RELEASE`: "error: C-style for statement has been removed in Swift 3" and "error: '++' is unavailable: it has been removed in Swift 3".
+- [gist.swift](verify/gist.swift): the 2015 gist quoted in the proposal, with `println` changed to `print` because Swift 2.0 removed `println`. Under Swift 2.2 it prints five lines (`array[i] 10` … `array[i] 50`) with both deprecation warnings. `for value in array` prints the same values. Swift 3.0 rejects the loop. The film shows the gist verbatim with `println` and labels it Swift 1.x.
 
 ## Objections worth telling
 

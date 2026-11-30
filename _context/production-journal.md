@@ -409,3 +409,9 @@ Production choice: `consoleOutput` adds an output panel under the code. Values s
 
 Revision the same day: the creator found the `continue` and increment explanation too dependent on context. Scene 04 now first shows the C-style loop and states its purpose (print only odd numbers). It shows that `continue` still reaches `i++`. Scene 04b then moves the loop to `while` and shows the endless loop. It shows Gribenko's documented point that the increment must be written twice, and ends with `for-in`, where `continue` needs no extra increment. The `for-in` line is the series' explanation, not the core team's stated reason. The full edition grew from 2:43 to 3:18.
 
+## 2026-11-30 · History, not a quiz (series)
+
+Creator feedback: "답을 준다는게 이상합니다. 이건 역사서입니다. 코드를 가르치는게 아닙니다. 그보다는 이것이 뭐가 문제였는지 보여주는예시가 더 좋을지도몰라요." The creator chose to apply this to the whole series.
+
+Production choice: this supersedes the opening-puzzle rule used since SE-0001 ("Open with a question the viewer can answer"). New episodes open on a documented example from the time that shows the problem the proposal addressed. SE-0007 now opens on the proposal's 2015 gist, which counts an index to read array values. The second scene puts it beside `for-in` and the proposal's stated disadvantages. Published episodes are unchanged. [Chronicle](../.wiki/sources/2026-11-30-history-not-quiz.md)
+

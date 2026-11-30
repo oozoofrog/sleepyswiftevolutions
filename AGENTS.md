@@ -9,3 +9,5 @@ Use the [project wiki](.wiki/index.md) for cross-episode guidance. For a new sou
 Keep the [project work journal](_context/wiki/홈.md) under Git version control. Include new wiki notes and their supporting settings in project commits.
 
 For Korean voice production, apply the sentence-ending checks in the [series skill](.agents/skills/oozoofrog-mode/SKILL.md) during synthesis, rendering and manual publication.
+
+When the creator asks to publish an episode, follow the [publish-episode skill](.agents/skills/publish-episode/SKILL.md) for YouTube, read-back verification and the Instagram Reel.

@@ -1,10 +1,10 @@
 # Swift Evolution editorial direction
 
-## Open with a question the viewer can answer
+## Open with the problem the proposal addressed
 
-Show the code promised by the title in the first shot. Ask one question that the viewer can answer by inspecting it. For SE-0001, show the old call and ask which two characters Swift 2.2 lets the caller remove. Give the viewer a beat to look before revealing the change.
+Updated 2026-11-30. This series is a history, not a coding lesson. Do not frame the opening as a quiz that the episode later answers. Show the code promised by the title in the first shot. Choose a documented example from the time that shows what the proposal treated as a problem. Prefer code quoted in the proposal or a review post. Label its era and source. Point at the part of the code that carried the problem, then say that the episode will look at what was wrong with it. For SE-0007, the opening shows the 2015 gist that the proposal quotes. That code counts an index `i` by hand to read array values. The earlier puzzle style (SE-0001 to SE-0006, for example "which two characters does Swift 2.2 let the caller remove") is superseded for new episodes; those episodes stay as published. [Creator feedback](../.wiki/sources/2026-11-30-history-not-quiz.md)
 
-YouTube describes the opening as a place to meet the expectation set by the title and thumbnail. It recommends examining audience retention and moving later highlights earlier when appropriate. The code question is our application of that guidance. Its effect on this series has yet to be measured. [YouTube audience retention guide](https://support.google.com/youtube/answer/9314415?hl=en)
+YouTube describes the opening as a place to meet the expectation set by the title and thumbnail. It recommends examining audience retention and moving later highlights earlier when appropriate. Opening on the historical problem is our application of that guidance. Its effect on this series has yet to be measured. [YouTube audience retention guide](https://support.google.com/youtube/answer/9314415?hl=en)
 
 ## Let motion explain the change
 
@@ -68,7 +68,7 @@ Use a concrete subject and a verb that names the change in episode titles. Reser
 
 ## Series opening and closing
 
-Open both formats on the episode’s code. Say “오늘도 코드 한 줄을 함께 살펴보겠습니다.” Pose one episode-specific puzzle using a declarative sentence and leave time to inspect the code. Close on the same example with the answer and its historical significance. End both the full episode and the Short with a spoken sentence that names the problem the proposal aimed to solve. Tie it to the opening example and check it against the proposal’s motivation. For a rejected or withdrawn proposal, describe the intended goal without implying it shipped. Leave the example on screen during the final breath. The creator chose the opening wording. When the presenter introduces a next step, use the intentional ending “-겠습니다”. Describe a visible operation in the present tense and an earlier decision in the past tense. Give the viewer a concrete clue and a pause. [Creator feedback and episode examples](../.wiki/sources/2026-11-27-narrator-intent.md)
+Open both formats on the episode’s code. Say “오늘도 코드 한 줄을 함께 살펴보겠습니다.” Point at the part of the example that carried the problem and leave time to inspect the code. Do not pose a puzzle or announce an answer. Close on the same example with what happened to it and its historical significance. End both the full episode and the Short with a spoken sentence that names the problem the proposal aimed to solve. Tie it to the opening example and check it against the proposal’s motivation. For a rejected or withdrawn proposal, describe the intended goal without implying it shipped. Leave the example on screen during the final breath. The creator chose the opening wording. When the presenter introduces a next step, use the intentional ending “-겠습니다”. Describe a visible operation in the present tense and an earlier decision in the past tense. Give the viewer a concrete place to look and a pause. [Creator feedback and episode examples](../.wiki/sources/2026-11-27-narrator-intent.md)
 
 ## Tell the history behind each decision
 

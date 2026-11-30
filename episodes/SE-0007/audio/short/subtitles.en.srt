@@ -1,31 +1,27 @@
 1
-00:00:00,608 --> 00:00:02,992
+00:00:00,500 --> 00:00:02,950
 Let’s look at another line of Swift together.
 
 2
-00:00:03,508 --> 00:00:06,783
-This loop prints 0, 1 and 2.
+00:00:03,467 --> 00:00:05,808
+This is code published on GitHub in 2015.
 
 3
-00:00:07,300 --> 00:00:09,400
-From Swift 3 on, this first line is an error.
+00:00:06,325 --> 00:00:09,225
+To get the values, it counts an index i up from 0, one at a time.
 
 4
-00:00:09,917 --> 00:00:11,992
-Think about how to fix the first line.
+00:00:10,367 --> 00:00:14,083
+The proposal pointed out that for-in does the same job more briefly, with no index.
 
 5
-00:00:13,142 --> 00:00:15,717
-The answer is for i in 0..<3.
+00:00:14,600 --> 00:00:18,717
+The core team found loops like this rare and most of them easier to read as for-in.
 
 6
-00:00:16,233 --> 00:00:21,200
-The core team found C-style loops rare and most of them easier to read as for-in.
+00:00:19,864 --> 00:00:22,889
+Loops like this no longer compile from Swift 3.
 
 7
-00:00:22,345 --> 00:00:24,911
-The output is still 0, 1, 2.
-
-8
-00:00:25,428 --> 00:00:31,361
+00:00:23,405 --> 00:00:28,647
 The proposal aimed to simplify the language by removing the rarely used, un-Swift-like C-style loop.
