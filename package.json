@@ -5,8 +5,8 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "evo": "tsx src/cli.ts",
-    "se": "tsx src/cli.ts",
+    "evo": "node scripts/run-evo.mjs",
+    "se": "node scripts/run-evo.mjs",
     "scene-clip": "python3 scripts/scene-clip.py",
     "typecheck": "tsc --noEmit",
     "test": "tsx --test tests/*.test.ts",

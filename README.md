@@ -82,7 +82,7 @@ pnpm evo init SE-0001
 - **방법 A (AI 에이전트 / 직접 작성)**: `episodes/SE-0001/prompt.md`를 참고해 `episodes/SE-0001/script.json`을 완성합니다.
 두 방법 모두 대본을 쓰기 전에 에피소드 폴더에 `research.md`를 작성합니다. 최초 제안, 실제 토론, 수정 전후, 결정과 출시 기록을 대조하고 각 주장에 원문 링크를 붙입니다. 별도 결정문을 찾지 못했다면 확인한 기록의 범위를 명시합니다. API 대본 생성 명령은 이 노트를 대본 입력에 포함합니다. [SE-0002 조사 예시](episodes/SE-0002/research.md)
 
-- **방법 B (LLM API 자동 생성)**: `.env`에 `OPENAI_API_KEY` / `ANTHROPIC_API_KEY` / `GEMINI_API_KEY` 중 하나를 넣고 실행합니다.
+- **방법 B (LLM API 자동 생성)**: `.env`에 `OPENAI_API_KEY` / `ANTHROPIC_API_KEY` / `GEMINI_API_KEY` 중 하나를 넣고 실행합니다. `GEMINI_API_KEY`는 macOS 키체인에 `kc-secret`으로 저장해 두면 `.env`에 평문으로 적지 않아도 `pnpm evo` / `pnpm se`가 자동으로 주입합니다(환경 변수나 `.env`에 이미 값이 있으면 그대로 사용하며, `kc-secret`이 없는 환경에서는 일반 실행으로 폴백합니다).
   ```bash
   pnpm evo script SE-0001
   ```
