@@ -34,8 +34,7 @@ export async function checkEndings(script: EpisodeScript, format: VideoFormat, m
   return true;
 }
 
-export async function checkRenderedFile(video: string, manifest: AudioManifest, record: boolean) {
-  const receipt = video + ".endings.json";
+export async function checkRenderedFile(video: string, receipt: string, manifest: AudioManifest, record: boolean) {
   const hash = createHash("sha256").update(JSON.stringify(manifest.scenes.map(s => s.endingDigest ?? null)));
   for await (const chunk of createReadStream(video)) hash.update(chunk);
   const digest = hash.digest("hex");

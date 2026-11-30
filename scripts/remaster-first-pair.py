@@ -76,7 +76,7 @@ def build(ep,short,tmp):
     tag=f'SE-000{ep}';root=Path('episodes')/tag;fmt='short' if short else 'long'
     scenes=json.loads((root/'audio'/fmt/'manifest.json').read_text())['scenes']
     ratio='9x16' if short else '16x9'
-    base=root/'out'/f'{tag}-{ratio}.mp4'
+    base=Path('/Volumes/medias/Videos/SwiftEvolution')/tag/f'{tag}-{ratio}.mp4'  # videos live on the media volume
     name=base.with_stem(base.stem+('-motion-v2' if ep==1 else '-motion'))
     original = base.parent/'first-edition'/base.name
     inputs=['-i',str(original if original.exists() else base)];filters=[];last='0:v'

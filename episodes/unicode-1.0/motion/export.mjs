@@ -24,7 +24,7 @@ try{
  const requested=process.argv.slice(3);
  for(const m of requested.length?requested:['mapping','grid','forms','grain']){
    const frames=await test('window.motion.frames('+JSON.stringify(m)+')');
-   const ff=spawn('ffmpeg',['-v','error','-y','-f','image2pipe','-framerate','24','-vcodec','png','-i','pipe:0','-i',join(tmp,m+'.m4a'),'-map','0:v','-map','1:a','-c:v','libx264','-preset','fast','-tune','grain','-crf','13','-pix_fmt','yuv420p','-c:a','copy','-movflags','+faststart',join(dir,m+'.mp4')],{stdio:['pipe','ignore','inherit']});
+   const ff=spawn('ffmpeg',['-v','error','-y','-f','image2pipe','-framerate','24','-vcodec','png','-i','pipe:0','-i',join(tmp,m+'.m4a'),'-map','0:v','-map','1:a','-c:v','libx264','-preset','fast','-tune','grain','-crf','13','-pix_fmt','yuv420p','-c:a','copy','-movflags','+faststart',join('/Volumes/medias/Videos/SwiftEvolution/unicode-1.0/motion',m+'.mp4')],{stdio:['pipe','ignore','inherit']});
    const finished=once(ff,'exit');
    for(let n=0;n<frames;n++){
      const data=await test('window.motion.sample('+JSON.stringify(m)+','+n+'/24)');

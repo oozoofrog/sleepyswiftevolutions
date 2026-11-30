@@ -139,3 +139,4 @@ last_updated: "2026-11-28"
 - [[2026-11-30-historical-swift-compilers|옛 Swift 컴파일러 실행 환경]]
 - [[2026-11-30-history-not-quiz|퀴즈가 아니라 역사: 당시 코드로 문제 보여 주기]]
 - [[2026-11-30-se-0007-publication|SE-0007 유튜브·릴스 공개와 게시 스킬]]
+- [[2026-11-30-video-files-on-media-volume|영상 파일은 미디어 디스크에]]

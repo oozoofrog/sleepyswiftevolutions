@@ -42,9 +42,7 @@ swift-evolutions/
 │       │   ├── long/          # 16:9 음성 MP3, manifest.json, subtitles.srt
 │       │   ├── short/         # 9:16 음성 MP3, manifest.json, subtitles.srt
 │       │   └── custom/        # 직접 녹음 파일 넣는 폴더 (선택)
-│       └── out/
-│           ├── SE-0001-16x9.mp4
-│           ├── SE-0001-9x16.mp4
+│       └── out/                # 썸네일·말끝 검증 기록 (영상 파일은 미디어 디스크)
 │           ├── SE-0001-thumb.png
 │           └── SE-0001-short-thumb.png
 ├── secrets/                   # OAuth 시크릿 & 토큰 (.gitignore 제외)
@@ -56,6 +54,10 @@ swift-evolutions/
 ```
 
 ---
+
+## 영상 파일 위치
+
+렌더링한 영상(본편, 쇼츠, 한국어 자막본, 검토용 클립)은 저장소가 아니라 미디어 디스크 `/Volumes/medias/Videos/SwiftEvolution/<에피소드>/`에 저장합니다. 미디어 디스크가 연결되어 있지 않으면 렌더링이 멈춥니다. 다른 위치를 쓰려면 `MEDIA_VIDEOS_DIR`을 지정하세요. 썸네일과 말끝 검증 기록(`*.endings.json`)은 `episodes/<에피소드>/out/`에 남습니다.
 
 ## 빠른 시작 (1편 제작 워크플로)
 

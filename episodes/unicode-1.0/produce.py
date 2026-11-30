@@ -4,7 +4,7 @@ import json, math, re, subprocess as sp, sys
 import numpy as np
 from PIL import Image
 from draw import ROOT, TEXT, Item, render_frame, XEROX_TITLE, APPLE_TITLE
-from render import RATE,FPS,OUT,srt_time,write_audio,run
+from render import RATE,FPS,OUT,MEDIA,srt_time,write_audio,run
 from film import film_layout
 from film_opening import opening, motion_chapters, threshold_layout
 from sanjo import write_score
@@ -170,17 +170,17 @@ def deliver(p,work):
     (folder/'timing.json').write_text(json.dumps(rows))
     if not p:
         run(['ffmpeg','-v','error','-y','-i',str(folder/'sanjo.wav'),'-c:a','aac','-b:a','192k',str(OUT/'unicode-tungso-sanjo.m4a')])
-    master.replace(OUT/master.name)
-    ko.replace(OUT/ko.name)
-    print(OUT/master.name,flush=True)
+    master.replace(MEDIA/master.name)
+    ko.replace(MEDIA/ko.name)
+    print(MEDIA/master.name,flush=True)
 
 if __name__=='__main__':
     run([str(ROOT.parents[1]/'node_modules/.bin/tsx'),str(ROOT.parents[1]/'scripts/lint-korean.ts')])
     run([str(ROOT.parents[1]/'node_modules/.bin/tsx'),str(ROOT/'voice.ts'),'--check'])
-    work=Path(sys.argv[1]);work.mkdir(exist_ok=True);OUT.mkdir(exist_ok=True)
+    work=Path(sys.argv[1]);work.mkdir(exist_ok=True);OUT.mkdir(exist_ok=True);MEDIA.mkdir(parents=True,exist_ok=True)
     for kind in ('mapping','forms'):
         target=work/kind;target.mkdir(exist_ok=True)
-        run(['ffmpeg','-v','error','-y','-i',str(ROOT/'motion'/f'{kind}.mp4'),'-vf','crop=1120:432:80:153','-q:v','2','-start_number','0',str(target/'%04d.jpg')])
+        run(['ffmpeg','-v','error','-y','-i',str(MEDIA/'motion'/f'{kind}.mp4'),'-vf','crop=1120:432:80:153','-q:v','2','-start_number','0',str(target/'%04d.jpg')])
     from concurrent.futures import ThreadPoolExecutor
     with ThreadPoolExecutor(2) as pool:
         list(pool.map(lambda p:deliver(p,work),[False,True]))

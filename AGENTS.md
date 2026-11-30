@@ -11,3 +11,5 @@ Keep the [project work journal](_context/wiki/홈.md) under Git version control.
 For Korean voice production, apply the sentence-ending checks in the [series skill](.agents/skills/oozoofrog-mode/SKILL.md) during synthesis, rendering and manual publication.
 
 When the creator asks to publish an episode, follow the [publish-episode skill](.agents/skills/publish-episode/SKILL.md) for YouTube, read-back verification and the Instagram Reel.
+
+Video files (renders, Korean burned-in copies, previews, study clips) MUST live on the media volume under `/Volumes/medias/Videos/SwiftEvolution/<episode>/`, never in this repository or on the internal disk. `src/lib/paths.ts` resolves them (`MEDIA_VIDEOS_DIR` overrides the root). If the media volume is not mounted, stop and report; do not fall back. Thumbnails and `*.endings.json` receipts stay in `episodes/<episode>/out/`.

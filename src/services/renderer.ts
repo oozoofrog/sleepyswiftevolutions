@@ -11,7 +11,7 @@ import {
   selectComposition,
 } from "@remotion/renderer";
 import { getConfig } from "../config/env";
-import { getEpisodePaths, REMOTION_ENTRY, type VideoFormat } from "../lib/paths";
+import { ensureMediaDir, getEpisodePaths, REMOTION_ENTRY, type VideoFormat } from "../lib/paths";
 import { linkBackgroundMusic, listMusicLibrary } from "../lib/music";
 import { maxStage, updateEpisodeState, writeJsonAtomic } from "../lib/state";
 import { buildSceneTimeline } from "../lib/timeline";
@@ -167,6 +167,7 @@ export async function renderEpisode(
 
   await fs.mkdir(paths.audioDir, { recursive: true });
   await fs.mkdir(paths.outDir, { recursive: true });
+  if (!options.thumbsOnly) await ensureMediaDir(paths.mediaDir);
 
   const manifests = new Map<VideoFormat, AudioManifest | undefined>();
   for (const format of formats) {
@@ -229,7 +230,7 @@ export async function renderEpisode(
             }
           },
         });
-        if (manifest?.scenes.some(s => s.endingDigest)) await checkRenderedFile(outputLocation, manifest, true);
+        if (manifest?.scenes.some(s => s.endingDigest)) await checkRenderedFile(outputLocation, paths.endingsReceiptPath(format), manifest, true);
         renderedVideoPath = outputLocation;
       }
 

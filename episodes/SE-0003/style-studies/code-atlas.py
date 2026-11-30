@@ -10,7 +10,7 @@ from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
 
 EP = Path("episodes/SE-0003")
-OUT = EP / "out/style-studies"
+OUT = Path("/Volumes/medias/Videos/SwiftEvolution/SE-0003/style-studies")  # videos live on the media volume
 SCENE = json.loads((EP / "audio/long/manifest.json").read_text())["scenes"][1]
 CODE = json.loads((EP / "script.json").read_text())["scenes"][1]["code"]["code"].splitlines() + ["print(x)"]
 FPS, FRAMES = 24, 312
@@ -259,7 +259,7 @@ if __name__=='__main__':
  OUT.mkdir(exist_ok=True,parents=True)
  with tempfile.TemporaryDirectory(dir='/Volumes/eyedisk/tmp') as scratch:
   work=Path(scratch);audio=work/'scene.m4a'
-  subprocess.run(['ffmpeg','-v','error','-ss',str(SCENE['startSec']),'-i',str(EP/'out/SE-0003-16x9.mp4'),'-t','13','-vn','-c:a','aac','-b:a','160k',str(audio)],check=True)
+  subprocess.run(['ffmpeg','-v','error','-ss',str(SCENE['startSec']),'-i','/Volumes/medias/Videos/SwiftEvolution/SE-0003/SE-0003-16x9.mp4','-t','13','-vn','-c:a','aac','-b:a','160k',str(audio)],check=True)
   from concurrent.futures import ThreadPoolExecutor
   with ThreadPoolExecutor(max_workers=3) as pool:
    def one(i):

@@ -2,6 +2,7 @@
 import argparse
 import json
 import math
+import os
 from pathlib import Path
 import re
 import subprocess
@@ -25,7 +26,7 @@ def main():
     if not row:
         parser.error("해당 형식에서 장면을 찾을 수 없습니다.")
     aspect = "16x9" if args.format == "long" else "9x16"
-    video = root / "out" / f"{episode}-{aspect}.mp4"
+    video = Path(os.environ.get("MEDIA_VIDEOS_DIR", "/Volumes/medias/Videos/SwiftEvolution")) / episode / f"{episode}-{aspect}.mp4"
     duration = float(subprocess.check_output([
         "ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", video
     ], text=True))

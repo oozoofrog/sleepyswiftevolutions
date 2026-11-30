@@ -8,6 +8,7 @@ from draw import ROOT, TEXT, LONG, layout, render_frame, font, px
 FPS=24
 RATE=48000
 OUT=ROOT/'out'
+MEDIA=Path('/Volumes/medias/Videos/SwiftEvolution/unicode-1.0')  # video files live on the media volume
 MUSIC=ROOT.parent.parent/'assets/music/quiet-pulse.m4a'
 SHORT=['open','tables','korea','unified','return','pair','lower','taiwan','keep','end']
 def run(args):sp.run(args,check=True)
@@ -68,7 +69,7 @@ def edition(short,work):
             prev=current
     finally:enc.stdin.close()
     if enc.wait():raise RuntimeError('Video encoder failed')
-    master=OUT/f'unicode-1.0-{label}-v1.mp4'
+    master=MEDIA/f'unicode-1.0-{label}-v1.mp4'
     args=['ffmpeg','-v','error','-y','-i',str(silent),'-i',str(mixed)]
     for lang in ('ko','en','ja','zh-Hans'):args+=['-i',str(subdir/f'{lang}.srt')]
     args+=['-map','0:v','-map','1:a']
@@ -79,11 +80,11 @@ def edition(short,work):
     ff='/opt/homebrew/opt/ffmpeg-full/bin/ffmpeg'
     margin=315 if short else 73
     style=f'FontName=Apple SD Gothic Neo,FontSize={12 if short else 16},Bold=1,PrimaryColour=&H00F6F2E9,BackColour=&H321C211E,OutlineColour=&H321C211E,BorderStyle=3,Outline=3,Shadow=0,MarginV={round(margin*288/h)},MarginL=16,MarginR=16'
-    ko=OUT/f'unicode-1.0-{label}-ko-v1.mp4'
+    ko=MEDIA/f'unicode-1.0-{label}-ko-v1.mp4'
     run([ff,'-v','error','-y','-i',str(master),'-map','0:v','-map','0:a','-vf',f"subtitles='{subdir}/ko.srt':original_size={w}x{h}:force_style='{style}'",'-c:v','h264_videotoolbox','-b:v','7M','-c:a','copy','-movflags','+faststart',str(ko)])
     print(label,now/FPS,'seconds',len(cues),'cues',flush=True)
 if __name__=='__main__':
-    OUT.mkdir(exist_ok=True)
+    OUT.mkdir(exist_ok=True);MEDIA.mkdir(parents=True,exist_ok=True)
     with TemporaryDirectory(dir='/Volumes/eyedisk/tmp',prefix='unicode-export-') as t:
         with ThreadPoolExecutor(2) as pool:
             list(pool.map(lambda portrait:edition(portrait,Path(t)),[False,True]))

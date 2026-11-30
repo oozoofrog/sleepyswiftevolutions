@@ -129,7 +129,7 @@ export async function buildUploadPayload(
   ]);
 
   if (videoInfo.exists && await checkEndings(script, format, manifest)) {
-    await checkRenderedFile(videoPath, manifest!, false);
+    await checkRenderedFile(videoPath, paths.endingsReceiptPath(format), manifest!, false);
   }
   const meta = script.youtube[format];
   let title = meta.title.trim();

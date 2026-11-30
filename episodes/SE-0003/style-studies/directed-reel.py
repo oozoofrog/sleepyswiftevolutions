@@ -12,7 +12,7 @@ import atlas_middle
 import atlas_last
 
 EP = Path(__file__).resolve().parents[1]
-OUT = EP / "out/style-studies/SE-0003-metaphors-40.mp4"
+OUT = Path("/Volumes/medias/Videos/SwiftEvolution/SE-0003/style-studies/SE-0003-metaphors-40.mp4")  # videos live on the media volume
 M = json.loads((EP/"audio/long/manifest.json").read_text())["scenes"][1]
 S = json.loads((EP/"script.json").read_text())["scenes"][1]
 SOURCE = S["code"]["code"].splitlines()+["print(x)"]

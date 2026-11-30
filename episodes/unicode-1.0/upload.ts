@@ -228,7 +228,7 @@ async function publishFormat(
 ): Promise<FormatReceipt> {
   const isShort = format === "short";
   const title = isShort ? SHORT_TITLE : LONG_TITLE;
-  const videoPath = path.join(OUT, isShort ? "unicode-chronology-short.mp4" : "unicode-chronology-long.mp4");
+  const videoPath = path.join("/Volumes/medias/Videos/SwiftEvolution/unicode-1.0", isShort ? "unicode-chronology-short.mp4" : "unicode-chronology-long.mp4");
   const thumbPath = path.join(OUT, isShort ? "unicode-chronology-short-thumb.jpg" : "unicode-chronology-thumb.jpg");
   const subDir = path.join(OUT, "subtitles", format);
   const longUrl = receipt.long?.url ?? `https://youtu.be/${receipt.long?.videoId}`;

@@ -5,7 +5,7 @@ description: Create or revise a motion shot in which scanned ink resolves into o
 
 # Scan-to-glyph zoom
 
-Use the [approved 13-second Unicode shot](../../../episodes/unicode-1.0/motion/grain.mp4) as the visual reference. At reading distance the viewer sees the actual printed stroke. As the camera approaches its edge, marks that looked like ink grain become legible as small, overlapping letters.
+Use the [approved 13-second Unicode shot](file:///Volumes/medias/Videos/SwiftEvolution/unicode-1.0/motion/grain.mp4) as the visual reference. At reading distance the viewer sees the actual printed stroke. As the camera approaches its edge, marks that looked like ink grain become legible as small, overlapping letters.
 
 ## Build the shot
 

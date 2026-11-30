@@ -19,4 +19,4 @@ date: "2026-11-27"
 
 동일한 인쇄면과 한국어 음성을 사용한 10초 분량의 가로형 세 편을 만들었다. 1280×720, 24fps, 각 240프레임이며 음성이 포함되어 있다. 프레임을 비교하면서 ‘여백’ 시안의 확대 글자 주변에 보이던 사각 여백을 정리했다. ‘농담’에서는 주석을 표 아래로 옮겼고, ‘이동과 멈춤’에서는 확대 끝에도 원래 행의 글자와 번호가 함께 남도록 범위를 넓혔다. 열람기의 지면 전환, 해당 대목 확대, 전체 지면 복귀와 시안 복귀를 확인했다.
 
-편집 제안은 ‘이동과 멈춤’으로 실제 지면의 위치를 알려준 뒤 ‘농담’의 정지 화면으로 읽을 시간을 주는 것이다. 글자 자체의 형태가 주제인 도입에는 ‘여백’을 쓸 수 있다. 이번 사용자 요청에 따라 세 방식을 비교하는 단계에 두었다. [여백](../../episodes/unicode-1.0/studies/a.mp4) · [농담](../../episodes/unicode-1.0/studies/b.mp4) · [이동과 멈춤](../../episodes/unicode-1.0/studies/c.mp4)
+편집 제안은 ‘이동과 멈춤’으로 실제 지면의 위치를 알려준 뒤 ‘농담’의 정지 화면으로 읽을 시간을 주는 것이다. 글자 자체의 형태가 주제인 도입에는 ‘여백’을 쓸 수 있다. 이번 사용자 요청에 따라 세 방식을 비교하는 단계에 두었다. [여백](file:///Volumes/medias/Videos/SwiftEvolution/unicode-1.0/studies/a.mp4) · [농담](file:///Volumes/medias/Videos/SwiftEvolution/unicode-1.0/studies/b.mp4) · [이동과 멈춤](file:///Volumes/medias/Videos/SwiftEvolution/unicode-1.0/studies/c.mp4)

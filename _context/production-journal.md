@@ -2,9 +2,9 @@
 
 ## 2026-11-26 · Narration
 
-The creator heard too little resemblance in the first clone and found the brighter performance exaggerated. A direct microphone take established the reference delivery. Keep Korean explanations conversational and specify English readings separately from display text. Voice resemblance still requires the creator's judgment. [Direct recording sample](../episodes/SE-0001/out/SE-0001-voice-sample-direct.mp4)
+The creator heard too little resemblance in the first clone and found the brighter performance exaggerated. A direct microphone take established the reference delivery. Keep Korean explanations conversational and specify English readings separately from display text. Voice resemblance still requires the creator's judgment. [Direct recording sample](file:///Volumes/medias/Videos/SwiftEvolution/SE-0001/SE-0001-voice-sample-direct.mp4)
 
-The creator could barely hear a later synthesized sample. The rendered track measured −42.8 LUFS. Normalization brought the replacement to −15.3 LUFS. The Qwen encoder now applies loudness normalization to future scenes. [Corrected sample](../episodes/SE-0001/out/SE-0001-model-read-audible.mp4)
+The creator could barely hear a later synthesized sample. The rendered track measured −42.8 LUFS. Normalization brought the replacement to −15.3 LUFS. The Qwen encoder now applies loudness normalization to future scenes. [Corrected sample](file:///Volumes/medias/Videos/SwiftEvolution/SE-0001/SE-0001-model-read-audible.mp4)
 
 ## 2026-11-26 · Opening and visual language
 
@@ -16,13 +16,13 @@ The creator requested a brief introduction to each proposal's origin, implementa
 
 For SE-0001, the first proposal document commit is dated 2015-11-04 UTC. The project recorded implementation on 2015-12-23 UTC. Swift 2.2 shipped with the feature on 2016-03-21. The first timestamp describes repository history. Public availability of that repository on that day is unverified. [Proposal commit](https://github.com/swiftlang/swift-evolution/commit/463051803866a2ab8e199f39b6c8c4d2ec5a0b4b) · [Implementation status commit](https://github.com/swiftlang/swift-evolution/commit/960107656dff24fbbf047c801a42f83c5eca1504) · [Swift 2.2 announcement](https://www.swift.org/blog/swift-2.2-released/)
 
-Both full-length outputs rendered with the revised dates and palette. The 14.18-second portrait preview includes the code question and chronology. The long and short history frames were inspected. Type checking and six pipeline tests passed. [Opening preview](../episodes/SE-0001/out/SE-0001-opening.mp4)
+Both full-length outputs rendered with the revised dates and palette. The 14.18-second portrait preview includes the code question and chronology. The long and short history frames were inspected. Type checking and six pipeline tests passed. [Opening preview](file:///Volumes/medias/Videos/SwiftEvolution/SE-0001/SE-0001-opening.mp4)
 
 ## 2026-11-26 · Breathing room, noise and delivery
 
 The creator reported rushed scene transitions, possible background noise and low energy in the synthetic delivery. Recut the existing SE-0001 speech at sentence boundaries and left the words and speaking rate intact. The first transition in the rendered Short measured 1.106 seconds below −42 dBFS, up from 0.456 seconds. The opening question has a 0.689-second measured pause. Future Qwen generation inserts sentence pauses and carries them into the captions. Added scene-level coaching notes for the writer and reference speaker. Perceived energy and resemblance await creator review.
 
-The raw microphone recording measured −59.1 dBFS RMS over seconds 7–12 with no speech and −42.1 dBFS RMS over the selected speaking interval. A background signal exists. These measurements cannot identify its physical source or distinguish reference noise from synthesis artifacts in the voiced output. [Revised opening](../episodes/SE-0001/out/SE-0001-opening.mp4)
+The raw microphone recording measured −59.1 dBFS RMS over seconds 7–12 with no speech and −42.1 dBFS RMS over the selected speaking interval. A background signal exists. These measurements cannot identify its physical source or distinguish reference noise from synthesis artifacts in the voiced output. [Revised opening](file:///Volumes/medias/Videos/SwiftEvolution/SE-0001/SE-0001-opening.mp4)
 
 ## 2026-11-26 · Colleague-to-colleague delivery
 
@@ -162,7 +162,7 @@ The creator rejected the credibility of the scripts and asked to research Korean
 
 ## 2026-11-26 · Go review pilot for SE-0003
 
-The 37-second pilot stages an illustrative Go review. The game record keeps the original move visible while the players try a connecting move on another board. The closing Swift 2 example distinguishes the parameter inside the function from the caller's variable. The pilot uses nine new narration lines. The creator has not yet reviewed this cut. [Reading script](../episodes/SE-0003/studies/baduk/lines.json) · [Pilot](../episodes/SE-0003/out/style-studies/SE-0003-baduk-review.mp4).
+The 37-second pilot stages an illustrative Go review. The game record keeps the original move visible while the players try a connecting move on another board. The closing Swift 2 example distinguishes the parameter inside the function from the caller's variable. The pilot uses nine new narration lines. The creator has not yet reviewed this cut. [Reading script](../episodes/SE-0003/studies/baduk/lines.json) · [Pilot](file:///Volumes/medias/Videos/SwiftEvolution/SE-0003/style-studies/SE-0003-baduk-review.mp4).
 
 ## 2026-11-26 · Listener expectations in the Go pilot
 
@@ -170,15 +170,15 @@ The creator felt the pilot came closer but still sounded constructed. Our readin
 
 ## 2026-11-26 · Direct code with four graphic treatments
 
-The creator reserved metaphor for concepts that need help. This revises the earlier story-first preference for the SE-0003 study. The new comparison holds source, voice and duration fixed. No visual style has been selected. [Comparison reel](../episodes/SE-0003/out/style-studies/SE-0003-code-only.mp4).
+The creator reserved metaphor for concepts that need help. This revises the earlier story-first preference for the SE-0003 study. The new comparison holds source, voice and duration fixed. No visual style has been selected. [Comparison reel](file:///Volumes/medias/Videos/SwiftEvolution/SE-0003/style-studies/SE-0003-code-only.mp4).
 
 ## 2026-11-26 · Creator feedback on the comparison reel
 
-The creator endorsed the current direct-code approach as the working baseline and welcomed further refinement. The feedback applies to the approach across the four treatments. The choice of layout remains open. [Reviewed reel](../episodes/SE-0003/out/style-studies/SE-0003-code-only.mp4).
+The creator endorsed the current direct-code approach as the working baseline and welcomed further refinement. The feedback applies to the approach across the four treatments. The choice of layout remains open. [Reviewed reel](file:///Volumes/medias/Videos/SwiftEvolution/SE-0003/style-studies/SE-0003-code-only.mp4).
 
 ## 2026-11-26 · Four motion treatments of local mutation
 
-The creator found the animation monotonous. The new reel tests rolling numerals, a traveling duplicate, staggered type and a two-track execution trace with the same sound and code. Frame inspection shows the second treatment keeps the caller visible while the duplicate moves. This is an editorial recommendation. Viewer comprehension and creator preference remain untested. [Motion reel](../episodes/SE-0003/out/style-studies/SE-0003-code-motion.mp4).
+The creator found the animation monotonous. The new reel tests rolling numerals, a traveling duplicate, staggered type and a two-track execution trace with the same sound and code. Frame inspection shows the second treatment keeps the caller visible while the duplicate moves. This is an editorial recommendation. Viewer comprehension and creator preference remain untested. [Motion reel](file:///Volumes/medias/Videos/SwiftEvolution/SE-0003/style-studies/SE-0003-code-motion.mp4).
 
 ## 2026-11-26 · SE-0001 withdrawn for a script rewrite
 
@@ -270,23 +270,23 @@ The creator reported that the captions did not match the dialogue throughout the
 
 ## 2026-11-27 · Keep landscape chapter titles visible
 
-The creator reported clipped titles on the lower progress bar. The landscape layout truncated chapter names to one line even when the chapter occupied a short interval. Labels now wrap within duration-proportional segments, and the bars share a baseline. In SE-0005 the shortest segment shows “Swift 2의 그리기 코드” on two lines. [Korean-captioned edition](../episodes/SE-0005/out/SE-0005-16x9-ko.mp4)
+The creator reported clipped titles on the lower progress bar. The landscape layout truncated chapter names to one line even when the chapter occupied a short interval. Labels now wrap within duration-proportional segments, and the bars share a baseline. In SE-0005 the shortest segment shows “Swift 2의 그리기 코드” on two lines. [Korean-captioned edition](file:///Volumes/medias/Videos/SwiftEvolution/SE-0005/SE-0005-16x9-ko.mp4)
 
 ## 2026-11-27 · Narrow the SE-0005 code background to the spoken phrase
 
-The creator selected the third background study for the landscape comparison of the December draft and Swift 3. At “작업 그룹은 전치사를”, the draft row narrows to `To`. The Swift 3 row then narrows to `to: end` so the label and destination read together. The episode script binds both highlights to that narration cue. [Final comparison clip](../episodes/SE-0005/out/SE-0005-preposition-focus-ko.mp4) · [Episode reading sheet](../episodes/SE-0005/reading-ko.md)
+The creator selected the third background study for the landscape comparison of the December draft and Swift 3. At “작업 그룹은 전치사를”, the draft row narrows to `To`. The Swift 3 row then narrows to `to: end` so the label and destination read together. The episode script binds both highlights to that narration cue. [Final comparison clip](file:///Volumes/medias/Videos/SwiftEvolution/SE-0005/SE-0005-preposition-focus-ko.mp4) · [Episode reading sheet](../episodes/SE-0005/reading-ko.md)
 
 ## 2026-11-27 · Show the full line before narrowing the background
 
-The creator asked to improve the full-line highlight alongside the selected word treatment. The SE-0005 landscape and portrait editions now reveal a bordered amber band from the line number to the far edge of the row. When narration selects another line, the previous band fades. A line shared by consecutive cues stays lit. In the landscape preposition comparison, the same band narrows to the spoken code and then opens back to the row. [First and second line in the drawing example](../episodes/SE-0005/out/SE-0005-line-highlight-ko.mp4) · [Preposition comparison](../episodes/SE-0005/out/SE-0005-preposition-focus-ko.mp4)
+The creator asked to improve the full-line highlight alongside the selected word treatment. The SE-0005 landscape and portrait editions now reveal a bordered amber band from the line number to the far edge of the row. When narration selects another line, the previous band fades. A line shared by consecutive cues stays lit. In the landscape preposition comparison, the same band narrows to the spoken code and then opens back to the row. [First and second line in the drawing example](file:///Volumes/medias/Videos/SwiftEvolution/SE-0005/SE-0005-line-highlight-ko.mp4) · [Preposition comparison](file:///Volumes/medias/Videos/SwiftEvolution/SE-0005/SE-0005-preposition-focus-ko.mp4)
 
 ## 2026-11-27 · Bind code emphasis to the spoken reference
 
-The creator requested motion when code changes and asked to delay highlights until the speaker identifies the code. This revises the earlier cue-level row treatment. The SE-0005 script now records references against the existing word alignment for each edition. Introductory remarks and historical context can show a neutral code panel. At the switch to Swift, a wipe reveals the code before the speaker identifies its first and second lines separately. [Rendered transition](../episodes/SE-0005/out/SE-0005-code-transition-ko.mp4)
+The creator requested motion when code changes and asked to delay highlights until the speaker identifies the code. This revises the earlier cue-level row treatment. The SE-0005 script now records references against the existing word alignment for each edition. Introductory remarks and historical context can show a neutral code panel. At the switch to Swift, a wipe reveals the code before the speaker identifies its first and second lines separately. [Rendered transition](file:///Volumes/medias/Videos/SwiftEvolution/SE-0005/SE-0005-code-transition-ko.mp4)
 
 ## 2026-11-27 · Add a quiet house score to SE-0005
 
-The creator noted that the episode had no music and asked for calm EDM with a memorable kick. The script had no background music asset. Both editions now use an original 100 BPM score with a four-on-the-floor kick, offbeat bass and a repeating synth motif. The music drops under the measured narration cues and recovers over the pauses. The final AAC mixes measured −17.3 LUFS for the landscape edition and −17.5 LUFS for the Short. The remux preserved the video packets and subtitle cues of both editions. [Mixed excerpt](../episodes/SE-0005/out/SE-0005-music-preview-ko.mp4) · [Score](../assets/music/quiet-pulse.m4a)
+The creator noted that the episode had no music and asked for calm EDM with a memorable kick. The script had no background music asset. Both editions now use an original 100 BPM score with a four-on-the-floor kick, offbeat bass and a repeating synth motif. The music drops under the measured narration cues and recovers over the pauses. The final AAC mixes measured −17.3 LUFS for the landscape edition and −17.5 LUFS for the Short. The remux preserved the video packets and subtitle cues of both editions. [Mixed excerpt](file:///Volumes/medias/Videos/SwiftEvolution/SE-0005/SE-0005-music-preview-ko.mp4) · [Score](../assets/music/quiet-pulse.m4a)
 
 ## 2026-11-27 · Track letters during code edits and slow the highlight
 
@@ -294,11 +294,11 @@ The creator preferred a character-level edit to the earlier wipe and found the h
 
 ## 2026-11-27 · Introduce the drawing in stages
 
-The creator requested transitions throughout and asked how the first drawing should appear. For SE-0005, the editor chose a fade through the existing background at each chapter boundary. The grid paper fades in with a small upward movement. The spoken reference to the point reveals its marker and coordinates. The reference to placing the pencil brings its tip to that point. The paper remains blank until the later instruction to connect the corners. The landscape and portrait editions use separate offsets measured against their narration. [First drawing in the landscape edition](../episodes/SE-0005/out/SE-0005-drawing-entrance-ko.mp4)
+The creator requested transitions throughout and asked how the first drawing should appear. For SE-0005, the editor chose a fade through the existing background at each chapter boundary. The grid paper fades in with a small upward movement. The spoken reference to the point reveals its marker and coordinates. The reference to placing the pencil brings its tip to that point. The paper remains blank until the later instruction to connect the corners. The landscape and portrait editions use separate offsets measured against their narration. [First drawing in the landscape edition](file:///Volumes/medias/Videos/SwiftEvolution/SE-0005/SE-0005-drawing-entrance-ko.mp4)
 
 ## 2026-11-27 · Mark the exact code fragment on its first mention
 
-The creator removed full-row emphasis and asked for a small increase in text size on repeat mentions. This supersedes the SE-0005 row sweep and row-to-word comparison. Each edition tracks the exact, case-sensitive spelling across scenes. The production choice for repeats is one smooth pulse to 108% and back. In the public review scene, the first mention of `options` marks the seven letters. The second mention enlarges them. [Comparison clip](../episodes/SE-0005/out/SE-0005-pinpoint-ko.mp4)
+The creator removed full-row emphasis and asked for a small increase in text size on repeat mentions. This supersedes the SE-0005 row sweep and row-to-word comparison. Each edition tracks the exact, case-sensitive spelling across scenes. The production choice for repeats is one smooth pulse to 108% and back. In the public review scene, the first mention of `options` marks the seven letters. The second mention enlarges them. [Comparison clip](file:///Volumes/medias/Videos/SwiftEvolution/SE-0005/SE-0005-pinpoint-ko.mp4)
 
 ## 2026-11-27 · Carry visible content into its next layout
 
@@ -332,7 +332,7 @@ The creator found the earlier zoom looked like an effect and the glyph placement
 
 The creator clarified that the distant view should read as original ink and that the close type looked too clean. The editor retained the scan through 4× and separated the emergence of fine marks from the later change in overall density. Both paper noise and irregular gray edges are anchored to the print. The small-view comparison, return check and rendered outputs are recorded in the [shot note](../.wiki/sources/2026-11-27-unicode-optical-print.md).
 
-The creator approved the [13-second stroke zoom](../episodes/unicode-1.0/motion/grain.mp4) as the visual reference for this shot.
+The creator approved the [13-second stroke zoom](file:///Volumes/medias/Videos/SwiftEvolution/unicode-1.0/motion/grain.mp4) as the visual reference for this shot.
 
 ## 2026-11-27 · Open the chronology through 一 and name the actual operation
 
@@ -356,7 +356,7 @@ The creator asked to open on a dated proposal and to construct the first 一 fro
 
 ## 2026-11-27 · Refine the Unicode microtype ink layering and camera aperture
 
-Production refinement (awaiting creator visual review): inspection of the previous opening frames showed three issues — the interrupted landscape delivery still carried missing glyphs on “조 베커”, opaque gray stamping plus hard stencil multiplication produced muddy mottled ink and straight-cut edge glyphs, and the `1132×360` stage window clipped both the macro glyph wall and the emerging serif `X` of “Xerox”. Updated [microtype.py](../episodes/unicode-1.0/microtype.py) to use optical overprinting, contour-hugging miniature glyphs without a guillotine edge, and scale-matched weathered letterpress stamps with spaced multilingual hero glyphs; opened [film_opening.py](../episodes/unicode-1.0/film_opening.py) and [document_zoom.py](../episodes/unicode-1.0/document_zoom.py) to a full-width paper aperture (`1280×502` landscape, `720×900` portrait, `PEAK_SCALE = 512`) with progressive opening draw-in. [check_opening.py](../episodes/unicode-1.0/check_opening.py), `lint-korean.ts`, and full stream/subtitle/audio checks passed on all four rendered editions and the [opening preview](../episodes/unicode-1.0/out/unicode-chronology-opening-ko.mp4). [Refinement note](../.wiki/sources/2026-11-27-unicode-microtype-aperture-refinement.md)
+Production refinement (awaiting creator visual review): inspection of the previous opening frames showed three issues — the interrupted landscape delivery still carried missing glyphs on “조 베커”, opaque gray stamping plus hard stencil multiplication produced muddy mottled ink and straight-cut edge glyphs, and the `1132×360` stage window clipped both the macro glyph wall and the emerging serif `X` of “Xerox”. Updated [microtype.py](../episodes/unicode-1.0/microtype.py) to use optical overprinting, contour-hugging miniature glyphs without a guillotine edge, and scale-matched weathered letterpress stamps with spaced multilingual hero glyphs; opened [film_opening.py](../episodes/unicode-1.0/film_opening.py) and [document_zoom.py](../episodes/unicode-1.0/document_zoom.py) to a full-width paper aperture (`1280×502` landscape, `720×900` portrait, `PEAK_SCALE = 512`) with progressive opening draw-in. [check_opening.py](../episodes/unicode-1.0/check_opening.py), `lint-korean.ts`, and full stream/subtitle/audio checks passed on all four rendered editions and the [opening preview](file:///Volumes/medias/Videos/SwiftEvolution/unicode-1.0/unicode-chronology-opening-ko.mp4). [Refinement note](../.wiki/sources/2026-11-27-unicode-microtype-aperture-refinement.md)
 
 ## 2026-11-27 · Open the Unicode chronology with Hangul ㄱ
 
@@ -375,7 +375,7 @@ The creator asked for primary sources on Korean contributors to Unicode 1.0 and 
 The creator requested adding a post-credits cookie after the people introductions covering the current Unicode version, how many languages it supports, the rarest language, and the language using the most Unicode characters.
 
 - **Verified primary facts**: Unicode **18.0.0** (released September 16, 2026) encodes **172,808** graphic + format characters across **175** scripts (`Supported Scripts 18.0`), writing thousands of languages while **CLDR 49** (October 22, 2026) supports **172** base languages across `185` coverage locales (`821` language tags). Among living languages with their own dedicated script, **Toto (`txo`, `U+1E290–U+1E2BF`, 31 characters)** has roughly **1,500** speakers in one village in India (`L2/19-330`). East Asian shared **Han** leads overall with **102,999** characters (`59.6%`), and **Korean Hangul** leads single-language scripts with **11,739** characters.
-- **Production choices**: Placed `credits` (`자료와 제작`) directly after `afterform`, followed by the `쿠키 · 오늘의 유니코드` chapter with four cards (`cookiever`, `cookielang`, `cookierare` displaying `art/toto18.png` from `U1E290.pdf` p. 2, and `cookiemost`) and a quiet `진양조` coda in [sanjo.py](../episodes/unicode-1.0/sanjo.py). When the initial full-length cookie pushed the Short to `195.0s` (exceeding YouTube Shorts’ `180s` cap), introduced four concise single-sentence Short rows (`scookiever`..`scookiemost`) sharing the same visual cards and adjusted Short `credits` to `2.5s`, bringing the Short to `170.625s` (`-15.1 LUFS`, 8 chapters) and the full cut to `431.958s` (`-15.0 LUFS`, 13 chapters). [Cookie sources and measurements](../.wiki/sources/2026-11-28-unicode-cookie-stats.md) · [Landscape master](../episodes/unicode-1.0/out/unicode-chronology-long.mp4) · [Short master](../episodes/unicode-1.0/out/unicode-chronology-short.mp4)
+- **Production choices**: Placed `credits` (`자료와 제작`) directly after `afterform`, followed by the `쿠키 · 오늘의 유니코드` chapter with four cards (`cookiever`, `cookielang`, `cookierare` displaying `art/toto18.png` from `U1E290.pdf` p. 2, and `cookiemost`) and a quiet `진양조` coda in [sanjo.py](../episodes/unicode-1.0/sanjo.py). When the initial full-length cookie pushed the Short to `195.0s` (exceeding YouTube Shorts’ `180s` cap), introduced four concise single-sentence Short rows (`scookiever`..`scookiemost`) sharing the same visual cards and adjusted Short `credits` to `2.5s`, bringing the Short to `170.625s` (`-15.1 LUFS`, 8 chapters) and the full cut to `431.958s` (`-15.0 LUFS`, 13 chapters). [Cookie sources and measurements](../.wiki/sources/2026-11-28-unicode-cookie-stats.md) · [Landscape master](file:///Volumes/medias/Videos/SwiftEvolution/unicode-1.0/unicode-chronology-long.mp4) · [Short master](file:///Volumes/medias/Videos/SwiftEvolution/unicode-1.0/unicode-chronology-short.mp4)
 
 ## 2026-11-28 · Publish the Unicode chronology episode and Short to YouTube
 
@@ -388,7 +388,7 @@ The creator asked to publish the Unicode chronology episode to YouTube first (`"
 
 The creator asked to cross-publish all Shorts as Instagram Reels (`"쇼츠들을 릴스로도 올려주세요"`), choosing account `@oozoofrog` via Chrome (`"로그인완료"`), all 7 previously published vertical Shorts (`SE-0001`–`SE-0006` and `unicode-1.0`), and burned-in Korean subtitle editions (`SE-0004` exported with burned-in Korean subtitles via `ffmpeg-full`).
 
-- **Pre-flight and Korean-subtitled asset check**: Confirmed `@oozoofrog` (`게시물 30`, zero existing Reels) before uploading, verified `1080x1920` cover images for all 7 episodes, and rendered [SE-0004 Korean-subtitled vertical export](../episodes/SE-0004/out/SE-0004-9x16-ko.mp4) (`21.78s`) from `episodes/SE-0004/audio/short/subtitles.srt` after checking a mid-video frame visually for clean lower-margin subtitle placement. Note that Instagram's web composer defaults to `1:1` crop until the aspect-ratio popover (`자르기 선택` -> `9:16 세로 방향 자르기 아이콘`) is explicitly applied in a separate UI step.
+- **Pre-flight and Korean-subtitled asset check**: Confirmed `@oozoofrog` (`게시물 30`, zero existing Reels) before uploading, verified `1080x1920` cover images for all 7 episodes, and rendered [SE-0004 Korean-subtitled vertical export](file:///Volumes/medias/Videos/SwiftEvolution/SE-0004/SE-0004-9x16-ko.mp4) (`21.78s`) from `episodes/SE-0004/audio/short/subtitles.srt` after checking a mid-video frame visually for clean lower-margin subtitle placement. Note that Instagram's web composer defaults to `1:1` crop until the aspect-ratio popover (`자르기 선택` -> `9:16 세로 방향 자르기 아이콘`) is explicitly applied in a separate UI step.
 - **Chronological upload and verification**: Uploaded `SE-0001` through `unicode-1.0` sequentially in Google Chrome with `9:16` framing, custom `1080x1920` covers, linted Korean captions linking each full YouTube episode, and Facebook cross-posting turned off. Verified all 7 live Reels (`DgRohDsx5oC`, `DgRpCwYpIav`, `DgRprIZhKHJ`, `DgRp959PxgF`, `DgRqUvcMI0s`, `DgRqliypvlf`, `DgRq_zcBET7`) on `https://www.instagram.com/oozoofrog/reels/` (`게시물 37`), restored the pre-existing empty clipboard, removed the temporary staging folder, and saved all URLs and timestamps in [Reels receipt](../data/instagram-reels-receipt.json). [Publication source record](../.wiki/sources/2026-11-28-instagram-reels-publication.md)
 
 ## 2026-11-29 · SE-0007 and background music chosen by ear
@@ -414,4 +414,8 @@ Revision the same day: the creator found the `continue` and increment explanatio
 Creator feedback: "답을 준다는게 이상합니다. 이건 역사서입니다. 코드를 가르치는게 아닙니다. 그보다는 이것이 뭐가 문제였는지 보여주는예시가 더 좋을지도몰라요." The creator chose to apply this to the whole series.
 
 Production choice: this supersedes the opening-puzzle rule used since SE-0001 ("Open with a question the viewer can answer"). New episodes open on a documented example from the time that shows the problem the proposal addressed. SE-0007 now opens on the proposal's 2015 gist, which counts an index to read array values. The second scene puts it beside `for-in` and the proposal's stated disadvantages. Published episodes are unchanged. [Chronicle](../.wiki/sources/2026-11-30-history-not-quiz.md)
+
+## 2026-11-30 · Video files on the media volume
+
+Creator request: keep video files on the separate media disk as a rule. Decision: renders write directly to `/Volumes/medias/Videos/SwiftEvolution/<episode>/`, and all 96 existing videos moved there after SHA-256 checks. Thumbnails and ending receipts stay in the repository. Rendering stops when the media volume is missing. [Chronicle](../.wiki/sources/2026-11-30-video-files-on-media-volume.md)
 

@@ -7,7 +7,7 @@ from PIL import Image, ImageDraw, ImageFont
 HERE=Path(__file__).resolve().parent
 EP=HERE.parents[1]
 TMP=Path(sys.argv[1])
-OUT=EP/'out/style-studies/SE-0003-baduk-review.mp4'
+OUT=Path('/Volumes/medias/Videos/SwiftEvolution/SE-0003/style-studies/SE-0003-baduk-review.mp4')  # videos live on the media volume
 FPS=24
 rows=json.loads((TMP/'lines.json').read_text())
 

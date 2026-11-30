@@ -25,11 +25,12 @@ test("a changed reading or audio invalidates its digest, and a replaced export c
     await writeFile(file, "second");
     assert.notEqual(digest, await endingDigest(scene, file));
     const manifest = {scenes:[{endingDigest:digest}]} as AudioManifest;
-    await checkRenderedFile(file,manifest,true);
-    await checkRenderedFile(file,manifest,false);
-    await assert.rejects(checkRenderedFile(file,{scenes:[]} as unknown as AudioManifest,false));
+    const receipt = file + ".endings.json";
+    await checkRenderedFile(file,receipt,manifest,true);
+    await checkRenderedFile(file,receipt,manifest,false);
+    await assert.rejects(checkRenderedFile(file,receipt,{scenes:[]} as unknown as AudioManifest,false));
     await writeFile(file,"different export");
-    await assert.rejects(checkRenderedFile(file,manifest,false));
+    await assert.rejects(checkRenderedFile(file,receipt,manifest,false));
   } finally {
     await rm(dir, { recursive: true, force: true });
   }

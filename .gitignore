@@ -14,3 +14,7 @@ episodes/*/render-props.json
 episodes/*/audio/*/gentle-endings/*.wav
 scripts/__pycache__/
 episodes/*/out/music-preview/
+
+# Video files live on the media volume (/Volumes/medias/Videos/SwiftEvolution), never in the repository
+episodes/**/*.mp4
+episodes/**/*.mov

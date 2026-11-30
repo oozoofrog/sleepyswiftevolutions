@@ -11,7 +11,7 @@ from PIL import Image, ImageDraw, ImageFont
 
 EP = Path(__file__).resolve().parents[2]
 AUDIO = EP / "audio"
-OUT = EP / "out/style-studies/SE-0003-code-motion.mp4"
+OUT = Path("/Volumes/medias/Videos/SwiftEvolution/SE-0003/style-studies/SE-0003-code-motion.mp4")  # videos live on the media volume
 SCENE = json.loads((AUDIO / "long/manifest.json").read_text())["scenes"][1]
 CODE = json.loads((EP / "script.json").read_text())["scenes"][0]["code"]["code"].splitlines()
 FPS, SECONDS = 24, 14

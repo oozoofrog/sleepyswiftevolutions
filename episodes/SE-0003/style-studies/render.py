@@ -4,7 +4,7 @@ from math import sin,cos,pi
 from pathlib import Path
 import subprocess,random,json,sys
 W,H=960,540
-base=Path('episodes/SE-0003'); out=base/'out/style-studies'
+base=Path('episodes/SE-0003'); out=Path('/Volumes/medias/Videos/SwiftEvolution/SE-0003/style-studies')  # videos live on the media volume
 out.mkdir(parents=True, exist_ok=True)
 scene=json.loads((base/'audio/long/manifest.json').read_text())['scenes'][1]
 def ease(t):
@@ -60,7 +60,7 @@ def wheel(d,x,lab,v,progress=0):
  im.paste(face,(x-89,138));d.line([(x-92,229),(x+92,229)],fill='#0e1c16',width=4)
  tx(d,x,357,lab,22,'#cbd7b9')
 dest=out/(kind+'.mp4')
-proc=subprocess.Popen(['ffmpeg','-loglevel','error','-y','-f','rawvideo','-pix_fmt','rgb24','-s','960x540','-r','24','-i','pipe:0','-ss',str(scene['startSec']),'-i',str(base/'out/SE-0003-16x9.mp4'),'-map','0:v','-map','1:a:0','-t','13.0','-c:v','libx264','-preset','fast','-crf','18','-pix_fmt','yuv420p','-c:a','aac','-b:a','160k','-movflags','+faststart',str(dest)],stdin=subprocess.PIPE)
+proc=subprocess.Popen(['ffmpeg','-loglevel','error','-y','-f','rawvideo','-pix_fmt','rgb24','-s','960x540','-r','24','-i','pipe:0','-ss',str(scene['startSec']),'-i','/Volumes/medias/Videos/SwiftEvolution/SE-0003/SE-0003-16x9.mp4','-map','0:v','-map','1:a:0','-t','13.0','-c:v','libx264','-preset','fast','-crf','18','-pix_fmt','yuv420p','-c:a','aac','-b:a','160k','-movflags','+faststart',str(dest)],stdin=subprocess.PIPE)
 for n in range(312):
  t=n/24;copy=ease((t-.62)/1.4);change=ease((t-3.55)/.83);answer=ease((t-5.85)/.75)
  im=bg.copy();d=ImageDraw.Draw(im)

@@ -170,3 +170,4 @@ type: chronicle
 - 2026-11-30 · Ran official Swift 2.2 and 3.0 Linux toolchains in a VMPal Fedora VM to verify SE-0007 behaviour, and linked [[2026-11-30-historical-swift-compilers]].
 - 2026-11-30 · Replaced the series' opening-quiz rule with a documented problem example, rebuilt the SE-0007 opening around the proposal's 2015 gist, and linked [[2026-11-30-history-not-quiz]].
 - 2026-11-30 · Published SE-0007 to YouTube (`AeTdLqWaZPY`, `NKjG2JEi25Y`) and Instagram (`DgV_thkhFgd`), added the publish-episode skill and `scripts/verify-youtube.ts`, and linked [[2026-11-30-se-0007-publication]].
+- 2026-11-30 · Moved all 96 episode videos to `/Volumes/medias/Videos/SwiftEvolution`, made renders write there, and linked [[2026-11-30-video-files-on-media-volume]].
